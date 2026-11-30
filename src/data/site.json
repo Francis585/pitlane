@@ -7,8 +7,8 @@
    "points": 427,
    "team": "mercedes",
    "gap": 111,
-   "remaining": 2,
-   "max_left": 50,
+   "remaining": 1,
+   "max_left": 25,
    "decided": true,
    "rival": "Max Verstappen",
    "rival_points": 316
@@ -19,8 +19,8 @@
    "points": 709,
    "team": "mercedes",
    "gap": 178,
-   "remaining": 2,
-   "max_left": 86,
+   "remaining": 1,
+   "max_left": 43,
    "decided": true,
    "rival": "Ferrari",
    "rival_points": 531
@@ -2898,8 +2898,8 @@
    "date_human": "29 nov 2026",
    "weekday": "domingo",
    "date_long": "29 de noviembre de 2026",
-   "done": false,
-   "is_next": true,
+   "done": true,
+   "is_next": false,
    "winner": "Antonelli",
    "history": {
     "editions": 5,
@@ -3000,7 +3000,7 @@
    "weekday": "domingo",
    "date_long": "6 de diciembre de 2026",
    "done": false,
-   "is_next": false,
+   "is_next": true,
    "winner": null,
    "history": {
     "editions": 17,
@@ -3124,10 +3124,10 @@
    }
   }
  ],
- "generated": "2026-11-29T23:29:13+00:00",
+ "generated": "2026-11-30T16:37:29+00:00",
  "round": 22,
  "total_races": 23,
- "rounds_done": 21,
+ "rounds_done": 22,
  "calendar": [
   {
    "round": 1,
@@ -18931,8 +18931,8 @@
    "date_human": "29 nov 2026",
    "date_long": "29 de noviembre de 2026",
    "weekday": "domingo",
-   "done": false,
-   "is_next": true,
+   "done": true,
+   "is_next": false,
    "winner": "Antonelli",
    "sessions": [
     {
@@ -19606,8 +19606,7 @@
      "q2": "",
      "q3": ""
     }
-   ],
-   "days_until": 0
+   ]
   },
   {
    "round": 23,
@@ -19624,7 +19623,7 @@
    "date_long": "6 de diciembre de 2026",
    "weekday": "domingo",
    "done": false,
-   "is_next": false,
+   "is_next": true,
    "winner": null,
    "sessions": [
     {
@@ -19677,10 +19676,82 @@
      "time_es": "14:00",
      "time_utc": "13:00"
     }
-   ]
+   ],
+   "days_until": 6
   }
  ],
  "next_race": {
+  "round": 23,
+  "name": "GP de Abu Dabi",
+  "official": "Abu Dhabi Grand Prix",
+  "circuit": "Yas Marina Circuit",
+  "circuit_id": "yas_marina",
+  "locality": "Abu Dhabi",
+  "country": "UAE",
+  "country_es": "Emiratos Árabes Unidos",
+  "flag": "🇦🇪",
+  "date": "2026-12-06",
+  "date_human": "6 dic 2026",
+  "date_long": "6 de diciembre de 2026",
+  "weekday": "domingo",
+  "done": false,
+  "is_next": true,
+  "winner": null,
+  "sessions": [
+   {
+    "name": "Libres 1",
+    "code": "FP1",
+    "utc": "2026-12-04T09:30:00+00:00",
+    "iso": "2026-12-04T09:30:00Z",
+    "date": "2026-12-04",
+    "day": "vie 4",
+    "time_es": "10:30",
+    "time_utc": "09:30"
+   },
+   {
+    "name": "Libres 2",
+    "code": "FP2",
+    "utc": "2026-12-04T13:00:00+00:00",
+    "iso": "2026-12-04T13:00:00Z",
+    "date": "2026-12-04",
+    "day": "vie 4",
+    "time_es": "14:00",
+    "time_utc": "13:00"
+   },
+   {
+    "name": "Libres 3",
+    "code": "FP3",
+    "utc": "2026-12-05T10:30:00+00:00",
+    "iso": "2026-12-05T10:30:00Z",
+    "date": "2026-12-05",
+    "day": "sáb 5",
+    "time_es": "11:30",
+    "time_utc": "10:30"
+   },
+   {
+    "name": "Clasificación",
+    "code": "Q",
+    "utc": "2026-12-05T14:00:00+00:00",
+    "iso": "2026-12-05T14:00:00Z",
+    "date": "2026-12-05",
+    "day": "sáb 5",
+    "time_es": "15:00",
+    "time_utc": "14:00"
+   },
+   {
+    "name": "Carrera",
+    "code": "RACE",
+    "utc": "2026-12-06T13:00:00+00:00",
+    "iso": "2026-12-06T13:00:00Z",
+    "date": "2026-12-06",
+    "day": "dom 6",
+    "time_es": "14:00",
+    "time_utc": "13:00"
+   }
+  ],
+  "days_until": 6
+ },
+ "last_round": {
   "round": 22,
   "name": "GP de Catar",
   "official": "Qatar Grand Prix",
@@ -19694,8 +19765,8 @@
   "date_human": "29 nov 2026",
   "date_long": "29 de noviembre de 2026",
   "weekday": "domingo",
-  "done": false,
-  "is_next": true,
+  "done": true,
+  "is_next": false,
   "winner": "Antonelli",
   "sessions": [
    {
@@ -20369,698 +20440,6 @@
     "q2": "",
     "q3": ""
    }
-  ],
-  "days_until": 0
- },
- "last_round": {
-  "round": 21,
-  "name": "GP de Las Vegas",
-  "official": "Las Vegas Grand Prix",
-  "circuit": "Las Vegas Strip Street Circuit",
-  "circuit_id": "vegas",
-  "locality": "Las Vegas",
-  "country": "USA",
-  "country_es": "Estados Unidos",
-  "flag": "🇺🇸",
-  "date": "2026-11-22",
-  "date_human": "22 nov 2026",
-  "date_long": "22 de noviembre de 2026",
-  "weekday": "domingo",
-  "done": true,
-  "is_next": false,
-  "winner": "Verstappen",
-  "sessions": [
-   {
-    "name": "Libres 1",
-    "code": "FP1",
-    "utc": "2026-11-20T00:30:00+00:00",
-    "iso": "2026-11-20T00:30:00Z",
-    "date": "2026-11-20",
-    "day": "vie 20",
-    "time_es": "01:30",
-    "time_utc": "00:30"
-   },
-   {
-    "name": "Libres 2",
-    "code": "FP2",
-    "utc": "2026-11-20T04:00:00+00:00",
-    "iso": "2026-11-20T04:00:00Z",
-    "date": "2026-11-20",
-    "day": "vie 20",
-    "time_es": "05:00",
-    "time_utc": "04:00"
-   },
-   {
-    "name": "Libres 3",
-    "code": "FP3",
-    "utc": "2026-11-21T00:30:00+00:00",
-    "iso": "2026-11-21T00:30:00Z",
-    "date": "2026-11-21",
-    "day": "sáb 21",
-    "time_es": "01:30",
-    "time_utc": "00:30"
-   },
-   {
-    "name": "Clasificación",
-    "code": "Q",
-    "utc": "2026-11-21T04:00:00+00:00",
-    "iso": "2026-11-21T04:00:00Z",
-    "date": "2026-11-21",
-    "day": "sáb 21",
-    "time_es": "05:00",
-    "time_utc": "04:00"
-   },
-   {
-    "name": "Carrera",
-    "code": "RACE",
-    "utc": "2026-11-22T04:00:00+00:00",
-    "iso": "2026-11-22T04:00:00Z",
-    "date": "2026-11-22",
-    "day": "dom 22",
-    "time_es": "05:00",
-    "time_utc": "04:00"
-   }
-  ],
-  "winner_team": "red_bull",
-  "podium": [
-   {
-    "pos": "1",
-    "name": "Verstappen",
-    "team": "red_bull",
-    "code": "VER"
-   },
-   {
-    "pos": "2",
-    "name": "Norris",
-    "team": "mclaren",
-    "code": "NOR"
-   },
-   {
-    "pos": "3",
-    "name": "Piastri",
-    "team": "mclaren",
-    "code": "PIA"
-   }
-  ],
-  "fastest_lap": "1:36.450",
-  "results": [
-   {
-    "pos": "1",
-    "pos_num": 1,
-    "driver": "Max Verstappen",
-    "driver_id": "max_verstappen",
-    "code": "VER",
-    "team": "Red Bull",
-    "team_id": "red_bull",
-    "grid": 1,
-    "laps": "50",
-    "time": "1:27:39.624",
-    "status": "Finished",
-    "points": 25,
-    "fastest": "1:36.450",
-    "fastest_rank": "9"
-   },
-   {
-    "pos": "2",
-    "pos_num": 2,
-    "driver": "Lando Norris",
-    "driver_id": "norris",
-    "code": "NOR",
-    "team": "McLaren",
-    "team_id": "mclaren",
-    "grid": 3,
-    "laps": "50",
-    "time": "+0.639",
-    "status": "Finished",
-    "points": 18,
-    "fastest": "1:36.182",
-    "fastest_rank": "4"
-   },
-   {
-    "pos": "3",
-    "pos_num": 3,
-    "driver": "Oscar Piastri",
-    "driver_id": "piastri",
-    "code": "PIA",
-    "team": "McLaren",
-    "team_id": "mclaren",
-    "grid": 17,
-    "laps": "50",
-    "time": "+1.529",
-    "status": "Finished",
-    "points": 15,
-    "fastest": "1:36.334",
-    "fastest_rank": "8"
-   },
-   {
-    "pos": "4",
-    "pos_num": 4,
-    "driver": "Andrea Kimi Antonelli",
-    "driver_id": "antonelli",
-    "code": "ANT",
-    "team": "Mercedes",
-    "team_id": "mercedes",
-    "grid": 6,
-    "laps": "50",
-    "time": "+2.574",
-    "status": "Finished",
-    "points": 12,
-    "fastest": "1:36.235",
-    "fastest_rank": "6"
-   },
-   {
-    "pos": "5",
-    "pos_num": 5,
-    "driver": "Pierre Gasly",
-    "driver_id": "gasly",
-    "code": "GAS",
-    "team": "Alpine F1 Team",
-    "team_id": "alpine",
-    "grid": 8,
-    "laps": "50",
-    "time": "+2.927",
-    "status": "Finished",
-    "points": 10,
-    "fastest": "1:36.057",
-    "fastest_rank": "3"
-   },
-   {
-    "pos": "6",
-    "pos_num": 6,
-    "driver": "Franco Colapinto",
-    "driver_id": "colapinto",
-    "code": "COL",
-    "team": "Alpine F1 Team",
-    "team_id": "alpine",
-    "grid": 9,
-    "laps": "50",
-    "time": "+7.955",
-    "status": "Finished",
-    "points": 8,
-    "fastest": "1:36.207",
-    "fastest_rank": "5"
-   },
-   {
-    "pos": "7",
-    "pos_num": 7,
-    "driver": "Lewis Hamilton",
-    "driver_id": "hamilton",
-    "code": "HAM",
-    "team": "Ferrari",
-    "team_id": "ferrari",
-    "grid": 11,
-    "laps": "50",
-    "time": "+12.795",
-    "status": "Finished",
-    "points": 6,
-    "fastest": "1:36.452",
-    "fastest_rank": "10"
-   },
-   {
-    "pos": "8",
-    "pos_num": 8,
-    "driver": "Carlos Sainz",
-    "driver_id": "sainz",
-    "code": "SAI",
-    "team": "Williams",
-    "team_id": "williams",
-    "grid": 20,
-    "laps": "50",
-    "time": "+12.938",
-    "status": "Finished",
-    "points": 4,
-    "fastest": "1:36.716",
-    "fastest_rank": "12"
-   },
-   {
-    "pos": "9",
-    "pos_num": 9,
-    "driver": "George Russell",
-    "driver_id": "russell",
-    "code": "RUS",
-    "team": "Mercedes",
-    "team_id": "mercedes",
-    "grid": 2,
-    "laps": "50",
-    "time": "+13.192",
-    "status": "Finished",
-    "points": 2,
-    "fastest": "1:36.331",
-    "fastest_rank": "7"
-   },
-   {
-    "pos": "10",
-    "pos_num": 10,
-    "driver": "Charles Leclerc",
-    "driver_id": "leclerc",
-    "code": "LEC",
-    "team": "Ferrari",
-    "team_id": "ferrari",
-    "grid": 10,
-    "laps": "50",
-    "time": "+17.554",
-    "status": "Finished",
-    "points": 1,
-    "fastest": "1:36.601",
-    "fastest_rank": "11"
-   },
-   {
-    "pos": "11",
-    "pos_num": 11,
-    "driver": "Nico Hülkenberg",
-    "driver_id": "hulkenberg",
-    "code": "HUL",
-    "team": "Audi",
-    "team_id": "audi",
-    "grid": 12,
-    "laps": "50",
-    "time": "+22.720",
-    "status": "Finished",
-    "points": 0,
-    "fastest": "1:37.038",
-    "fastest_rank": "13"
-   },
-   {
-    "pos": "12",
-    "pos_num": 12,
-    "driver": "Gabriel Bortoleto",
-    "driver_id": "bortoleto",
-    "code": "BOR",
-    "team": "Audi",
-    "team_id": "audi",
-    "grid": 13,
-    "laps": "50",
-    "time": "+28.602",
-    "status": "Finished",
-    "points": 0,
-    "fastest": "1:37.087",
-    "fastest_rank": "14"
-   },
-   {
-    "pos": "13",
-    "pos_num": 13,
-    "driver": "Oliver Bearman",
-    "driver_id": "bearman",
-    "code": "BEA",
-    "team": "Haas F1 Team",
-    "team_id": "haas",
-    "grid": 22,
-    "laps": "50",
-    "time": "+28.843",
-    "status": "Finished",
-    "points": 0,
-    "fastest": "1:37.312",
-    "fastest_rank": "15"
-   },
-   {
-    "pos": "14",
-    "pos_num": 14,
-    "driver": "Liam Lawson",
-    "driver_id": "lawson",
-    "code": "LAW",
-    "team": "RB F1 Team",
-    "team_id": "rb",
-    "grid": 7,
-    "laps": "50",
-    "time": "+36.588",
-    "status": "Finished",
-    "points": 0,
-    "fastest": "1:35.591",
-    "fastest_rank": "1"
-   },
-   {
-    "pos": "15",
-    "pos_num": 15,
-    "driver": "Isack Hadjar",
-    "driver_id": "hadjar",
-    "code": "HAD",
-    "team": "Red Bull",
-    "team_id": "red_bull",
-    "grid": 4,
-    "laps": "50",
-    "time": "+46.488",
-    "status": "Finished",
-    "points": 0,
-    "fastest": "1:35.944",
-    "fastest_rank": "2"
-   },
-   {
-    "pos": "16",
-    "pos_num": 16,
-    "driver": "Rafael Camara",
-    "driver_id": "rafael_camara",
-    "code": "CAM",
-    "team": "Haas F1 Team",
-    "team_id": "haas",
-    "grid": 15,
-    "laps": "50",
-    "time": "+47.814",
-    "status": "Finished",
-    "points": 0,
-    "fastest": "1:37.900",
-    "fastest_rank": "17"
-   },
-   {
-    "pos": "17",
-    "pos_num": 17,
-    "driver": "Lance Stroll",
-    "driver_id": "stroll",
-    "code": "STR",
-    "team": "Aston Martin",
-    "team_id": "aston_martin",
-    "grid": 21,
-    "laps": "50",
-    "time": "+1:08.353",
-    "status": "Finished",
-    "points": 0,
-    "fastest": "1:38.805",
-    "fastest_rank": "20"
-   },
-   {
-    "pos": "18",
-    "pos_num": 18,
-    "driver": "Valtteri Bottas",
-    "driver_id": "bottas",
-    "code": "BOT",
-    "team": "Cadillac F1 Team",
-    "team_id": "cadillac",
-    "grid": 19,
-    "laps": "50",
-    "time": "+1:11.673",
-    "status": "Finished",
-    "points": 0,
-    "fastest": "1:38.443",
-    "fastest_rank": "18"
-   },
-   {
-    "pos": "19",
-    "pos_num": 19,
-    "driver": "Fernando Alonso",
-    "driver_id": "alonso",
-    "code": "ALO",
-    "team": "Aston Martin",
-    "team_id": "aston_martin",
-    "grid": 18,
-    "laps": "49",
-    "time": "Retired",
-    "status": "Retired",
-    "points": 0,
-    "fastest": "1:38.560",
-    "fastest_rank": "19"
-   },
-   {
-    "pos": "R",
-    "pos_num": 20,
-    "driver": "Arvid Lindblad",
-    "driver_id": "arvid_lindblad",
-    "code": "LIN",
-    "team": "RB F1 Team",
-    "team_id": "rb",
-    "grid": 5,
-    "laps": "19",
-    "time": "Retired",
-    "status": "Retired",
-    "points": 0,
-    "fastest": "1:37.883",
-    "fastest_rank": "16"
-   },
-   {
-    "pos": "R",
-    "pos_num": 21,
-    "driver": "Sergio Pérez",
-    "driver_id": "perez",
-    "code": "PER",
-    "team": "Cadillac F1 Team",
-    "team_id": "cadillac",
-    "grid": 16,
-    "laps": "17",
-    "time": "Retired",
-    "status": "Retired",
-    "points": 0,
-    "fastest": "1:39.296",
-    "fastest_rank": "21"
-   },
-   {
-    "pos": "W",
-    "pos_num": 22,
-    "driver": "Alexander Albon",
-    "driver_id": "albon",
-    "code": "ALB",
-    "team": "Williams",
-    "team_id": "williams",
-    "grid": 14,
-    "laps": "0",
-    "time": "Did not start",
-    "status": "Did not start",
-    "points": 0,
-    "fastest": "",
-    "fastest_rank": ""
-   }
-  ],
-  "finished": 22,
-  "qualifying": [
-   {
-    "pos": "1",
-    "driver": "Andrea Kimi Antonelli",
-    "driver_id": "antonelli",
-    "code": "ANT",
-    "team": "Mercedes",
-    "team_id": "mercedes",
-    "q1": "1:34.684",
-    "q2": "1:35.086",
-    "q3": "1:33.893"
-   },
-   {
-    "pos": "2",
-    "driver": "Max Verstappen",
-    "driver_id": "max_verstappen",
-    "code": "VER",
-    "team": "Red Bull",
-    "team_id": "red_bull",
-    "q1": "1:35.264",
-    "q2": "1:34.394",
-    "q3": "1:34.151"
-   },
-   {
-    "pos": "3",
-    "driver": "George Russell",
-    "driver_id": "russell",
-    "code": "RUS",
-    "team": "Mercedes",
-    "team_id": "mercedes",
-    "q1": "1:34.664",
-    "q2": "1:34.617",
-    "q3": "1:34.224"
-   },
-   {
-    "pos": "4",
-    "driver": "Lando Norris",
-    "driver_id": "norris",
-    "code": "NOR",
-    "team": "McLaren",
-    "team_id": "mclaren",
-    "q1": "1:35.109",
-    "q2": "1:34.766",
-    "q3": "1:34.244"
-   },
-   {
-    "pos": "5",
-    "driver": "Isack Hadjar",
-    "driver_id": "hadjar",
-    "code": "HAD",
-    "team": "Red Bull",
-    "team_id": "red_bull",
-    "q1": "1:35.413",
-    "q2": "1:35.064",
-    "q3": "1:34.592"
-   },
-   {
-    "pos": "6",
-    "driver": "Arvid Lindblad",
-    "driver_id": "arvid_lindblad",
-    "code": "LIN",
-    "team": "RB F1 Team",
-    "team_id": "rb",
-    "q1": "1:35.456",
-    "q2": "1:34.963",
-    "q3": "1:34.668"
-   },
-   {
-    "pos": "7",
-    "driver": "Oscar Piastri",
-    "driver_id": "piastri",
-    "code": "PIA",
-    "team": "McLaren",
-    "team_id": "mclaren",
-    "q1": "1:35.491",
-    "q2": "1:34.763",
-    "q3": "1:34.899"
-   },
-   {
-    "pos": "8",
-    "driver": "Liam Lawson",
-    "driver_id": "lawson",
-    "code": "LAW",
-    "team": "RB F1 Team",
-    "team_id": "rb",
-    "q1": "1:35.489",
-    "q2": "1:35.048",
-    "q3": "1:35.090"
-   },
-   {
-    "pos": "9",
-    "driver": "Pierre Gasly",
-    "driver_id": "gasly",
-    "code": "GAS",
-    "team": "Alpine F1 Team",
-    "team_id": "alpine",
-    "q1": "1:35.718",
-    "q2": "1:34.559",
-    "q3": "1:35.105"
-   },
-   {
-    "pos": "10",
-    "driver": "Franco Colapinto",
-    "driver_id": "colapinto",
-    "code": "COL",
-    "team": "Alpine F1 Team",
-    "team_id": "alpine",
-    "q1": "1:35.930",
-    "q2": "1:34.982",
-    "q3": "1:35.314"
-   },
-   {
-    "pos": "11",
-    "driver": "Charles Leclerc",
-    "driver_id": "leclerc",
-    "code": "LEC",
-    "team": "Ferrari",
-    "team_id": "ferrari",
-    "q1": "1:35.040",
-    "q2": "1:35.197",
-    "q3": ""
-   },
-   {
-    "pos": "12",
-    "driver": "Lewis Hamilton",
-    "driver_id": "hamilton",
-    "code": "HAM",
-    "team": "Ferrari",
-    "team_id": "ferrari",
-    "q1": "1:35.743",
-    "q2": "1:35.253",
-    "q3": ""
-   },
-   {
-    "pos": "13",
-    "driver": "Nico Hülkenberg",
-    "driver_id": "hulkenberg",
-    "code": "HUL",
-    "team": "Audi",
-    "team_id": "audi",
-    "q1": "1:35.710",
-    "q2": "1:35.460",
-    "q3": ""
-   },
-   {
-    "pos": "14",
-    "driver": "Carlos Sainz",
-    "driver_id": "sainz",
-    "code": "SAI",
-    "team": "Williams",
-    "team_id": "williams",
-    "q1": "1:35.588",
-    "q2": "1:35.641",
-    "q3": ""
-   },
-   {
-    "pos": "15",
-    "driver": "Gabriel Bortoleto",
-    "driver_id": "bortoleto",
-    "code": "BOR",
-    "team": "Audi",
-    "team_id": "audi",
-    "q1": "1:36.149",
-    "q2": "1:35.993",
-    "q3": ""
-   },
-   {
-    "pos": "16",
-    "driver": "Alexander Albon",
-    "driver_id": "albon",
-    "code": "ALB",
-    "team": "Williams",
-    "team_id": "williams",
-    "q1": "1:35.856",
-    "q2": "1:36.125",
-    "q3": ""
-   },
-   {
-    "pos": "17",
-    "driver": "Rafael Camara",
-    "driver_id": "rafael_camara",
-    "code": "CAM",
-    "team": "Haas F1 Team",
-    "team_id": "haas",
-    "q1": "1:36.220",
-    "q2": "",
-    "q3": ""
-   },
-   {
-    "pos": "18",
-    "driver": "Sergio Pérez",
-    "driver_id": "perez",
-    "code": "PER",
-    "team": "Cadillac F1 Team",
-    "team_id": "cadillac",
-    "q1": "1:37.383",
-    "q2": "",
-    "q3": ""
-   },
-   {
-    "pos": "19",
-    "driver": "Fernando Alonso",
-    "driver_id": "alonso",
-    "code": "ALO",
-    "team": "Aston Martin",
-    "team_id": "aston_martin",
-    "q1": "1:37.400",
-    "q2": "",
-    "q3": ""
-   },
-   {
-    "pos": "20",
-    "driver": "Lance Stroll",
-    "driver_id": "stroll",
-    "code": "STR",
-    "team": "Aston Martin",
-    "team_id": "aston_martin",
-    "q1": "1:37.550",
-    "q2": "",
-    "q3": ""
-   },
-   {
-    "pos": "21",
-    "driver": "Valtteri Bottas",
-    "driver_id": "bottas",
-    "code": "BOT",
-    "team": "Cadillac F1 Team",
-    "team_id": "cadillac",
-    "q1": "1:37.601",
-    "q2": "",
-    "q3": ""
-   },
-   {
-    "pos": "22",
-    "driver": "Oliver Bearman",
-    "driver_id": "bearman",
-    "code": "BEA",
-    "team": "Haas F1 Team",
-    "team_id": "haas",
-    "q1": "1:48.005",
-    "q2": "",
-    "q3": ""
-   }
   ]
  },
  "teams": [
@@ -21107,6 +20486,90 @@
    ],
    "news": [
     {
+     "title": "¡Antonelli podrá correr con Verstappen en Nurburgring! Wolff da el visto bueno",
+     "url": "https://es.motorsport.com/f1/news/antonelli-podra-correr-verstappen-nurburging-wolff/10879338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Andrea Kimi Antonelli y Max Verstappen, compañeros de equipo. Una situación que podría hacerse realidad ya el año que viene, pero lejos del paddock de la Fórmula 1. El sueño de Antonelli de compartir coche con Verstappen en una ca",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6AlvVP1Y/s6/andrea-kimi-antonelli-mercedes.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 1 h",
+     "ts": 1796049247.0,
+     "teams": [
+      "mercedes",
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hamiton afirma que Ferrari pierde 40 CV; Vasseur responde y avisa del riesgo para 2027",
+     "url": "https://es.motorsport.com/f1/news/hamilton-ferrari-pierde-40cv-vasseur-responde-riesgo/10879311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Ferrari ha logrado el mejor resultado al que podía aspirar desde el momento en que quedó claro que Mercedes sería el equipo a batir en 2026. La certeza matemática del segundo puesto en la clasificación de constructores, conseguida",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/27NobLR0/s6/charles-leclerc-ferrari.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 2 h",
+     "ts": 1796047857.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "¿Quién durmió mejor anoche tras Qatar F1: Toto Wolff",
+     "url": "https://es.motorsport.com/f1/news/quien-durmio-mejor-qatar-toto-wolgg/10879391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "¡Menuda oferta! \"Decidme si queréis que le deje pasar al final\", dijo Andrea Kimi Antonelli por radio al muro de boxes de Mercedes cuando faltaban 14 vueltas para el final del Gran Premio de Qatar. Esto dejó boquiabiertos a probab",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/Y9lNLpG2/s6/toto-wolff-mercedes.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 4 h",
+     "ts": 1796038681.0,
+     "teams": [
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Caos con el VSC en Qatar: por qué Hamilton perdió de repente 7 segundos",
+     "url": "https://es.motorsport.com/f1/news/caos-vsc-hamilton-perdio-siete-segundos/10879318/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Aunque Ferrari se aseguró el domingo, en el Gran Premio de Qatar, el segundo puesto en el Mundial de Constructores de la Fórmula 1 en 2026, la carrera de Losail puso de manifiesto, una vez más, los problemas del equipo de Maranell",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjgX8Y/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 7 h",
+     "ts": 1796029502.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Lewis Hamilton, sobre Leclerc: \"No tengo por qué levantar el pie cuando él se va largo, así que no es mi problema\"",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261130/1004257184/lewis-hamilton-sobre-leclerc-no-levantar-pie-asi-no-mi-problema-no-habia-acuerdo-dijera-no-podia-paarle-situacion.html",
+     "desc": "Ferrari estuvo muy lejos del triunfo en el GP de Qatar de F1 , a años luz del gran dominador, el equipo Mercedes. Pero es que además, en un asfalto liso en el que el coche rojo no fue nada bien, y en una pista donde su falta de po",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0cae6aab51e.r_d.1006-420-0.jpeg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 9 h",
+     "ts": 1796021400.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
      "title": "Kimi Antonelli: \"Estaba dispuesto a devolverle el liderato sabiendo la situación\"",
      "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257080/kimi-antonelli-dispuesto-devolverle-liderato-sabiendo-situacion.html",
      "desc": "El joven piloto italiano de Mercedes celebró su triunfo en Losail destacando el rendimiento del nuevo paquete aerodinámico y explicó que estaba dispuesto a devolverle el liderato a su compañero de equipo para ayudarle en el campeo",
@@ -21115,89 +20578,8 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/11/6af4a05d55337.jpeg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 3 h",
+     "age": "hace 20 h",
      "ts": 1795980950.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Hamilton justifica su adelantamiento a Leclerc: \"Si se va largo, no es mi problema\"",
-     "url": "https://es.motorsport.com/f1/news/hamilton-declaraciones-carrera-qatar-2026/10879206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Misión cumplida. Ferrari ha asegurado matemáticamente la segunda posición en el campeonato de constructores de la temporada 2026, a pesar de que todavía queda una carrera por disputarse. En el Circuito Internacional de Losail, gra",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Mv2/s6/lewis-hamilton-ferrari.jpg",
-     "date": "2026-11-29",
-     "date_human": "29 nov",
-     "age": "hace 3 h",
-     "ts": 1795980815.0,
-     "teams": [
-      "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "El sorprendente gesto de deportividad de Kimi Antonelli",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257076/sorprendente-gesto-deportividad-kimi-antonelli-mala-suerte-companero-decidme-dejo-pasar-final.html",
-     "desc": "Kimi Antonelli lleva tiempo avisando de que no solo quiere ser recordado por su pilotaje, talento, y número de victorias o títulos que pueda conquistar en la F1 . Asegura desde hace tiempo que quiere que la gente también le recuer",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/29/6b0c6b219a312.jpeg",
-     "date": "2026-11-29",
-     "date_human": "29 nov",
-     "age": "hace 3 h",
-     "ts": 1795980508.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Antonelli: \"Era el más rápido, pero estaba dispuesto a cederle la victoria a Russell\"",
-     "url": "https://es.motorsport.com/f1/news/declaraciones-antonelli-carrera-qatar-2026/10879200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "La décima victoria de la temporada de Andrea Kimi Antonelli llegó por todo lo alto, gracias a un Mercedes que en Qatar resultó inalcanzable para todos, hasta el punto de terminar con medio minuto de ventaja sobre el resto del grup",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-     "date": "2026-11-29",
-     "date_human": "29 nov",
-     "age": "hace 4 h",
-     "ts": 1795979783.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Russell, hundido tras otro golpe de mala suerte: \"Ha sido inaceptable\"",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257072/russell-hundido-golpe-mala-suerte-sido-inaceptable-ejemplifica-sido-ano-mi.html",
-     "desc": "El Gran Premio de Qatar de Fórmula 1 volvió a dejar un sabor agridulce para George Russell . A pesar de cruzar la línea de meta en el podio y asegurar un valioso doblete para Mercedes junto a su compañero de equipo, Kimi Antonelli",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/06/6ac5114cd8383.jpeg",
-     "date": "2026-11-29",
-     "date_human": "29 nov",
-     "age": "hace 4 h",
-     "ts": 1795979564.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Russell carga contra dirección de carrera tras perder la victoria en Qatar: \"Es inaceptable\"",
-     "url": "https://es.motorsport.com/f1/news/russell-declaraciones-carrera-qatar-2026/10879167/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "La desafortunada temporada de Fórmula 1 2026 de George Russell continuó en Qatar, donde los daños en su monoplaza le impidieron convertir su pole en una victoria, mientras que su compañero de equipo y campeón del mundo, Andrea Kim",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/27NobbE0/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-11-29",
-     "date_human": "29 nov",
-     "age": "hace 4 h",
-     "ts": 1795977561.0,
      "teams": [
       "mercedes"
      ],
@@ -21251,6 +20633,57 @@
    ],
    "news": [
     {
+     "title": "Hamiton afirma que Ferrari pierde 40 CV; Vasseur responde y avisa del riesgo para 2027",
+     "url": "https://es.motorsport.com/f1/news/hamilton-ferrari-pierde-40cv-vasseur-responde-riesgo/10879311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Ferrari ha logrado el mejor resultado al que podía aspirar desde el momento en que quedó claro que Mercedes sería el equipo a batir en 2026. La certeza matemática del segundo puesto en la clasificación de constructores, conseguida",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/27NobLR0/s6/charles-leclerc-ferrari.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 2 h",
+     "ts": 1796047857.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Caos con el VSC en Qatar: por qué Hamilton perdió de repente 7 segundos",
+     "url": "https://es.motorsport.com/f1/news/caos-vsc-hamilton-perdio-siete-segundos/10879318/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Aunque Ferrari se aseguró el domingo, en el Gran Premio de Qatar, el segundo puesto en el Mundial de Constructores de la Fórmula 1 en 2026, la carrera de Losail puso de manifiesto, una vez más, los problemas del equipo de Maranell",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjgX8Y/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 7 h",
+     "ts": 1796029502.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Lewis Hamilton, sobre Leclerc: \"No tengo por qué levantar el pie cuando él se va largo, así que no es mi problema\"",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261130/1004257184/lewis-hamilton-sobre-leclerc-no-levantar-pie-asi-no-mi-problema-no-habia-acuerdo-dijera-no-podia-paarle-situacion.html",
+     "desc": "Ferrari estuvo muy lejos del triunfo en el GP de Qatar de F1 , a años luz del gran dominador, el equipo Mercedes. Pero es que además, en un asfalto liso en el que el coche rojo no fue nada bien, y en una pista donde su falta de po",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0cae6aab51e.r_d.1006-420-0.jpeg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 9 h",
+     "ts": 1796021400.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
      "title": "Hamilton justifica su adelantamiento a Leclerc: \"Si se va largo, no es mi problema\"",
      "url": "https://es.motorsport.com/f1/news/hamilton-declaraciones-carrera-qatar-2026/10879206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Misión cumplida. Ferrari ha asegurado matemáticamente la segunda posición en el campeonato de constructores de la temporada 2026, a pesar de que todavía queda una carrera por disputarse. En el Circuito Internacional de Losail, gra",
@@ -21259,7 +20692,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Mv2/s6/lewis-hamilton-ferrari.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 3 h",
+     "age": "hace 21 h",
      "ts": 1795980815.0,
      "teams": [
       "ferrari",
@@ -21276,7 +20709,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6DGgZ4KY/s6/charles-leclerc-ferrari.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 4 h",
+     "age": "hace 21 h",
      "ts": 1795978608.0,
      "teams": [
       "ferrari"
@@ -21297,61 +20730,6 @@
      "teams": [
       "ferrari",
       "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Hadjar sorprende a Verstappen y Ferrari se hunde: así queda la parrilla de salida del GP de Qatar de F1 2026",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261128/1004256757/hadjar-sorprende-verstappen-ferrari-hunde-asi-queda-parrilla-salida-gp-qatar-f1-2026.html",
-     "desc": "George Russell saldrá desde la pole en la parrilla de salida del GP de Qatar de F1 2026 de este domingo tras lograr la pole y compartirá primera línea ante un Kimi Antonelli que no pudo superarle a un giro, y que buscará su revanc",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b2b2b4f50b.r_d.1479-660-0.jpeg",
-     "date": "2026-11-28",
-     "date_human": "28 nov",
-     "age": "hace 1 d",
-     "ts": 1795898337.0,
-     "teams": [
-      "ferrari",
-      "mercedes",
-      "red_bull",
-      "rb"
-     ],
-     "own": true
-    },
-    {
-     "title": "Leclerc asume la realidad de Ferrari en Qatar: \"Lucharemos con Racing Bulls en carrera\"",
-     "url": "https://es.motorsport.com/f1/news/leclerc-declaraciones-clasificacion-qatar-2026/10878781/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "En la Fórmula 1 ocurren milagros, pero desde luego no de un día para otro. Después de haber mostrado todas sus limitaciones durante las tres sesiones de entrenamientos libres en Losail, Ferrari confirmó sus peores sensaciones al n",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/63QaVQJ2/s6/charles-leclerc-ferrari.jpg",
-     "date": "2026-11-28",
-     "date_human": "28 nov",
-     "age": "hace 1 d",
-     "ts": 1795897112.0,
-     "teams": [
-      "ferrari",
-      "rb"
-     ],
-     "own": true
-    },
-    {
-     "title": "Verstappen, McLaren y Ferrari ven las estrellas antes de la clasificación de Qatar",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261128/1004256661/verstappen-mclaren-ferrari-ven-estrellas-clasificacion-qatar.html",
-     "desc": "Ni Verstappen, ni Leclerc, ni Hamilton, y tampoco Norris. Nadie puede con Mercedes. Todos ellos, vieron 'las estrellas' ante el enorme golpe dado por el equipo dominador del campeonato en los Libres 3 del GP de Qatar. El viernes, ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0af5aea045b.r_d.1665-1033-0.jpeg",
-     "date": "2026-11-28",
-     "date_human": "28 nov",
-     "age": "hace 1 d",
-     "ts": 1795884864.0,
-     "teams": [
-      "ferrari",
-      "mercedes",
-      "red_bull",
-      "mclaren"
      ],
      "own": true
     }
@@ -21403,6 +20781,23 @@
    ],
    "news": [
     {
+     "title": "¡Antonelli podrá correr con Verstappen en Nurburgring! Wolff da el visto bueno",
+     "url": "https://es.motorsport.com/f1/news/antonelli-podra-correr-verstappen-nurburging-wolff/10879338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Andrea Kimi Antonelli y Max Verstappen, compañeros de equipo. Una situación que podría hacerse realidad ya el año que viene, pero lejos del paddock de la Fórmula 1. El sueño de Antonelli de compartir coche con Verstappen en una ca",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6AlvVP1Y/s6/andrea-kimi-antonelli-mercedes.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 1 h",
+     "ts": 1796049247.0,
+     "teams": [
+      "mercedes",
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
      "title": "Verstappen revela sus daños en Qatar: \"Me perforó medio coche\"",
      "url": "https://es.motorsport.com/f1/news/declaraciones-verstappen-carrera-qatar-2026/10879215/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Max Verstappen se marchó del GP de Qatar 2026 con la segunda posición en el mundial de pilotos sellada. Aunque no considera eso como una consolación, no es un mal resultado en un fin de semana complicado para Red Bull, con varios ",
@@ -21411,7 +20806,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YN7vOVb6/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 3 h",
+     "age": "hace 20 h",
      "ts": 1795981245.0,
      "teams": [
       "red_bull"
@@ -21419,7 +20814,7 @@
      "own": true
     },
     {
-     "title": "Verstappen más cerca del subcampeonato: Así queda la clasificación de F1 tras el GP de Qata",
+     "title": "Verstappen más cerca del subcampeonato: Así queda la clasificación de F1 tras el GP de Qatar",
      "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257059/antonelli-vuelve-subirse-alto-asi-queda-clasificacion-f1-gp-qatar-2026.html",
      "desc": "Andrea Kimi Antonelli ha sentenciado este domingo 29 de noviembre de 2026 una contundente victoria en el Gran Premio de Qatar de Fórmula 1, disputado sobre las 57 vueltas del Circuito Internacional de Lusail.&nbsp;",
      "source": "Mundo Deportivo",
@@ -21427,7 +20822,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/21/6b0138905e77d.r_d.1210-381-0.jpeg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 4 h",
+     "age": "hace 21 h",
      "ts": 1795977363.0,
      "teams": [
       "mercedes",
@@ -21444,7 +20839,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6n9ZGlwY/s6/george-russell-mercedes-toto-w.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 12 h",
+     "age": "hace 1 d",
      "ts": 1795948164.0,
      "teams": [
       "mercedes",
@@ -21484,25 +20879,6 @@
      "ts": 1795898157.0,
      "teams": [
       "red_bull",
-      "rb"
-     ],
-     "own": true
-    },
-    {
-     "title": "Russell vuelve a la pole en Qatar con un Mercedes inalcanzable y Hadjar bate a Verstappen",
-     "url": "https://es.motorsport.com/f1/news/cronica-resumen-resultados-qatar-clasificacion-2026/10878717/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "En Losail había dos formas de mirar la tabla de tiempos. La primera era tapar las dos líneas de arriba y disfrutar de la pelea entre McLaren y Red Bull. La segunda era mirar cuánto les había sacado George Russell. El británico lle",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0R7B3DM2/s6/george-russell-mercedes-4.jpg",
-     "date": "2026-11-28",
-     "date_human": "28 nov",
-     "age": "hace 1 d",
-     "ts": 1795892797.0,
-     "teams": [
-      "mercedes",
-      "red_bull",
-      "mclaren",
       "rb"
      ],
      "own": true
@@ -21563,7 +20939,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 3 h",
+     "age": "hace 20 h",
      "ts": 1795982292.0,
      "teams": [
       "mclaren"
@@ -21579,7 +20955,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0kZXK9K6/s6/lando-norris-mclaren.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 4 h",
+     "age": "hace 21 h",
      "ts": 1795979314.0,
      "teams": [
       "mclaren"
@@ -21642,18 +21018,20 @@
      "own": true
     },
     {
-     "title": "Norris ya descarta la victoria en Qatar: \"Doblete de Mercedes y nosotros, ojalá, terceros\"",
-     "url": "https://es.motorsport.com/f1/news/declaraciones-norris-viernes-qatar-2026/10878410/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "La FP2 del GP de Qatar 2026 confirmó el potencial de McLaren para por ahora ser la segunda fuerza de la parrilla, por detrás de Mercedes. Lando Norris terminó tercero con un 1:23.522, a 0.445 segundos de Kimi Antonelli, mientras q",
-     "source": "Motorsport.com ES",
+     "title": "Lando Norris, sobre Verstappen y Russell: \"Puedes demostrar lo que vales en pista o delante de una cámara. Siempre ayuda respaldar tus palabras con resultados en pista\"",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261126/1004255872/lando-norris-sobre-verstappen-russell-puedes-demostrar-vales-pista-delante-camara-siempre-ayuda-respaldar-tus-palabras-resultados-pista.html",
+     "desc": "En Las Vegas , al margen de la batalla entre los dos Ferrari , hubo otro punto caliente: el pique en pista en los libres entre Verstappen y Russell , que derivó en un intenso cruce de declaraciones que no pasó desapercibido. Russe",
+     "source": "Mundo Deportivo",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2QedXqJ2/s6/lando-norris-mclaren.jpg",
-     "date": "2026-11-27",
-     "date_human": "27 nov",
-     "age": "hace 2 d",
-     "ts": 1795806965.0,
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b084d41cd250.r_d.1643-608-0.jpeg",
+     "date": "2026-11-26",
+     "date_human": "26 nov",
+     "age": "hace 4 d",
+     "ts": 1795710469.0,
      "teams": [
+      "ferrari",
       "mercedes",
+      "red_bull",
       "mclaren"
      ],
      "own": true
@@ -21778,18 +21156,17 @@
      "own": true
     },
     {
-     "title": "Desestimada la apelación de Audi contra Tsunoda en Monza: los motivos",
-     "url": "https://es.motorsport.com/f1/news/desestimada-apelacion-audi-tsunoda-monza/10878382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Más de dos meses después de la carrera de Fórmula 1 en Monza, por fin se ha confirmado el resultado. Audi creía que Yuki Tsunoda —quien regresó a la parrilla con Racing Bulls para sustituir a Liam Lawson tras el ascenso de éste a ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
-     "date": "2026-11-27",
-     "date_human": "27 nov",
-     "age": "hace 2 d",
-     "ts": 1795804639.0,
+     "title": "Liam Lawson ‘a bit rude to say the least’ in Arvid Lindblad Qatar GP clash",
+     "url": "https://www.crash.net/f1/news/1111571/1/liam-lawson-bit-rude-say-least-arvid-lindblad-qatar-gp-clash",
+     "desc": "Arvid Lindblad and Liam Lawson react to their clash in Qatar.",
+     "source": "Crash.net",
+     "lang": "en",
+     "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458413_hires.jpg?width=1200",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 1 h",
+     "ts": 1796049739.0,
      "teams": [
-      "audi",
       "rb"
      ],
      "own": true
@@ -21803,7 +21180,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2y7QaEy6/s6/george-russell-mercedes.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 2 h",
+     "age": "hace 19 h",
      "ts": 1795985469.0,
      "teams": [
       "mercedes",
@@ -21859,24 +21236,6 @@
    ],
    "news": [
     {
-     "title": "Sainz lanza un dardo a Colapinto: \"No sé que hace los viernes, supongo que es joven\"",
-     "url": "https://es.motorsport.com/f1/news/sainz-declaraciones-viernes-qatar-2026/10878409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "George Russell venía detrás y le bastaron dos palabras por radio para resumir la escena: \"Oh, wow\". Carlos Sainz estaba en plena vuelta en los Libres 2 del GP de Qatar de Fórmula 1 cuando Franco Colapinto se tiró por el interior y",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2y7QgXo6/s6/carlos-sainz-williams.jpg",
-     "date": "2026-11-27",
-     "date_human": "27 nov",
-     "age": "hace 2 d",
-     "ts": 1795806937.0,
-     "teams": [
-      "mercedes",
-      "alpine",
-      "williams"
-     ],
-     "own": true
-    },
-    {
      "title": "La FIA señala a Williams, el equipo de Carlos Sainz",
      "url": "https://www.mundodeportivo.com/motor/f1/20261125/1004255482/fia-senala-williams-equipo-carlos-sainz.html",
      "desc": "Alpine , propiedad de Renault, y Williams infringieron las normas del límite de costes de la F1 en el Mundial de 2025 , pero ambas escuderías han resuelto la situación con la Federación Internacional de Automovilismo (FIA) , según",
@@ -21910,6 +21269,22 @@
       "williams"
      ],
      "own": true
+    },
+    {
+     "title": "Alonso no podrá hacer test para el Dakar en diciembre: \"Pagaré el precio\"",
+     "url": "https://es.motorsport.com/f1/news/alonso-no-test-dakar-diciembre-pagar-precio/10879337/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Fernando Alonso afrontará la última carrera de la temporada 2026 de Fórmula 1 en Abu Dhabi con la vista puesta también en su próximo gran reto fuera del mundial: pensando únicamente en el Rally Dakar. El asturiano reconoció tras e",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6lmAel40/s6/fernando-alonso-aston-martin-r.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 6 h",
+     "ts": 1796031739.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": false
     }
    ],
    "photo": "assets/drivers/gasly.jpg",
@@ -21967,7 +21342,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6lmAeEN0/s6/fernando-alonso-aston-martin-r.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 5 h",
+     "age": "hace 22 h",
      "ts": 1795976040.0,
      "teams": [
       "aston_martin",
@@ -21985,7 +21360,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/26/6b0809cd2fce3.jpeg",
      "date": "2026-11-26",
      "date_human": "26 nov",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1795692771.0,
      "teams": [
       "haas"
@@ -22001,7 +21376,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/08/13/6a7ded1a04746.png",
      "date": "2026-11-24",
      "date_human": "24 nov",
-     "age": "hace 5 d",
+     "age": "hace 6 d",
      "ts": 1795520145.0,
      "teams": [
       "haas"
@@ -22017,7 +21392,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0JXR5VRY/s6/oliver-bearman-haas-f1-team.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 10 h",
+     "age": "hace 1 d",
      "ts": 1795958320.0,
      "teams": [
       "haas"
@@ -22050,7 +21425,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2GdKBmOY/s6/rafael-camara-haas-f1-team-lan-3.jpg",
      "date": "2026-11-26",
      "date_human": "26 nov",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1795695217.0,
      "teams": [
       "haas"
@@ -22094,23 +21469,6 @@
    "prev": [],
    "news": [
     {
-     "title": "Desestimada la apelación de Audi contra Tsunoda en Monza: los motivos",
-     "url": "https://es.motorsport.com/f1/news/desestimada-apelacion-audi-tsunoda-monza/10878382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Más de dos meses después de la carrera de Fórmula 1 en Monza, por fin se ha confirmado el resultado. Audi creía que Yuki Tsunoda —quien regresó a la parrilla con Racing Bulls para sustituir a Liam Lawson tras el ascenso de éste a ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
-     "date": "2026-11-27",
-     "date_human": "27 nov",
-     "age": "hace 2 d",
-     "ts": 1795804639.0,
-     "teams": [
-      "audi",
-      "rb"
-     ],
-     "own": true
-    },
-    {
      "title": "Rafael Camara handed grid drop for impeding Gabriel Bortoleto in Qatar F1 qualifying",
      "url": "https://www.motorsport.com/f1/news/rafael-camara-handed-grid-drop-for-impeding-gabriel-bortoleto-in-qatar-f1-qualifying/10878798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
      "desc": "Haas rookie Rafael Camara has received a three-place grid drop for impeding fellow Brazilian Gabriel Bortoleto in qualifying at Formula 1's Qatar Grand Prix. Approaching the Lusail circuit's final corner on his first Q2 run, Audi'",
@@ -22123,22 +21481,6 @@
      "ts": 1795897595.0,
      "teams": [
       "haas",
-      "audi"
-     ],
-     "own": true
-    },
-    {
-     "title": "Camara handed three-place grid drop for impeding Bortoleto | Formula 1",
-     "url": "https://www.racefans.net/2026/11/28/camara-handed-three-place-grid-drop-for-impeding-bortoleto/",
-     "desc": "The stewards have handed Rafael Camara a three-place grid penalty for the Qatar Grand Prix.",
-     "source": "RaceFans",
-     "lang": "en",
-     "image": null,
-     "date": "2026-11-28",
-     "date_human": "28 nov",
-     "age": "hace 1 d",
-     "ts": 1795896531.0,
-     "teams": [
       "audi"
      ],
      "own": true
@@ -22232,7 +21574,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c84f4b319a.r_d.745-658-0.jpeg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 2 h",
+     "age": "hace 19 h",
      "ts": 1795986510.0,
      "teams": [
       "williams"
@@ -22248,7 +21590,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/27Nob9v0/s6/carlos-sainz-williams.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 4 h",
+     "age": "hace 22 h",
      "ts": 1795977002.0,
      "teams": [
       "williams"
@@ -22264,7 +21606,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6lmAeEN0/s6/fernando-alonso-aston-martin-r.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 5 h",
+     "age": "hace 22 h",
      "ts": 1795976040.0,
      "teams": [
       "aston_martin",
@@ -22282,7 +21624,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVj44MY/s6/carlos-sainz-williams.jpg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 11 h",
+     "age": "hace 1 d",
      "ts": 1795951864.0,
      "teams": [
       "williams"
@@ -22371,6 +21713,70 @@
    ],
    "news": [
     {
+     "title": "Honda tropieza con la misma piedra para desgracia de Fernando Alonso",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261130/1004257472/honda-tropieza-piedra-desgracia-alonso-tuvimos-problema-brasil-mexico.html",
+     "desc": "El GP de Qatar volvió a ser un dolor de muelas terrible para Aston Martin . De nuevo, y como viene siendo habitual en este tramo final de temporada, tanto Fernando Alonso como Lance Stroll no pudieron acabar la carrera. El ovetens",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/29/6b0c6646d9439.jpeg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 1 h",
+     "ts": 1796056224.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
+     "title": "Honda F1 explica la crisis final de fiabilidad de Aston Martin y teme que afecte a 2027",
+     "url": "https://es.motorsport.com/f1/news/honda-explica-crisis-final-fiabilidad-aston-afectar-2027/10879429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Honda ha puesto algo más de luz sobre la crisis de fiabilidad que está castigando a Aston Martin en la recta final de la temporada 2026. Los problemas con la batería de la unidad de potencia se han convertido en un quebradero de c",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6O7zbE56/s6/fernando-alonso-aston-martin-r.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 3 h",
+     "ts": 1796042941.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
+     "title": "Stroll podría no correr en Abu Dhabi por dolores de espalda; ¿Quién sería su sustituto?",
+     "url": "https://es.motorsport.com/f1/news/stroll-podria-no-correr-abu-dhabi-sustituto/10879376/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "La participación Lance Stroll en la última carrera de la temporada de este fin de semana en Abu Dhabi está en duda tras retirarse del GP de Qatar por un dolor de espalda. El piloto canadiense, de 28 años, solo completó 25 de las 5",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2jEAekE0/s6/lance-stroll-aston-martin-raci.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 5 h",
+     "ts": 1796035579.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
+     "title": "Alonso no podrá hacer test para el Dakar en diciembre: \"Pagaré el precio\"",
+     "url": "https://es.motorsport.com/f1/news/alonso-no-test-dakar-diciembre-pagar-precio/10879337/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Fernando Alonso afrontará la última carrera de la temporada 2026 de Fórmula 1 en Abu Dhabi con la vista puesta también en su próximo gran reto fuera del mundial: pensando únicamente en el Rally Dakar. El asturiano reconoció tras e",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6lmAel40/s6/fernando-alonso-aston-martin-r.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 6 h",
+     "ts": 1796031739.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "Otro problema para Fernando Alonso: \"Me dijeron que parara y que saliera del coche de un salto, sin tocar el coche al pisar el suelo\"",
      "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257093/problema-fernando-alonso-me-dijeron-parara-saliera-coche-salto-tocar-coche-pisar-suelo.html",
      "desc": "Fernando Alonso tuvo que abandonar en la vuelta 37 del GP de Qatar de Fórmula 1 2026 de este domingo debido al enésimo problema en su unidad de potencia Honda, otra vez, en la batería Tras ello, en declaraciones a la prensa escrit",
@@ -22379,7 +21785,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c7702a8d76.r_d.1368-477-0.jpeg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 2 h",
+     "age": "hace 20 h",
      "ts": 1795984042.0,
      "teams": [
       "aston_martin"
@@ -22387,7 +21793,7 @@
      "own": true
     },
     {
-     "title": "Una pieza de carbono le quita la victoria a Russell y se la entrega a Kimi; Alonso abandona",
+     "title": "Una pieza de carbono le quita la victoria a Russell en Qatar y se la entrega a Kimi Antonelli; Alonso abandona",
      "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257053/trozo-corchopan-le-quita-victoria-russell-qatar-entrega-kimi-antonelli-alonso-abandona.html",
      "desc": "Lo ocurrido en el GP de Qatar de F1 define a la perfección lo que ha sido la temporada 2026 de F1 para George Russell y Kimi Antonelli, al volante del coche dominador. El italiano se vio beneficiado de nuevo por la suerte del camp",
      "source": "Mundo Deportivo",
@@ -22395,79 +21801,11 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c5ab4d84c0.r_d.1154-1303-0.jpeg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 4 h",
+     "age": "hace 22 h",
      "ts": 1795977072.0,
      "teams": [
       "mercedes",
       "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Por qué Alonso se siente un \"pilotazo\" en el Aston pese a \"no poder adelantar a nadie\"",
-     "url": "https://es.motorsport.com/f1/news/alonso-declaraciones-carrera-qatar-2026/10879160/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Fernando Alonso se acercaba a los Williams y los Haas F1 en las curvas de Losail lo bastante rápido como para sentirse un pilotazo. Llegaba la recta y se le pasaba. Así resumió el asturiano otra tarde cuesta arriba para Aston Mart",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6lmAeEN0/s6/fernando-alonso-aston-martin-r.jpg",
-     "date": "2026-11-29",
-     "date_human": "29 nov",
-     "age": "hace 5 h",
-     "ts": 1795976040.0,
-     "teams": [
-      "aston_martin",
-      "haas",
-      "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "Alonso explica cómo el motor Honda hace parecer lento al Aston Martin también en curva",
-     "url": "https://es.motorsport.com/f1/news/alonso-explica-aston-martin-curva-motor/10878989/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Probablemente Fernando Alonso esté contando los días para acabar esta tormentosa temporada en la que fin de semana a fin de semana tiene que lidiar con un motor Honda poco potente que le deja indefenso ante sus rivales. En Qatar s",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2jEAemb0/s6/fernando-alonso-aston-martin-r.jpg",
-     "date": "2026-11-29",
-     "date_human": "29 nov",
-     "age": "hace 10 h",
-     "ts": 1795958382.0,
-     "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Fernando Alonso, lastrado por el motor Honda: \"Cómo se puede remontar? No se puede de ninguna manera, perdemos dos segundos en recta\"",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261128/1004256781/fernando-alonso-lastrado-motor-honda-hay-equipos-haciendo-mal-ano-parece-no-buscar-positividad-siempre-hay-esperanza-remontar-no-ninguna-manera-perdemos-dos-segundos-recta.html",
-     "desc": "Fernando Alonso terminó 19º en la clasificación del GP de Qatar de Fórmula 1 de este sábado, en una sesión en la que jamás tuvo opciones de pelear por acercarse al tiempo de corte de Q2. Se quedó a unas cuatro décimas del 16º en Q",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b3867b859c.r_d.569-442-0.jpeg",
-     "date": "2026-11-28",
-     "date_human": "28 nov",
-     "age": "hace 1 d",
-     "ts": 1795901333.0,
-     "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Russell despierta con la pole en Qatar y Kimi Antonelli se enfada; Alonso y Sainz, atrás",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261128/1004256748/russell-despierta-pole-qatar-kimi-enfada-alonso-sainz.html",
-     "desc": "George Russell despertó. Kimi Antonelli partía como el gran favorito a hacerse con la pole en el GP de Qatar de F1 2026 en la clasificación de este sábado después de superar a su compañero en todas las sesiones de entrenamientos l",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b214565de4.r_d.1384-991-0.jpeg",
-     "date": "2026-11-28",
-     "date_human": "28 nov",
-     "age": "hace 1 d",
-     "ts": 1795896818.0,
-     "teams": [
-      "mercedes",
-      "aston_martin",
-      "williams"
      ],
      "own": true
     }
@@ -22508,18 +21846,67 @@
    "prev": [],
    "news": [
     {
-     "title": "Mike Krack, director de operaciones de Aston Martin: \"Sabíamos que no íbamos a tener un rendimiento espectacular y solo queríamos llegar a meta y ver si podíamos luchar con Cadillac\"",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261123/1004254648/mike-krack-director-operaciones-aston-martin-sabiamos-no-ibamos-rendimiento-espectacular-queriamos-llegar-meta-ver-podiamos-luchar-cadillac.html",
-     "desc": "Sabían que iban a sufrir y realmente el GP de Las Vegas fue un calvario para Aston Martin. Las larguísimas rectas del circuito estadounidense eran un reto demasiado duro para un motor Honda cuyo rendimiento es muy deficiente en co",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/22/6b02b2ec34f1e.jpeg",
-     "date": "2026-11-23",
-     "date_human": "23 nov",
-     "age": "hace 6 d",
-     "ts": 1795465397.0,
+     "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
+     "url": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "desc": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares, one year into its F1 tenure, is \"exactly what we didn't want\" when F1 accepted an 11th expansion team, calling the team \"all show, no substance\". Cadill",
+     "source": "Motorsport.com",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/YN7vjra6/s6/sergio-perez-cadillac-racing.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 1 h",
+     "ts": 1796050775.0,
      "teams": [
-      "aston_martin",
+      "mercedes",
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
+     "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "desc": "Mercedes CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally ",
+     "source": "Autosport",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 1 h",
+     "ts": 1796050590.0,
+     "teams": [
+      "mercedes",
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Toto Wolff attacks Cadillac F1 owner for being “all show, no substance”",
+     "url": "https://www.crash.net/f1/news/1111568/1/toto-wolff-attacks-cadillac-f1-owner-being-all-show-no-substance",
+     "desc": "Toto Wolff speaks out strongly about a potential sale of the Cadillac F1 team.",
+     "source": "Crash.net",
+     "lang": "en",
+     "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1446920_hires.jpg?width=1200",
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 2 h",
+     "ts": 1796047071.0,
+     "teams": [
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Spotlight: Wolff criticises “all show, no substance” Cadillac shareholders over sale reports | Brief",
+     "url": "https://www.racefans.net/2026/11/30/spotlight-wolff-criticises-all-show-no-substance-cadillac-shareholders-over-sale-reports/",
+     "desc": "Cadillac sale rumours \"exactly what we didn’t want\" - Wolff",
+     "source": "RaceFans",
+     "lang": "en",
+     "image": null,
+     "date": "2026-11-30",
+     "date_human": "30 nov",
+     "age": "hace 4 h",
+     "ts": 1796038870.0,
+     "teams": [
       "cadillac"
      ],
      "own": true
@@ -22549,7 +21936,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6b8Zy8v2/s6/george-russell-mercedes-pierre-2.jpg",
      "date": "2026-11-22",
      "date_human": "22 nov",
-     "age": "hace 7 d",
+     "age": "hace 8 d",
      "ts": 1795338706.0,
      "teams": [
       "mercedes",
@@ -22589,7 +21976,7 @@
    "last_team": null,
    "bio": "Andrea Kimi Antonelli (italiano, 20 años) pilota para Mercedes en la temporada 2026. Es líder del mundial con 427 puntos y suma 10 victorias.",
    "photo": "assets/drivers/antonelli.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-2.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/6AlvVP1Y/s6/andrea-kimi-antonelli-mercedes.jpg"
   },
   {
    "id": "max_verstappen",
@@ -22667,7 +22054,7 @@
    "last_team": null,
    "bio": "Lewis Hamilton (británico, 41 años) pilota para Ferrari en la temporada 2026. Es cuarto del mundial con 275 puntos y ha logrado una victoria.",
    "photo": "assets/drivers/hamilton.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YMXb1Mv2/s6/lewis-hamilton-ferrari.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/YBVjgX8Y/s6/lewis-hamilton-ferrari.jpg"
   },
   {
    "id": "norris",
@@ -23030,7 +22417,7 @@
    "last_team": null,
    "bio": "Fernando Alonso (español, 45 años) pilota para Aston Martin en la temporada 2026. Es 18º del mundial con 7 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/alonso.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/6lmAeEN0/s6/fernando-alonso-aston-martin-r.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/6lmAel40/s6/fernando-alonso-aston-martin-r.jpg"
   },
   {
    "id": "albon",
@@ -23132,7 +22519,7 @@
    "last_team": null,
    "bio": "Lance Stroll (canadiense, 28 años) pilota para Aston Martin en la temporada 2026. Es 22º del mundial con 0 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/stroll.jpg",
-   "press_photo": null
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/2jEAekE0/s6/lance-stroll-aston-martin-raci.jpg"
   },
   {
    "id": "bottas",
@@ -23215,6 +22602,114 @@
  ],
  "news": [
   {
+   "title": "Honda tropieza con la misma piedra para desgracia de Fernando Alonso",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261130/1004257472/honda-tropieza-piedra-desgracia-alonso-tuvimos-problema-brasil-mexico.html",
+   "desc": "El GP de Qatar volvió a ser un dolor de muelas terrible para Aston Martin . De nuevo, y como viene siendo habitual en este tramo final de temporada, tanto Fernando Alonso como Lance Stroll no pudieron acabar la carrera. El ovetens",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/29/6b0c6646d9439.jpeg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 1 h",
+   "ts": 1796056224.0,
+   "teams": [
+    "aston_martin"
+   ]
+  },
+  {
+   "title": "¡Antonelli podrá correr con Verstappen en Nurburgring! Wolff da el visto bueno",
+   "url": "https://es.motorsport.com/f1/news/antonelli-podra-correr-verstappen-nurburging-wolff/10879338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Andrea Kimi Antonelli y Max Verstappen, compañeros de equipo. Una situación que podría hacerse realidad ya el año que viene, pero lejos del paddock de la Fórmula 1. El sueño de Antonelli de compartir coche con Verstappen en una ca",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvVP1Y/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 1 h",
+   "ts": 1796049247.0,
+   "teams": [
+    "mercedes",
+    "red_bull"
+   ]
+  },
+  {
+   "title": "Hamiton afirma que Ferrari pierde 40 CV; Vasseur responde y avisa del riesgo para 2027",
+   "url": "https://es.motorsport.com/f1/news/hamilton-ferrari-pierde-40cv-vasseur-responde-riesgo/10879311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Ferrari ha logrado el mejor resultado al que podía aspirar desde el momento en que quedó claro que Mercedes sería el equipo a batir en 2026. La certeza matemática del segundo puesto en la clasificación de constructores, conseguida",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NobLR0/s6/charles-leclerc-ferrari.jpg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 2 h",
+   "ts": 1796047857.0,
+   "teams": [
+    "ferrari",
+    "mercedes"
+   ]
+  },
+  {
+   "title": "Honda F1 explica la crisis final de fiabilidad de Aston Martin y teme que afecte a 2027",
+   "url": "https://es.motorsport.com/f1/news/honda-explica-crisis-final-fiabilidad-aston-afectar-2027/10879429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Honda ha puesto algo más de luz sobre la crisis de fiabilidad que está castigando a Aston Martin en la recta final de la temporada 2026. Los problemas con la batería de la unidad de potencia se han convertido en un quebradero de c",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/6O7zbE56/s6/fernando-alonso-aston-martin-r.jpg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 3 h",
+   "ts": 1796042941.0,
+   "teams": [
+    "aston_martin"
+   ]
+  },
+  {
+   "title": "¿Quién durmió mejor anoche tras Qatar F1: Toto Wolff",
+   "url": "https://es.motorsport.com/f1/news/quien-durmio-mejor-qatar-toto-wolgg/10879391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "¡Menuda oferta! \"Decidme si queréis que le deje pasar al final\", dijo Andrea Kimi Antonelli por radio al muro de boxes de Mercedes cuando faltaban 14 vueltas para el final del Gran Premio de Qatar. Esto dejó boquiabiertos a probab",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNLpG2/s6/toto-wolff-mercedes.jpg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 4 h",
+   "ts": 1796038681.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
+   "title": "Stroll podría no correr en Abu Dhabi por dolores de espalda; ¿Quién sería su sustituto?",
+   "url": "https://es.motorsport.com/f1/news/stroll-podria-no-correr-abu-dhabi-sustituto/10879376/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "La participación Lance Stroll en la última carrera de la temporada de este fin de semana en Abu Dhabi está en duda tras retirarse del GP de Qatar por un dolor de espalda. El piloto canadiense, de 28 años, solo completó 25 de las 5",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAekE0/s6/lance-stroll-aston-martin-raci.jpg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 5 h",
+   "ts": 1796035579.0,
+   "teams": [
+    "aston_martin"
+   ]
+  },
+  {
+   "title": "Lewis Hamilton, sobre Leclerc: \"No tengo por qué levantar el pie cuando él se va largo, así que no es mi problema\"",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261130/1004257184/lewis-hamilton-sobre-leclerc-no-levantar-pie-asi-no-mi-problema-no-habia-acuerdo-dijera-no-podia-paarle-situacion.html",
+   "desc": "Ferrari estuvo muy lejos del triunfo en el GP de Qatar de F1 , a años luz del gran dominador, el equipo Mercedes. Pero es que además, en un asfalto liso en el que el coche rojo no fue nada bien, y en una pista donde su falta de po",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0cae6aab51e.r_d.1006-420-0.jpeg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 9 h",
+   "ts": 1796021400.0,
+   "teams": [
+    "ferrari",
+    "mercedes"
+   ]
+  },
+  {
    "title": "Carlos Sainz: \"Estoy contento con mi carrera, mi salida y mis tandas, pero esta es una de esas carreras que no luce\"",
    "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257105/carlos-sainz-contento-mi-carrera-mi-salida-mis-tandas-carreras-no-luce.html",
    "desc": "Carlos Sainz terminó 15º en el GP de Qatar de F1 2026 , una carrera en la que no pudo hacer más con un Williams que sufre en todo tipo de curvas, y que en este trazado, como en la gran mayoría del curso, no le permitía pelear por ",
@@ -23223,7 +22718,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c84f4b319a.r_d.745-658-0.jpeg",
    "date": "2026-11-29",
    "date_human": "29 nov",
-   "age": "hace 2 h",
+   "age": "hace 19 h",
    "ts": 1795986510.0,
    "teams": [
     "williams"
@@ -23238,40 +22733,10 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c7702a8d76.r_d.1368-477-0.jpeg",
    "date": "2026-11-29",
    "date_human": "29 nov",
-   "age": "hace 2 h",
+   "age": "hace 20 h",
    "ts": 1795984042.0,
    "teams": [
     "aston_martin"
-   ]
-  },
-  {
-   "title": "Piastri recupera sensaciones con el McLaren en Qatar: \"Cada vez me sale más natural\"",
-   "url": "https://es.motorsport.com/f1/news/piastri-declaraciones-carrera-qatar-2026/10879225/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "A Oscar Piastri le sentó bien volver a tener un fin de semana normal. En un año en el que a menudo ha tenido que preguntarse qué cambiar de su pilotaje para sacar partido al McLaren, en Qatar le bastó con afinar unos detalles y sa",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren.jpg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 3 h",
-   "ts": 1795982292.0,
-   "teams": [
-    "mclaren"
-   ]
-  },
-  {
-   "title": "Verstappen revela sus daños en Qatar: \"Me perforó medio coche\"",
-   "url": "https://es.motorsport.com/f1/news/declaraciones-verstappen-carrera-qatar-2026/10879215/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Max Verstappen se marchó del GP de Qatar 2026 con la segunda posición en el mundial de pilotos sellada. Aunque no considera eso como una consolación, no es un mal resultado en un fin de semana complicado para Red Bull, con varios ",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7vOVb6/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 3 h",
-   "ts": 1795981245.0,
-   "teams": [
-    "red_bull"
    ]
   },
   {
@@ -23283,183 +22748,106 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/11/6af4a05d55337.jpeg",
    "date": "2026-11-29",
    "date_human": "29 nov",
-   "age": "hace 3 h",
+   "age": "hace 20 h",
    "ts": 1795980950.0,
    "teams": [
     "mercedes"
    ]
   },
   {
-   "title": "Hamilton justifica su adelantamiento a Leclerc: \"Si se va largo, no es mi problema\"",
-   "url": "https://es.motorsport.com/f1/news/hamilton-declaraciones-carrera-qatar-2026/10879206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Misión cumplida. Ferrari ha asegurado matemáticamente la segunda posición en el campeonato de constructores de la temporada 2026, a pesar de que todavía queda una carrera por disputarse. En el Circuito Internacional de Losail, gra",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXb1Mv2/s6/lewis-hamilton-ferrari.jpg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 3 h",
-   "ts": 1795980815.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "El sorprendente gesto de deportividad de Kimi Antonelli",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257076/sorprendente-gesto-deportividad-kimi-antonelli-mala-suerte-companero-decidme-dejo-pasar-final.html",
-   "desc": "Kimi Antonelli lleva tiempo avisando de que no solo quiere ser recordado por su pilotaje, talento, y número de victorias o títulos que pueda conquistar en la F1 . Asegura desde hace tiempo que quiere que la gente también le recuer",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/29/6b0c6b219a312.jpeg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 3 h",
-   "ts": 1795980508.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Antonelli: \"Era el más rápido, pero estaba dispuesto a cederle la victoria a Russell\"",
-   "url": "https://es.motorsport.com/f1/news/declaraciones-antonelli-carrera-qatar-2026/10879200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "La décima victoria de la temporada de Andrea Kimi Antonelli llegó por todo lo alto, gracias a un Mercedes que en Qatar resultó inalcanzable para todos, hasta el punto de terminar con medio minuto de ventaja sobre el resto del grup",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 4 h",
-   "ts": 1795979783.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Russell, hundido tras otro golpe de mala suerte: \"Ha sido inaceptable\"",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261129/1004257072/russell-hundido-golpe-mala-suerte-sido-inaceptable-ejemplifica-sido-ano-mi.html",
-   "desc": "El Gran Premio de Qatar de Fórmula 1 volvió a dejar un sabor agridulce para George Russell . A pesar de cruzar la línea de meta en el podio y asegurar un valioso doblete para Mercedes junto a su compañero de equipo, Kimi Antonelli",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/06/6ac5114cd8383.jpeg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 4 h",
-   "ts": 1795979564.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Los cambios que Norris pide para el circuito de Qatar: \"Adelantar es imposible\"",
-   "url": "https://es.motorsport.com/f1/news/norris-declaraciones-carrera-qatar-2026/10879189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "A Lando Norris le duró menos la tercera plaza en Qatar que la esperanza de recuperarla. Su McLaren patinó al apagarse el semáforo, perdió varias posiciones de golpe y se pasó el resto de la tarde intentando deshacer lo que había o",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZXK9K6/s6/lando-norris-mclaren.jpg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 4 h",
-   "ts": 1795979314.0,
-   "teams": [
-    "mclaren"
-   ]
-  },
-  {
-   "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
-   "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixt",
-   "source": "Autosport",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 1 h",
-   "ts": 1795990378.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Hamilton says he was stuck in VSC mode after the restart | Formula 1",
-   "url": "https://www.racefans.net/2026/11/29/hamilton-says-he-was-stuck-in-vsc-mode-after-the-restart/",
-   "desc": "Lewis Hamilton said he lost a position to his team mate because the Virtual Safety Car mode on his car did not cancel when it should have done.",
-   "source": "RaceFans",
-   "lang": "en",
-   "image": null,
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 1 h",
-   "ts": 1795990260.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "What was the \"crazy\" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP?",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixt",
-   "source": "Motorsport.com",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/6lmAeKL0/s6/lewis-hamilton-ferrari.jpg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 1 h",
-   "ts": 1795990228.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car | Brief",
-   "url": "https://www.racefans.net/2026/11/29/video-russell-shows-the-part-of-lindblads-wing-which-became-stuck-to-his-car/",
-   "desc": "Russell shows how Lindblad's wing stuck in his car",
-   "source": "RaceFans",
-   "lang": "en",
-   "image": null,
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 1 h",
-   "ts": 1795989565.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
-   "url": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Although McLaren has gained points on Red Bull in the battle for third place in the Formula 1 constructors' championship and heads into the season finale in Abu Dhabi level on points, the weekend in Qatar could have gone even bett",
-   "source": "Motorsport.com",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAeON0/s6/max-verstappen-red-bull-racing-2.jpg",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
-   "age": "hace 2 h",
-   "ts": 1795986207.0,
-   "teams": [
-    "red_bull",
-    "mclaren"
-   ]
-  },
-  {
-   "title": "Lance Stroll in doubt for Abu Dhabi GP after back injury forces Qatar retirement",
-   "url": "https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement",
-   "desc": "Lance Stroll's participation in the season-ending Abu Dhabi Grand Prix is up in the air.",
+   "title": "Kimi Antonelli joins exclusive club of elite drivers with milestone F1 win",
+   "url": "https://www.crash.net/f1/news/1111573/1/kimi-antonelli-joins-exclusive-club-elite-drivers-milestone-f1-win",
+   "desc": "Kimi Antonelli has just joined a very exclusive F1 club.",
    "source": "Crash.net",
    "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457821_hires.jpg?width=1200",
-   "date": "2026-11-29",
-   "date_human": "29 nov",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458345_hires.jpg?width=1200",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 1 h",
+   "ts": 1796052483.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
+   "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
+   "url": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares, one year into its F1 tenure, is \"exactly what we didn't want\" when F1 accepted an 11th expansion team, calling the team \"all show, no substance\". Cadill",
+   "source": "Motorsport.com",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7vjra6/s6/sergio-perez-cadillac-racing.jpg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 1 h",
+   "ts": 1796050775.0,
+   "teams": [
+    "mercedes",
+    "cadillac"
+   ]
+  },
+  {
+   "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
+   "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "Mercedes CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally ",
+   "source": "Autosport",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 1 h",
+   "ts": 1796050590.0,
+   "teams": [
+    "mercedes",
+    "cadillac"
+   ]
+  },
+  {
+   "title": "Liam Lawson ‘a bit rude to say the least’ in Arvid Lindblad Qatar GP clash",
+   "url": "https://www.crash.net/f1/news/1111571/1/liam-lawson-bit-rude-say-least-arvid-lindblad-qatar-gp-clash",
+   "desc": "Arvid Lindblad and Liam Lawson react to their clash in Qatar.",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458413_hires.jpg?width=1200",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 1 h",
+   "ts": 1796049739.0,
+   "teams": [
+    "rb"
+   ]
+  },
+  {
+   "title": "Fernando Alonso: Dakar challenger \"more robust\" than Aston Martin F1 car",
+   "url": "https://www.motorsport.com/f1/news/fernando-alonso-dakar-challenger-more-robust-than-aston-martin-f1-car/10879411/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "Fernando Alonso was once again complaining following the Qatar Grand Prix as he joked that his upcoming Dakar challenger is “more robust” than his Aston Martin Formula 1 car. The world champion retired after 34 of the scheduled 57",
+   "source": "Motorsport.com",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmAeEN0/s6/fernando-alonso-aston-martin-r.jpg",
+   "date": "2026-11-30",
+   "date_human": "30 nov",
    "age": "hace 2 h",
-   "ts": 1795985549.0,
+   "ts": 1796048625.0,
    "teams": [
     "aston_martin"
    ]
+  },
+  {
+   "title": "Spotlight: Wolff criticises “all show, no substance” Cadillac shareholders over sale reports | Brief",
+   "url": "https://www.racefans.net/2026/11/30/spotlight-wolff-criticises-all-show-no-substance-cadillac-shareholders-over-sale-reports/",
+   "desc": "Cadillac sale rumours \"exactly what we didn’t want\" - Wolff",
+   "source": "RaceFans",
+   "lang": "en",
+   "image": null,
+   "date": "2026-11-30",
+   "date_human": "30 nov",
+   "age": "hace 4 h",
+   "ts": 1796038870.0,
+   "teams": [
+    "cadillac"
+   ]
   }
  ],
- "news_pool": 275,
+ "news_pool": 274,
  "history": [
   {
    "year": 2025,
