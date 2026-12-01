@@ -2061,7 +2061,7 @@ html[data-theme="light"] {
   --ink: #111318;
   --fg: #111318;
   --dim: #4f5661;
-  --dim-2: #6d7480;
+  --dim-2: #5b626d;
   --line: rgba(17, 19, 24, .12);
   --line-2: rgba(17, 19, 24, .22);
   color-scheme: light;
@@ -2126,7 +2126,10 @@ html[data-theme="light"] .bar:hover { background: rgba(17,19,24,.05); }
 html[data-theme="light"] .bar .track { background: rgba(17,19,24,.10); }
 html[data-theme="light"] .team-stats div { border-right-color: var(--line); }
 html[data-theme="light"] .champ { color: #fff; }
-html[data-theme="light"] .statement { background: #111318; }
+html[data-theme="light"] .statement { background: #14171d; color: #f2f4f7; }
+html[data-theme="light"] .statement p { color: #f2f4f7; }
+html[data-theme="light"] .statement .attribution { color: rgba(255,255,255,.66); }
+html[data-theme="light"] .statement .attribution::before { background: var(--gp); }
 html[data-theme="light"] .foot { background: #eae8e2; border-top-color: var(--line-2); }
 html[data-theme="light"] .foot p, html[data-theme="light"] .foot-bot, html[data-theme="light"] .foot-links a { color: #545a64; }
 html[data-theme="light"] .heritage, html[data-theme="light"] .duel { background: #fff; }
@@ -2239,3 +2242,73 @@ html[data-theme="light"] body[class*="t-"] .title-chip { color: #b9c0ca; }
 .attr-note{margin-top:12px;font-size:9.5px;line-height:1.8;opacity:.48;max-width:80ch}
 html[data-theme="light"] .attr{border-top-color:rgba(0,0,0,.12)}
 @media (max-width:760px){ .attr ul{columns:1} .attr li{font-size:11px} }
+
+/* ==========================================================================
+   LEGIBILIDAD · suelo tipográfico y contraste del tema claro
+   ========================================================================== */
+
+/* ninguna etiqueta por debajo de 11 px: se compensa con tracking, no con tamaño */
+.gp-tag, .hero-kicker, .edge-label, .nav-round, .eyebrow, .mono, .sec-num,
+.badge, .cc-meta, .moment-tag, .champ-kind, .champ-state, .champ-meta,
+.champ-gap, .champ-cell em, .attribution, .s-kind, .s-sub, .cmp-label,
+.cmp-side span, .countdown span, .hero-meta div span, .title-chip,
+.foot-bot, .foot-legal, .attr summary, .attr li, .attr-note, .src-note,
+.dhero-quick, .th-kicker, .team-facts span, .qual-table thead th,
+.ncard-src, .ncard-body .src, .podium-mini span, .bar .name small, .tile .tpos,
+.tile .tfoot span, .dcard-meta .team, .dcard-foot span, .mosaic-item figcaption span,
+.gp-when, .gp-card small, .gp-card em, .statement .attribution, .cal-row .meta,
+.circ-card-body .cc-meta, .news-card .src {
+  font-size: max(11px, .68rem);
+}
+
+/* titular hueco: blanco sobre la foto, tinta sobre papel */
+:root { --hollow-line: rgba(255, 255, 255, .5); }
+html[data-theme="light"] { --hollow-line: rgba(17, 19, 24, .36); }
+.hollow { color: transparent; -webkit-text-stroke: 1.4px var(--hollow-line); }
+
+/* --- modo claro: toda superficie oscura conserva texto claro --- */
+html[data-theme="light"] .gp-tag,
+html[data-theme="light"] .gp-ribbon .gp-tag {
+  background: color-mix(in srgb, var(--gp) 86%, #08120f);
+  color: #07120f;
+}
+
+html[data-theme="light"] .circ-card .badge { background: rgba(7, 8, 10, .88); color: #fff; }
+html[data-theme="light"] .circ-card-body h3 { color: #fff; }
+html[data-theme="light"] .circ-card-body .cc-meta { color: #c3c9d2; }
+html[data-theme="light"] .circ-card.next .badge { background: var(--brand); color: #140a04; }
+
+html[data-theme="light"] .moment-tag {
+  background: color-mix(in srgb, var(--tag, #2a2e36) 58%, #06070a);
+  color: #fff;
+}
+
+html[data-theme="light"] .champ { color: var(--ink); }
+html[data-theme="light"] .champ h3 { color: var(--ink); }
+html[data-theme="light"] .champ-kind { color: #5b626d; }
+html[data-theme="light"] .champ-meta { color: #4f5661; }
+html[data-theme="light"] .champ-meta b { color: var(--ink); }
+html[data-theme="light"] .champ-state.live { color: color-mix(in srgb, var(--c) 68%, #111318); }
+
+html[data-theme="light"] .tile .tpos { color: rgba(255, 255, 255, .9); }
+html[data-theme="light"] .tile .tfoot span { color: rgba(255, 255, 255, .9); }
+
+/* las tarjetas oscuras con foto mantienen su velo también en claro */
+html[data-theme="light"] .cc-body, html[data-theme="light"] .res-time { color: #fff; }
+
+/* el carril del menú se encoge dentro de la barra: su exceso se desplaza dentro,
+   no empuja el documento (a 768–1180 px provocaba 182 px de scroll lateral) */
+.nav-in { min-width: 0; }
+.nav-links { flex-shrink: 1; min-width: 0; max-width: 100%; }
+
+/* etiquetas de tabla y de calendario: mismo suelo de 11 px */
+thead th, .qual-table thead th, .year-stats span, .cal-row .circ-link, .cal-row small,
+.cal-row .st, .dcard-pos, .circ-card .badge, .year-races, .year-more summary { font-size: max(11px, .68rem); }
+.fh-mark span, .fh-mark i { font-size: 9.5px; }
+
+/* suelo definitivo para cabeceras de tabla y fichas densas */
+thead th, .podium-mini span, .moment .podium-mini span, .chip-btn, .pc-meta { font-size: max(11px, .68rem) !important; }
+
+/* fecha del GP en la tarjeta de circuito: legible también sobre la tarjeta oscura */
+.cc-date { color: var(--dim); }
+html[data-theme="light"] .circ-card .cc-date { color: #c3c9d2; }
