@@ -358,12 +358,14 @@ def human_date(iso: str) -> str:
 def race_week(site: dict) -> dict:
     """Devuelve el GP cuya semana está en curso, o None fuera de semana de carreras.
 
-    La semana va del lunes anterior a la carrera hasta el día de la carrera.
+    La ventana va del jueves anterior a la carrera hasta el día de la carrera:
+    antes del jueves el sitio se ve neutro y el color del GP solo entra cuando
+    arranca el fin de semana.
     """
     today = date.today()
     for race in site["calendar"]:
         d = date.fromisoformat(race["date"])
-        start = d - timedelta(days=6)
+        start = d - timedelta(days=3)
         if start <= today <= d:
             theme = GP_THEMES.get(race.get("circuit_id", ""), GP_DEFAULT)
             return {
