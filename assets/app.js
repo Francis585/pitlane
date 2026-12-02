@@ -87,6 +87,7 @@
     const labEl = document.querySelector('[data-hero-label]');
     // el resto de imágenes se cargan después, cuando la página ya está lista
     const hydrate = () => slides.forEach((s) => {
+      s.loading = 'eager'; // ocultas por opacidad: con lazy no se descargan y el fundido salía en negro
       if (s.dataset.srcset) { s.srcset = s.dataset.srcset; delete s.dataset.srcset; }
       if (s.dataset.src && !s.src) { s.src = s.dataset.src; delete s.dataset.src; }
     });
@@ -95,9 +96,12 @@
 
     if (slides.length > 1) {
       let i = 0;
+      const ready = (s) => s.complete && s.naturalWidth > 0;
       setInterval(() => {
+        const next = (i + 1) % slides.length;
+        if (!ready(slides[next])) return; // si aún no ha cargado, no se cambia: evita el fundido en negro
         slides[i].classList.remove('is-on');
-        i = (i + 1) % slides.length;
+        i = next;
         slides[i].classList.add('is-on');
         if (idxEl) idxEl.textContent = String(i + 1).padStart(2, '0');
         if (labEl) labEl.textContent = slides[i].dataset.label || '';

@@ -693,7 +693,7 @@ body.race-week .circ-hero-img ~ .circ-hero-in .eyebrow { color: var(--gp); }
   min-height: clamp(560px, 86vh, 820px);
 }
 .hero-media { position: absolute; inset: 0; z-index: 0; will-change: transform; transform: scale(1.06); }
-.hero-media img {
+.hero-media img:not(.hero-slide) {
   width: 100%; height: 100%; object-fit: cover; object-position: 72% 45%;
   transform: scale(1.02); filter: saturate(.95) contrast(1.05);
   animation: heroIn 1.6s cubic-bezier(.22, 1, .36, 1) both;
