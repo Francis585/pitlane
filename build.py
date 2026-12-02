@@ -361,27 +361,35 @@ def race_week(site: dict) -> dict:
     La ventana va del jueves anterior a la carrera hasta el día de la carrera:
     antes del jueves el sitio se ve neutro y el color del GP solo entra cuando
     arranca el fin de semana.
+
+    PITLANE_GP_FORCE=<circuit_id> fuerza ese GP aunque la fecha no toque; sirve
+    para previsualizar o enseñar el tema de un circuito sin esperar al jueves.
     """
     today = date.today()
+    forced = os.environ.get("PITLANE_GP_FORCE", "").strip()
     for race in site["calendar"]:
         d = date.fromisoformat(race["date"])
         start = d - timedelta(days=3)
-        if start <= today <= d:
-            theme = GP_THEMES.get(race.get("circuit_id", ""), GP_DEFAULT)
-            return {
-                "active": True,
-                "round": race["round"],
-                "gp": race["name"],
-                "city": race["locality"],
-                "flag": race["flag"],
-                "country": race["country"],
-                "date": race["date"],
-                "date_human": race["date_human"],
-                "start": start.isoformat(),
-                "end": d.isoformat(),
-                "days": (d - today).days,
-                **{k: theme[k] for k in ("brand", "brand2", "pattern", "vibe")},
-            }
+        in_window = start <= today <= d
+        if forced:
+            in_window = race.get("circuit_id") == forced
+        if not in_window:
+            continue
+        theme = GP_THEMES.get(race.get("circuit_id", ""), GP_DEFAULT)
+        return {
+            "active": True,
+            "round": race["round"],
+            "gp": race["name"],
+            "city": race["locality"],
+            "flag": race["flag"],
+            "country": race["country"],
+            "date": race["date"],
+            "date_human": race["date_human"],
+            "start": start.isoformat(),
+            "end": d.isoformat(),
+            "days": (d - today).days,
+            **{k: theme[k] for k in ("brand", "brand2", "pattern", "vibe")},
+        }
     return {"active": False, "brand": GP_DEFAULT["brand"], "brand2": GP_DEFAULT["brand2"],
             "pattern": GP_DEFAULT["pattern"], "vibe": GP_DEFAULT["vibe"]}
 
