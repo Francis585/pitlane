@@ -832,7 +832,9 @@ def clean_urls() -> None:
     for f in OUT.rglob("*.html"):
         h = f.read_text(encoding="utf-8")
         h2 = re.sub(r'href="([^"?#]*?)/index\.html"', r'href="\1/"', h)
-        h2 = re.sub(r'href="(\.\./)?index\.html"', r'href="\1"', h2)
+        # index.html de la raíz → "/", no "" (href vacío recarga la página actual)
+        h2 = re.sub(r'href="(\.\./)?index\.html"',
+                    lambda m: 'href="%s"' % (m.group(1) or "/"), h2)
         h2 = re.sub(r'href="(https://pitlane-ruddy\.vercel\.app/[^"]*?)\.html"', r'href="\1"', h2)
         h2 = re.sub(r'href="([^":]+?)\.html((?:#[^"]*)?)"', r'href="\1\2"', h2)
         if h2 != h:
