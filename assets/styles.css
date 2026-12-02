@@ -2312,3 +2312,16 @@ thead th, .podium-mini span, .moment .podium-mini span, .chip-btn, .pc-meta { fo
 /* fecha del GP en la tarjeta de circuito: legible también sobre la tarjeta oscura */
 .cc-date { color: var(--dim); }
 html[data-theme="light"] .circ-card .cc-date { color: #c3c9d2; }
+
+/* ---------- redes en el pie ---------- */
+.foot-social { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+.foot-soc {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px;
+  border: 1px solid var(--line-2); border-radius: 999px;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--dim); transition: color .2s, border-color .2s, background .2s;
+}
+.foot-soc svg { width: 14px; height: 14px; flex: none; }
+.foot-soc:hover { color: var(--fg); border-color: var(--brand); background: var(--hover); }
+html[data-theme="light"] .foot-soc { color: #4f5661; border-color: rgba(17,19,24,.20); }
+html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--brand); }
