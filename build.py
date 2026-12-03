@@ -410,15 +410,22 @@ def build_moments(site: dict) -> list:
             "round": race["round"], "gp": race["name"], "winner": race["winner"],
             "team": race.get("winner_team"), "circuit": race["circuit"],
             "circuit_id": circ.get("id", ""), "photo": circ.get("photo"),
+            "circuit_photo": circ.get("photo"),
             "team_car": next((tm.get("car") for tm in site["teams"]
                               if tm["id"] == race.get("winner_team")), None),
             "podium": race["podium"],
         })
-    picked, winners = [], set()
+    # las cuatro últimas carreras disputadas, siempre: antes se filtraba por
+    # ganadores distintos y el bloque se quedaba anclado en un GP viejo (R15
+    # mientras el mundial iba por R22). Si dos tarjetas comparten coche, la
+    # segunda usa la foto del circuito para no repetir imagen.
+    picked, used_imgs = [], set()
     for mo in reversed(out):
-        if mo["winner"] in winners:
-            continue
-        winners.add(mo["winner"])
+        img = mo.get("photo")
+        if not img or img in used_imgs:
+            img = mo.get("circuit_photo") or mo.get("photo")
+        used_imgs.add(img)
+        mo["img"] = img
         picked.append(mo)
         if len(picked) == 4:
             break
