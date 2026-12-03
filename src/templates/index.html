@@ -99,7 +99,8 @@
 
 <section class="statement">
   <div class="wrap">
-    <p>Once equipos. <em>Un solo</em> campeonato. Y {{ site.total_races - site.rounds_done }} carreras para decidirlo.</p>
+    {% set restantes = site.total_races - site.rounds_done %}
+    <p>Once equipos. <em>Un solo</em> campeonato. Y {{ restantes }} {{ 'carrera' if restantes == 1 else 'carreras' }} para decidirlo.</p>
     <div class="attribution">Temporada {{ site.season }} · ronda {{ site.round }} de {{ site.total_races }}</div>
   </div>
 </section>

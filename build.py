@@ -666,19 +666,44 @@ def render_all(site: dict, asset_versions: dict, complete_meta: dict) -> int:
         })
 
     search_rows = []
+    # secciones fijas: antes el buscador solo tenía datos, así que «comparador»
+    # o «histórico» no devolvían nada y no había forma de llegar a ellas
+    for title, sub, url in (
+        ("Inicio", "Portada de Pitlane", "/"),
+        ("Escuderías", "Las escuderías de la temporada", "/escuderias"),
+        ("Pilotos", "La parrilla completa", "/pilotos"),
+        ("Circuitos", "Todos los trazados del calendario", "/circuitos"),
+        ("Calendario", "Las carreras de la temporada", "/calendario"),
+        ("Resultados", "Carreras disputadas y podios", "/resultados"),
+        ("Clasificación", "Mundial de pilotos y constructores", "/clasificacion"),
+        ("Comparador", "Compara dos pilotos cara a cara", "/comparador"),
+        ("Histórico", "Campeones de la última década", "/historico"),
+        ("Estadísticas", "Datos y récords de la temporada", "/estadisticas"),
+        ("Noticias", "Actualidad de la Fórmula 1", "/noticias"),
+        ("Metodología", "Cómo se calculan los datos del sitio", "/metodologia"),
+    ):
+        search_rows.append({"t": title, "s": sub, "u": url, "k": "sección"})
+    # una entrada por temporada del histórico, con su campeón: así se puede
+    # buscar «2021» o «Rosberg» y aterrizar en el año concreto
+    for h in site["history"]:
+        search_rows.append({
+            "t": f"Campeonato {h['year']}",
+            "s": f"{h['champion']['name']} · campeón",
+            "u": f"/historico#{h['year']}", "k": "temporada",
+        })
     for d in site["drivers"]:
         search_rows.append({"t": d["full"], "s": (d.get("team") or {}).get("name", "") + " · piloto",
-                            "u": f"/pilotos/{d['id']}.html", "k": "piloto"})
+                            "u": f"/pilotos/{d['id']}", "k": "piloto"})
     for t in site["teams"]:
         tm = complete_meta.get(t["id"]) or {}
         search_rows.append({"t": tm.get("display", t["name"]), "s": tm.get("full", t["name"]) + " · escudería",
-                            "u": f"/escuderias/{t['id']}.html", "k": "escudería"})
+                            "u": f"/escuderias/{t['id']}", "k": "escudería"})
     for c in site["circuits"]:
         search_rows.append({"t": c["name"], "s": c.get("locality", "") + " · circuito",
-                            "u": f"/circuitos/{c['id']}.html", "k": "circuito"})
+                            "u": f"/circuitos/{c['id']}", "k": "circuito"})
     for r in site["calendar"]:
         search_rows.append({"t": r["name"], "s": f"Ronda {r['round']} · {r['date_human']}",
-                            "u": f"/resultados/{r['circuit_id']}.html" if r.get("results") else f"/circuitos/{r['circuit_id']}.html",
+                            "u": f"/resultados/{r['circuit_id']}" if r.get("results") else f"/circuitos/{r['circuit_id']}",
                             "k": "gran premio"})
 
     write("estadisticas.html", "stats.html", "", stats=stats)
@@ -991,11 +1016,10 @@ def _main() -> None:
     if "--fetch" in sys.argv:
         subprocess.run([sys.executable, str(ROOT / "scripts" / "fetch_data.py")], check=True)
     site = load_site()
-    # las fotos de prensa que citan al piloto mandan sobre el retrato de
-    # Wikipedia: son de la temporada en curso y se renuevan con cada noticia
-    for _d in site["drivers"]:
-        if _d.get("press_photo"):
-            _d["photo"] = _d["press_photo"]
+    # Solo pilotos con asiento en la parrilla actual: los que se quedaron sin
+    # volante aparecían en la lista, en el comparador y en el buscador. Se
+    # filtran aquí para que todas las páginas y recuentos coincidan.
+    site["drivers"] = [d for d in site["drivers"] if d.get("seat")]
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)

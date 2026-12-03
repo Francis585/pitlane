@@ -2325,3 +2325,59 @@ html[data-theme="light"] .circ-card .cc-date { color: #c3c9d2; }
 .foot-soc:hover { color: var(--fg); border-color: var(--brand); background: var(--hover); }
 html[data-theme="light"] .foot-soc { color: #4f5661; border-color: rgba(17,19,24,.20); }
 html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--brand); }
+
+/* ---------- histórico: desplegables legibles ---------- */
+/* Las dos tablas (pilotos y escuderías) iban lado a lado dentro de tarjetas de
+   ~380 px: la segunda quedaba estrangulada y cortaba «Escudería», «Mercedes»,
+   «RB F1 Team». Se apilan siempre y las celdas pueden partir palabras largas. */
+.year-tables { grid-template-columns: 1fr; gap: 18px; }
+.year-tables > table { min-width: 0; }
+.year-tables td, .year-tables th { overflow-wrap: anywhere; }
+.year-tables th { line-height: 1.35; }
+.year-tables td { line-height: 1.35; }
+.year-tables .year-constr-table { padding-top: 4px; border-top: 1px dashed var(--line); }
+.year-team { line-height: 1.45; row-gap: 4px; }
+/* etiquetas diminutas: sin line-height no entraban las colas de la «g» ni la «j» */
+.year-stats span, .year-races { line-height: 1.6; }
+/* la rejilla no debe poder pasarse del ancho de la pantalla (móvil de 390 px) */
+.years { grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+
+/* ---------- barra: 10 enlaces ---------- */
+/* con «Comparador» el carril se aprieta un poco antes de pasar a dos filas */
+@media (min-width: 1101px) and (max-width: 1440px) { .nav-links a { padding: 7px 9px; } }
+
+/* tablas dentro de las tarjetas del histórico: se quedaban a medias porque la
+   regla móvil de .res-table (bloques + columnas ocultas) se aplicaba también aquí */
+.year-tables .res-table { display: table; table-layout: fixed; width: 100%; }
+.year-tables .res-table thead { display: table-header-group; }
+.year-tables .res-table tbody { display: table-row-group; }
+.year-tables .res-table tr { display: table-row; border: 0; padding: 0; background: none; }
+.year-tables .res-table th,
+.year-tables .res-table td { display: table-cell; padding: 6px 5px; border-top: 1px solid var(--line);
+  border-bottom: 0; white-space: normal; overflow-wrap: anywhere; line-height: 1.3; }
+.year-tables .res-table th { border-top: 0; border-bottom: 1px solid var(--line-2); }
+.year-tables .res-table td:nth-child(4),
+.year-tables .res-table td:nth-child(5) { display: table-cell; }
+.year-tables .res-table .num { text-align: right; }
+.year-tables .res-table tr.is-champ td:first-child { padding-left: 8px; }
+
+/* ---------- barra de navegación con diez entradas ---------- */
+/* Con «Comparador» los últimos enlaces (Histórico, Datos, Noticias) se salían
+   del carril y quedaban cortados sin scroll: no había forma de llegar a ellos.
+   De 1101 a 1600 px la barra se compacta (sin numeración) y por debajo de
+   1100 px pasa a dos filas en vez de recortarse. */
+@media (max-width: 1600px) {
+  .nav-links { gap: 0; }
+  /* hay que ganar a `.nav .nav-links a` (0,3,1), que fija .72rem y .18em */
+  .nav .nav-links a { font-size: .64rem; letter-spacing: .05em; padding: 6px 7px; }
+  .nav-links a::before { display: none; }
+  .nav-in { gap: 14px; }
+}
+@media (min-width: 761px) and (max-width: 1240px) {
+  .nav-in { height: auto; padding-block: 10px; flex-wrap: wrap; }
+  .nav-links { flex: 1 0 100%; flex-wrap: wrap; order: 3; justify-content: flex-start; }
+}
+
+/* columnas numéricas del histórico: «427» se partía en dos líneas */
+.year-tables .res-table th.num,
+.year-tables .res-table td.num { white-space: nowrap; }

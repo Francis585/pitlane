@@ -282,11 +282,19 @@
     const count = document.getElementById('search-count');
     const strip = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     items.forEach((i) => { i._k = strip(i.t + ' ' + i.s + ' ' + i.k); });
+    // lo que el lector busca primero (pilotos, equipos) por delante de secciones
+    const kindRank = { 'piloto': 0, 'escudería': 1, 'circuito': 2, 'gran premio': 3, 'temporada': 4, 'sección': 5 };
 
     const draw = () => {
       const q = strip(input.value.trim());
-      const found = q ? items.filter((i) => i._k.includes(q)).slice(0, 24) : items.slice(0, 12);
-      count.textContent = q ? `${found.length} resultados` : '';
+      const found = q ? items.filter((i) => i._k.includes(q))
+        .sort((a, b) => {
+          const sa = strip(a.t).startsWith(q) ? 0 : 1, sb = strip(b.t).startsWith(q) ? 0 : 1;
+          if (sa !== sb) return sa - sb;
+          return (kindRank[a.k] ?? 9) - (kindRank[b.k] ?? 9);
+        })
+        .slice(0, 24) : items.slice(0, 12);
+      count.textContent = q ? `${found.length} ${found.length === 1 ? 'resultado' : 'resultados'}` : '';
       out.innerHTML = found.length
         ? found.map((i) => `<a class="search-item" href="${i.u}">
              <span class="s-kind">${i.k}</span>
