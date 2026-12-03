@@ -2959,7 +2959,10 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
 .year-tables .res-table td:nth-child(3),
 .year-tables .res-table td:nth-child(5) { white-space: nowrap; }
 .year-tables .res-table .num { text-align: right; white-space: nowrap; }
-.year-tables .res-table td:nth-child(4) { display: table-cell; }
+.year-tables .res-table td:nth-child(4),
+.year-tables .res-table td:nth-child(5),
+.year-tables .res-table th:nth-child(4),
+.year-tables .res-table th:nth-child(5) { display: table-cell; }
 .year-tables .res-table tr.is-champ td:first-child { padding-left: 8px; box-shadow: inset 2px 0 0 var(--c); }
 .year-tables .year-constr-table { border-top: 1px dashed var(--line); padding-top: 2px; }
 
@@ -2991,6 +2994,12 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
   .year-tables .res-table.year-drivers-table td:nth-child(2) { grid-area: name; font-weight: 500; }
   .year-tables .res-table.year-drivers-table td:nth-child(3) {
     grid-area: team; font-size: .8rem; color: var(--dim);
+  }
+  /* en móvil la cabecera de la tabla se oculta, así que el equipo se etiqueta
+     para que se sepa qué es ese segundo renglón */
+  .year-tables .res-table.year-drivers-table td:nth-child(3)::before {
+    content: "EQUIPO · "; font-family: var(--font-mono); font-size: .5rem; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--dim-2);
   }
   .year-tables .res-table.year-drivers-table td:nth-child(4) {
     grid-area: v; font-size: .72rem; color: var(--dim-2); text-align: right; white-space: nowrap;
