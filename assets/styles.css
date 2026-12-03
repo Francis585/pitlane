@@ -2364,19 +2364,585 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
 /* ---------- barra de navegación con diez entradas ---------- */
 /* Con «Comparador» los últimos enlaces (Histórico, Datos, Noticias) se salían
    del carril y quedaban cortados sin scroll: no había forma de llegar a ellos.
-   De 1101 a 1600 px la barra se compacta (sin numeración) y por debajo de
-   1100 px pasa a dos filas en vez de recortarse. */
-@media (max-width: 1600px) {
-  .nav-links { gap: 0; }
-  /* hay que ganar a `.nav .nav-links a` (0,3,1), que fija .72rem y .18em */
-  .nav .nav-links a { font-size: .64rem; letter-spacing: .05em; padding: 6px 7px; }
+   La barra va compacta y sin numeración en todos los tamaños de escritorio
+   (la numeración decorativa era lo que la hacía no caber, también a 1920 px);
+   entre 761 y 1240 px pasa a dos filas y por debajo de 760 queda el carril. */
+@media (min-width: 761px) {
+  .nav-links { gap: 0; overflow: visible; flex-shrink: 0; }
+  .nav .nav-links a { font-size: .64rem; letter-spacing: .03em; padding: 6px 5px; }
   .nav-links a::before { display: none; }
   .nav-in { gap: 14px; }
 }
 @media (min-width: 761px) and (max-width: 1240px) {
-  .nav-in { height: auto; padding-block: 10px; flex-wrap: wrap; }
-  .nav-links { flex: 1 0 100%; flex-wrap: wrap; order: 3; justify-content: flex-start; }
+  .nav-in { flex-wrap: wrap; height: auto; min-height: 58px; padding-block: 7px; row-gap: 2px; }
+  .nav-links {
+    order: 3; width: 100%; flex: 1 0 100%; margin-left: 0;
+    overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { white-space: nowrap; }
 }
+
+/* 3. Pista de que el menú se desliza: degradado en el borde que aún tiene contenido. */
+.nav-links.is-scrollable { mask-image: linear-gradient(to right, #000 84%, transparent 100%); }
+.nav-links.is-scrollable.at-end { mask-image: linear-gradient(to left, #000 84%, transparent 100%); }
+
+/* ==========================================================================
+   HISTÓRICO DE TEMPORADAS
+   ========================================================================== */
+.years { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; }
+.year {
+  position: relative; border: 1px solid var(--line); border-radius: var(--r-lg);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--c) 10%, var(--card)), var(--card) 62%);
+  padding: 22px 24px 18px; overflow: hidden;
+}
+.year::before {
+  content: ""; position: absolute; inset: 0 auto 0 0; width: 3px;
+  background: linear-gradient(180deg, var(--c), transparent 85%);
+}
+.year-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.year-num { font-family: var(--font-display); font-size: 2.1rem; line-height: 1; letter-spacing: -.03em; color: var(--fg); }
+.year-races { font-family: var(--font-mono); font-size: .58rem; letter-spacing: .16em; text-transform: uppercase; color: var(--dim-2); }
+.year-champ { font-size: 1.45rem; text-transform: uppercase; letter-spacing: -.01em; margin: 12px 0 6px; }
+.year-team { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: .82rem; color: var(--dim); margin: 0; }
+.year-dot { width: 8px; height: 8px; border-radius: 2px; background: var(--c); flex: 0 0 auto; }
+.year-sep { color: var(--dim-2); }
+.year-constr { font-size: .78rem; }
+.year-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0 4px;
+  border-top: 1px solid var(--line); padding-top: 14px; }
+.year-stats b { display: block; font-family: var(--font-display); font-size: 1.25rem; line-height: 1; }
+.year-stats span { display: block; font-family: var(--font-mono); font-size: .52rem; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--dim-2); margin-top: 5px; }
+.year-more { margin-top: 12px; }
+.year-more summary {
+  cursor: pointer; list-style: none; font-family: var(--font-mono); font-size: .58rem; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--dim); padding: 8px 0 2px; border-top: 1px solid var(--line);
+  display: flex; align-items: center; gap: 8px;
+}
+.year-more summary::-webkit-details-marker { display: none; }
+.year-more summary::after { content: "+"; margin-left: auto; color: var(--c); font-size: .9rem; }
+.year-more[open] summary::after { content: "−"; }
+.year-more summary:hover { color: var(--fg); }
+.year-tables { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; margin-top: 12px; }
+.year-tables table { font-size: .74rem; width: 100%; border-collapse: collapse; }
+.year-tables th { text-align: left; font-family: var(--font-mono); font-size: .52rem; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--dim-2); padding: 4px 6px; font-weight: 600; }
+.year-tables td { padding: 5px 6px; border-top: 1px solid var(--line); }
+.year-tables tr.is-champ td { color: var(--fg); font-weight: 600; }
+.year-tables tr.is-champ td:first-child { box-shadow: inset 2px 0 0 var(--c); }
+
+/* franja de campeones en portada */
+.champ-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1px;
+  background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.champ-cell { background: var(--card); padding: 16px 16px 14px; display: block; transition: background .2s; }
+.champ-cell:hover { background: color-mix(in srgb, var(--brand) 8%, var(--card)); }
+.champ-cell b { display: block; font-family: var(--font-display); font-size: 1.6rem; line-height: 1; color: var(--fg); }
+.champ-cell span { display: block; font-size: .76rem; color: var(--dim); margin-top: 8px; line-height: 1.3; }
+.champ-cell em { display: block; font-family: var(--font-mono); font-size: .5rem; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--dim-2); margin-top: 8px; font-style: normal; }
+
+@media (max-width: 900px) {
+  .years { grid-template-columns: 1fr; }
+  .year-tables { grid-template-columns: 1fr; }
+}
+
+/* la ronda en la barra solo cabe cuando el menú ya va en una fila holgada */
+@media (max-width: 1600px) { .nav-round { display: none; } }
+
+/* franja de campeones: el pie de cada año necesitaba algo más de contraste */
+.champ-cell em { color: var(--dim); font-size: .54rem; line-height: 1.5; }
+.champ-cell span { margin-top: 6px; }
+
+/* entrada de secciones: arrancaba casi invisible (0) y en móvil se veía "roto" al cargar */
+.js [data-reveal] { opacity: .42; transform: translateY(18px);
+  transition: opacity .5s cubic-bezier(.22,1,.36,1), transform .5s cubic-bezier(.22,1,.36,1); }
+
+/* ==========================================================================
+   MARCA DE AUTORÍA — sello en esquina, marca de agua en fotos, pie legal
+   ========================================================================== */
+.fh-mark {
+  position: fixed; right: 14px; bottom: 14px; z-index: 80;
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 6px 10px 6px 8px; border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--fg) 14%, transparent);
+  background: color-mix(in srgb, #07080a 74%, transparent);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  font-family: var(--font-mono); font-size: .5rem; letter-spacing: .1em;
+  text-transform: uppercase; color: color-mix(in srgb, var(--fg) 64%, transparent);
+  pointer-events: none; user-select: none;
+}
+.fh-mark b { font-weight: 600; letter-spacing: .08em; }
+.fh-mark i { font-style: normal; opacity: .55; letter-spacing: .12em; }
+.fh-mark-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--brand, #ff5a1f); flex: 0 0 auto; }
+@media (max-width: 720px) {
+  .fh-mark { right: 8px; bottom: 8px; font-size: .44rem; padding: 5px 8px 5px 7px; gap: 6px; }
+  .fh-mark i { display: none; }
+}
+
+/* marca de agua tenue sobre las fotos: se ve al mirar, no molesta al leer */
+.hero-scrim::after,
+.mosaic-item::after,
+.moment::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 2;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc0MjAnIGhlaWdodD0nMjYwJz48ZyBmaWxsPScjZmZmZmZmJyBmaWxsLW9wYWNpdHk9Jy41NScgZm9udC1mYW1pbHk9J21vbm9zcGFjZScgZm9udC1zaXplPScyNicgbGV0dGVyLXNwYWNpbmc9JzYnPjx0ZXh0IHg9JzEwJyB5PSc3MCcgdHJhbnNmb3JtPSdyb3RhdGUoLTI0IDEwIDcwKSc+UElUTEFORSDCqSBGSDwvdGV4dD48dGV4dCB4PScyMTUnIHk9JzIwNScgdHJhbnNmb3JtPSdyb3RhdGUoLTI0IDIxNSAyMDUpJz5QSVRMQU5FIMKpIEZIPC90ZXh0PjwvZz48L3N2Zz4=");
+  background-repeat: repeat; background-size: 420px 260px;
+  opacity: .09;
+}
+
+/* pie legal con el copyright del autor */
+.foot-legal {
+  margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line);
+  font-size: .72rem; line-height: 1.6; color: var(--dim-2); max-width: 92ch;
+}
+.foot-legal a { color: var(--dim); text-decoration: underline; text-underline-offset: 2px; }
+.foot-legal a:hover { color: var(--fg); }
+
+/* la marca de agua del hero se queda en la mitad de la foto, sin cruzar el titular */
+.hero-scrim::after { inset: 0 0 0 42%; }
+@media (max-width: 900px) { .hero-scrim::after { inset: 0 0 0 12%; } }
+
+/* en pantallas pequeñas el sello se acorta para no salirse */
+.fh-short { display: none; }
+@media (max-width: 720px) {
+  .fh-long { display: none; }
+  .fh-short { display: inline; }
+  .fh-mark { max-width: calc(100vw - 24px); white-space: nowrap; }
+  .hero-scrim::after, .mosaic-item::after, .moment::after { opacity: .08; }
+}
+
+/* ==========================================================================
+   RONDA 2 — fichas de piloto completas, mosaico rotatorio y tema claro real
+   ========================================================================== */
+
+/* --------------------------------------------------------- ficha de piloto */
+.dhero {
+  display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  gap: clamp(20px, 4vw, 56px); align-items: center;
+  padding-block: clamp(26px, 4vw, 54px);
+}
+.dhero-media {
+  position: relative; border-radius: 10px; overflow: hidden;
+  aspect-ratio: 4/5; max-height: 560px; background: var(--panel);
+  border: 1px solid var(--line);
+}
+.dhero-media img { width: 100%; height: 100%; object-fit: cover; object-position: top center;
+  filter: saturate(1.02) contrast(1.03); transition: transform .9s cubic-bezier(.22,1,.36,1); }
+.dhero-media:hover img { transform: scale(1.03); }
+.dhero-media::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, transparent 55%, rgba(6,7,10,.55) 100%);
+}
+.dhero-num {
+  position: absolute; left: 14px; bottom: 4px; z-index: 2;
+  font-family: var(--font-display); font-variation-settings: normal;
+  font-size: clamp(3rem, 7vw, 5.4rem); font-weight: 800; line-height: .8;
+  color: transparent; -webkit-text-stroke: 1.4px rgba(255,255,255,.55);
+  letter-spacing: -.02em;
+}
+.dhero-flag {
+  position: absolute; left: 16px; top: 14px; z-index: 2;
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-mono); font-size: .6rem; letter-spacing: .16em; text-transform: uppercase;
+  background: rgba(8,10,14,.72); border: 1px solid rgba(255,255,255,.16);
+  color: #f2f4f7; padding: 6px 10px; border-radius: 4px; backdrop-filter: blur(6px);
+}
+.dhero-body h1 { font-size: clamp(2.6rem, 6.4vw, 6rem); text-transform: uppercase; letter-spacing: -.02em; }
+.dhero-sub { margin: 18px 0 0; color: var(--dim); font-size: clamp(.94rem, 1.1vw, 1.04rem); max-width: 54ch; }
+.dhero-quick { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 20px;
+  font-family: var(--font-mono); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--dim-2); }
+.dhero-quick b { color: var(--fg); font-size: .92rem; letter-spacing: 0; }
+@media (max-width: 860px) {
+  .dhero { grid-template-columns: 1fr; }
+  .dhero-media { aspect-ratio: 3/2; max-height: 420px; }
+  .dhero-media img { object-position: 50% 22%; }
+}
+
+/* gráfico de forma: una columna por carrera */
+.form-chart {
+  display: flex; align-items: flex-end; gap: 4px; height: 132px;
+  margin: 0 0 26px; padding: 12px 4px 0;
+  border-bottom: 1px solid var(--line-2);
+}
+.fc-col { flex: 1; display: flex; flex-direction: column; justify-content: flex-end;
+  align-items: center; gap: 6px; min-width: 0; }
+.fc-bar { display: block; width: 100%; max-width: 26px; border-radius: 3px 3px 0 0;
+  opacity: .9; transition: opacity .2s, transform .3s; transform-origin: bottom; }
+.fc-col:hover .fc-bar { opacity: 1; transform: scaleY(1.04); }
+.fc-bar.is-dnf { background: repeating-linear-gradient(45deg, #6b7280 0 4px, #3f4550 4px 8px) !important; }
+.fc-col small { font-family: var(--font-mono); font-size: .52rem; color: var(--dim-2); }
+
+/* tablas de la ficha */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.dlog { width: 100%; border-collapse: collapse; font-size: .84rem; min-width: 620px; }
+.dlog th { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line-2);
+  color: var(--dim-2); font-size: .58rem; letter-spacing: .14em; }
+.dlog td { padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.dlog tbody tr { transition: background .16s; }
+.dlog tbody tr:hover { background: var(--hover); }
+.dlog td.dnf { color: #ff7a6a; }
+html[data-theme="light"] .dlog td.dnf { color: #b3261e; }
+.dlog tr.is-current { background: color-mix(in srgb, var(--brand) 10%, transparent); }
+.dlog tr.is-current td { font-weight: 600; }
+.dlog a { border-bottom: 1px solid transparent; }
+.dlog a:hover { border-color: var(--brand); color: var(--brand); }
+
+/* duelo con el compañero */
+.duel { display: grid; grid-template-columns: minmax(120px, 1fr) minmax(0, 2.2fr) minmax(120px, 1fr);
+  gap: 18px; align-items: center; border: 1px solid var(--line); border-radius: 10px;
+  padding: clamp(16px, 2.4vw, 28px); background: var(--panel); }
+.duel-side { border-left: 3px solid var(--brand); padding-left: 12px; display: grid; gap: 4px; }
+.duel-side b { font-family: var(--font-display); font-size: clamp(1.2rem, 2.2vw, 1.7rem); text-transform: uppercase; }
+.duel-side span { font-family: var(--font-mono); font-size: .58rem; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--dim-2); }
+.duel-side--r { border-left: 0; border-right: 3px solid var(--brand); padding-left: 0;
+  padding-right: 12px; text-align: right; }
+.duel-mid { display: grid; gap: 0; }
+.duel-row { display: grid; grid-template-columns: 64px 1fr 64px; align-items: center;
+  gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.duel-row:last-child { border-bottom: 0; }
+.duel-row .dv { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; }
+.duel-row .dv:last-child { text-align: right; }
+.duel-row .dl { font-family: var(--font-mono); font-size: .6rem; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--dim-2); text-align: center; }
+@media (max-width: 760px) {
+  .duel { grid-template-columns: 1fr; }
+  .duel-side, .duel-side--r { border: 0; padding: 0; text-align: left; }
+  .duel-side--r { text-align: right; }
+}
+
+.career-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  border-block: 1px solid var(--line); margin-bottom: 26px; }
+.career-stats div { padding: 18px 4px; border-right: 1px solid var(--line); }
+.career-stats div:last-child { border-right: 0; }
+.career-stats b { display: block; font-family: var(--font-display); font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+  font-weight: 800; line-height: 1; }
+.career-stats span { font-family: var(--font-mono); font-size: .58rem; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--dim-2); }
+
+/* ------------------------------------------------- lista de pilotos */
+.grid-tools { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px;
+  flex-wrap: wrap; margin-bottom: 22px; }
+.tool-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.tool-group .mono { color: var(--dim-2); margin-right: 6px; }
+.chip-btn { font-family: var(--font-mono); font-size: .6rem; letter-spacing: .12em; text-transform: uppercase;
+  padding: 7px 11px; border-radius: 999px; border: 1px solid var(--line-2); background: transparent;
+  color: var(--dim); cursor: pointer; transition: .18s; }
+.chip-btn:hover { color: var(--fg); border-color: var(--brand); }
+.chip-btn.is-on { background: var(--brand); border-color: var(--brand); color: #0b0d11; font-weight: 700; }
+.tool-search { display: flex; align-items: center; gap: 10px; }
+.tool-search .mono { color: var(--dim-2); }
+.tool-search input { width: min(260px, 60vw); padding: 9px 12px; border-radius: 999px;
+  border: 1px solid var(--line-2); background: var(--card); color: var(--fg); font: inherit; font-size: .82rem; }
+.tool-search input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.dcard-pos { position: absolute; right: 10px; top: 10px; z-index: 2;
+  font-family: var(--font-mono); font-size: .64rem; letter-spacing: .1em;
+  padding: 4px 8px; border-radius: 4px; background: rgba(8,10,14,.72);
+  border: 1px solid rgba(255,255,255,.2); color: #f2f4f7; }
+.dcard[hidden] { display: none; }
+
+/* ------------------------------------------------- mosaico que rota */
+.mosaic-item > img { position: absolute; inset: 0; }
+.mosaic-img { opacity: 0; transition: opacity 1s ease, transform .8s cubic-bezier(.22,1,.36,1); }
+.mosaic-img.is-on { opacity: 1; }
+.mosaic-item figcaption { z-index: 2; }
+@media (prefers-reduced-motion: reduce) {
+  .mosaic-img { transition: none; }
+}
+
+/* ------------------------------------------------- transiciones finas */
+a, button, .chip-btn, .btn, .dcard, .tile, .ncard, .circ-card, .moment, .bar {
+  transition-property: color, background-color, border-color, transform, box-shadow, opacity;
+  transition-duration: .22s;
+}
+.btn:hover { box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+.btn-solid:hover { box-shadow: 0 10px 28px color-mix(in srgb, var(--brand) 35%, transparent); }
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+
+/* ==========================================================================
+   TEMA CLARO — papel editorial, no una plantilla "al revés"
+   ========================================================================== */
+html[data-theme="light"] {
+  --deep: #f2f1ec;
+  --card: #ffffff;
+  --panel: #ffffff;
+  --panel-2: #f7f6f1;
+  --surface: #ffffff;
+  --hover: rgba(17, 19, 24, .055);
+  --bg: #f2f1ec;
+  --bg-2: #ffffff;
+  --ink: #111318;
+  --fg: #111318;
+  --dim: #4f5661;
+  --dim-2: #5b626d;
+  --line: rgba(17, 19, 24, .12);
+  --line-2: rgba(17, 19, 24, .22);
+  color-scheme: light;
+  background: var(--bg);
+}
+html[data-theme="light"] body { background: var(--bg); color: var(--fg); }
+html[data-theme="light"] .nav { background: rgba(255,255,255,.92); backdrop-filter: blur(10px);
+  border-bottom-color: var(--line-2); }
+html[data-theme="light"] .nav-links a { color: #3d434e; }
+html[data-theme="light"] .nav-links a:hover,
+html[data-theme="light"] .nav-links a[aria-current="page"] { color: #0d0f13; background: rgba(17,19,24,.06); }
+html[data-theme="light"] .logo b { color: #e2541f; }
+html[data-theme="light"] .gp-ribbon { background: #fff; color: var(--fg); }
+html[data-theme="light"] .marquee { background: #fff; }
+
+/* el hero sigue siendo una foto: velo oscuro y texto claro, sin banda negra */
+html[data-theme="light"] .hero,
+html[data-theme="light"] .hero * { color: #fff; }
+html[data-theme="light"] .hero-scrim {
+  background:
+    linear-gradient(90deg, rgba(9,11,15,.95) 2%, rgba(9,11,15,.86) 34%, rgba(9,11,15,.42) 62%, rgba(9,11,15,.08) 100%),
+    linear-gradient(180deg, rgba(9,11,15,.55) 0%, rgba(9,11,15,0) 30%, rgba(9,11,15,.30) 74%, rgba(9,11,15,.72) 100%);
+}
+html[data-theme="light"] .hero::after, html[data-theme="light"] .hero .hero-sub { color: rgba(255,255,255,.9); }
+html[data-theme="light"] .hero-sub { color: rgba(255,255,255,.9); }
+html[data-theme="light"] .hero .btn-ghost { border-color: rgba(255,255,255,.4); color: #fff; }
+html[data-theme="light"] .hero-band { border-top-color: rgba(255,255,255,.22); }
+html[data-theme="light"] .hero-band > div { border-right-color: rgba(255,255,255,.16); }
+html[data-theme="light"] .hero-band span { color: rgba(255,255,255,.65); }
+html[data-theme="light"] .gp-card { background: rgba(10,12,16,.82); border-color: rgba(255,255,255,.18); color: #fff; }
+
+/* tarjetas de equipo: siguen siendo oscuras (identidad de marca) */
+html[data-theme="light"] .tile { border-color: rgba(17,19,24,.14); }
+html[data-theme="light"] .tile::before {
+  background: linear-gradient(150deg, var(--c1) 0%, color-mix(in srgb, var(--c1) 42%, #0f1218) 58%, #0f1218 100%);
+  opacity: .94;
+}
+html[data-theme="light"] .tile h3, html[data-theme="light"] .tile .tfoot { color: #fff; }
+
+/* tarjetas de piloto: el pie va sobre la foto, así que conserva el velo */
+html[data-theme="light"] .dcard { background: #fff; }
+html[data-theme="light"] .dcard-img::after {
+  background: linear-gradient(180deg, transparent 42%, rgba(6,7,10,.78) 100%);
+}
+html[data-theme="light"] .dcard-meta h3 { color: #fff; }
+html[data-theme="light"] .dcard-meta .team { color: rgba(255,255,255,.72); }
+html[data-theme="light"] .dcard-foot { color: rgba(255,255,255,.8); border-top-color: rgba(255,255,255,.22); }
+html[data-theme="light"] .dcard-foot b { color: #fff; }
+html[data-theme="light"] .dcard-meta { margin-top: -44px; }
+
+/* noticias, circuitos y momentos: texto sobre foto */
+html[data-theme="light"] .ncard { background: #fff; }
+html[data-theme="light"] .ncard-img { background: #e8e6e0; }
+html[data-theme="light"] .moment, html[data-theme="light"] .circ-card { background: #0d1015; }
+html[data-theme="light"] .moment h3, html[data-theme="light"] .moment p,
+html[data-theme="light"] .moment .podium-mini span, html[data-theme="light"] .moment-tag { color: #fff; }
+html[data-theme="light"] .mosaic-item figcaption { background: linear-gradient(180deg, transparent, rgba(5,6,9,.92)); }
+html[data-theme="light"] .mosaic-item figcaption b { color: #fff; }
+
+/* tablas, barras y cifras */
+html[data-theme="light"] .bar:hover { background: rgba(17,19,24,.05); }
+html[data-theme="light"] .bar .track { background: rgba(17,19,24,.10); }
+html[data-theme="light"] .team-stats div { border-right-color: var(--line); }
+html[data-theme="light"] .champ { color: #fff; }
+html[data-theme="light"] .statement { background: #14171d; color: #f2f4f7; }
+html[data-theme="light"] .statement p { color: #f2f4f7; }
+html[data-theme="light"] .statement .attribution { color: rgba(255,255,255,.66); }
+html[data-theme="light"] .statement .attribution::before { background: var(--gp); }
+html[data-theme="light"] .foot { background: #eae8e2; border-top-color: var(--line-2); }
+html[data-theme="light"] .foot p, html[data-theme="light"] .foot-bot, html[data-theme="light"] .foot-links a { color: #545a64; }
+html[data-theme="light"] .heritage, html[data-theme="light"] .duel { background: #fff; }
+html[data-theme="light"] .title-chip { color: #3d434e; }
+html[data-theme="light"] .read-bar { background: #e2541f; }
+html[data-theme="light"] .fh-mark { background: rgba(255,255,255,.92); border-color: rgba(17,19,24,.18); color: #22252b; }
+html[data-theme="light"] .fh-mark i { color: #6d7480; }
+
+/* buscador, comparador y estadísticas */
+html[data-theme="light"] .search-item:hover,
+html[data-theme="light"] .stats-table tbody tr:hover { background: rgba(17,19,24,.05); }
+html[data-theme="light"] .cmp-select { background: #fff; color: var(--fg); }
+html[data-theme="light"] .cmp-track { background: rgba(17,19,24,.08); }
+html[data-theme="light"] .h2h-row { background: #fff; }
+
+/* rejilla del mosaico: siete piezas caben en tres filas */
+.mosaic { grid-template-rows: 210px 160px 160px; }
+.mosaic-item.m5 { grid-column: span 2; }
+.mosaic-item.m7 { grid-column: span 1; }
+@media (max-width: 900px) {
+  .mosaic { grid-template-rows: 190px 140px 140px 140px; }
+  .mosaic-item.m1 { grid-column: span 2; grid-row: span 1; }
+  .mosaic-item.m2, .mosaic-item.m4, .mosaic-item.m5 { grid-column: span 1; }
+}
+@media (max-width: 560px) {
+  .mosaic { grid-template-columns: 1fr; grid-template-rows: repeat(7, 170px); }
+  .mosaic-item { grid-column: span 1 !important; grid-row: span 1 !important; }
+}
+html[data-theme="light"] .tile .tfoot span,
+html[data-theme="light"] .race-week .tile .tfoot span { color: rgba(255,255,255,.86) !important; }
+html[data-theme="light"] .tile .tfoot b { color: #fff; }
+
+/* el mosaico pasa a galería de retratos 4×2: sin recortes de caras */
+.mosaic { grid-template-columns: repeat(4, 1fr); grid-template-rows: none; gap: 12px; }
+.mosaic-item { aspect-ratio: 3/4; }
+.mosaic-item.m1, .mosaic-item.m2, .mosaic-item.m4, .mosaic-item.m5, .mosaic-item.m7 { grid-column: span 1; grid-row: span 1; }
+.mosaic-item img { object-position: center 22%; }
+@media (max-width: 760px) {
+  .mosaic { grid-template-columns: repeat(2, 1fr); grid-template-rows: none; }
+  .mosaic-item { grid-column: span 1 !important; grid-row: span 1 !important; aspect-ratio: 3/4; }
+}
+
+/* el crossfade debe ganar a la regla global de imágenes del tema claro */
+.mosaic-item .mosaic-img { opacity: 0; }
+.mosaic-item .mosaic-img.is-on { opacity: 1; }
+html[data-theme="light"] .mosaic-item .mosaic-img:not(.is-on) { opacity: 0; }
+html[data-theme="light"] .mosaic-item .mosaic-img.is-on { opacity: 1; }
+
+/* altura definida para que las barras del gráfico de forma se dibujen */
+.form-chart { box-sizing: border-box; }
+.fc-col { height: 100%; }
+.fc-bar { min-height: 3px; }
+
+/* en claro, las tarjetas de piloto conservan el pie oscuro de la foto */
+html[data-theme="light"] .dcard { background: #10141a; border-color: rgba(17,19,24,.16); }
+html[data-theme="light"] .dcard-meta { margin-top: -34px; }
+
+/* el menú nunca empuja el botón de tema fuera de la pantalla */
+.nav-in { flex-wrap: nowrap; gap: clamp(8px, 1.2vw, 18px); }
+.nav-links { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.nav-links::-webkit-scrollbar { display: none; }
+.icon-btn, .theme-toggle { flex: none; }
+
+/* momentos: dos columnas para que el coche se vea entero */
+.moments { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.moment { min-height: 300px; }
+.moment img { object-position: center 58%; }
+@media (max-width: 720px) {
+  .moments { grid-template-columns: 1fr; }
+  .moment { min-height: 240px; }
+}
+
+/* las fichas de escudería mantienen su escenario oscuro en ambos temas */
+html[data-theme="light"] body[class*="t-"] {
+  --deep: #06070a; --card: #0a0b0f; --panel: #101319; --panel-2: #151922;
+  --bg: #06070a; --bg-2: #0b0d12; --surface: #0a0b0f;
+  --ink: #f2f4f7; --fg: #f2f4f7; --dim: #949aa5; --dim-2: #6b727d;
+  --line: rgba(255,255,255,.10); --line-2: rgba(255,255,255,.18);
+  --hover: rgba(255,255,255,.06);
+  background: #06070a; color: #f2f4f7;
+}
+html[data-theme="light"] body[class*="t-"] .heritage,
+html[data-theme="light"] body[class*="t-"] .ncard,
+html[data-theme="light"] body[class*="t-"] .duel,
+html[data-theme="light"] body[class*="t-"] .h2h-row,
+html[data-theme="light"] body[class*="t-"] .team-facts > div { background: #101319; }
+html[data-theme="light"] body[class*="t-"] .ncard-img { background: #0d0f13; }
+html[data-theme="light"] body[class*="t-"] .foot { background: #06070a; }
+html[data-theme="light"] body[class*="t-"] .title-chip { color: #b9c0ca; }
+
+/* señal visual de que el menú se desplaza cuando no caben todas las entradas */
+.nav-links.is-scrollable {
+  mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 34px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 34px), transparent 100%);
+  padding-right: 10px;
+}
+
+
+/* ---------- atribución de imágenes (Wikimedia Commons) ---------- */
+.attr{margin-top:22px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);max-width:100%}
+.attr summary{cursor:pointer;list-style:none;font:inherit;font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.7;display:flex;align-items:center;gap:8px}
+.attr summary::-webkit-details-marker{display:none}
+.attr summary::before{content:"+";font-size:13px;line-height:1;color:#e10600}
+.attr[open] summary::before{content:"–"}
+.attr summary:hover{opacity:1}
+.attr ul{margin:14px 0 0;padding:0;list-style:none;columns:2;column-gap:34px}
+.attr li{break-inside:avoid;font-size:10px;line-height:1.85;opacity:.62}
+.attr li a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+.attr li a:hover{border-bottom-color:#e10600;opacity:1}
+.attr-note{margin-top:12px;font-size:9.5px;line-height:1.8;opacity:.48;max-width:80ch}
+html[data-theme="light"] .attr{border-top-color:rgba(0,0,0,.12)}
+@media (max-width:760px){ .attr ul{columns:1} .attr li{font-size:11px} }
+
+/* ==========================================================================
+   LEGIBILIDAD · suelo tipográfico y contraste del tema claro
+   ========================================================================== */
+
+/* ninguna etiqueta por debajo de 11 px: se compensa con tracking, no con tamaño */
+.gp-tag, .hero-kicker, .edge-label, .nav-round, .eyebrow, .mono, .sec-num,
+.badge, .cc-meta, .moment-tag, .champ-kind, .champ-state, .champ-meta,
+.champ-gap, .champ-cell em, .attribution, .s-kind, .s-sub, .cmp-label,
+.cmp-side span, .countdown span, .hero-meta div span, .title-chip,
+.foot-bot, .foot-legal, .attr summary, .attr li, .attr-note, .src-note,
+.dhero-quick, .th-kicker, .team-facts span, .qual-table thead th,
+.ncard-src, .ncard-body .src, .podium-mini span, .bar .name small, .tile .tpos,
+.tile .tfoot span, .dcard-meta .team, .dcard-foot span, .mosaic-item figcaption span,
+.gp-when, .gp-card small, .gp-card em, .statement .attribution, .cal-row .meta,
+.circ-card-body .cc-meta, .news-card .src {
+  font-size: max(11px, .68rem);
+}
+
+/* titular hueco: blanco sobre la foto, tinta sobre papel */
+:root { --hollow-line: rgba(255, 255, 255, .5); }
+html[data-theme="light"] { --hollow-line: rgba(17, 19, 24, .36); }
+.hollow { color: transparent; -webkit-text-stroke: 1.4px var(--hollow-line); }
+
+/* --- modo claro: toda superficie oscura conserva texto claro --- */
+html[data-theme="light"] .gp-tag,
+html[data-theme="light"] .gp-ribbon .gp-tag {
+  background: color-mix(in srgb, var(--gp) 86%, #08120f);
+  color: #07120f;
+}
+
+html[data-theme="light"] .circ-card .badge { background: rgba(7, 8, 10, .88); color: #fff; }
+html[data-theme="light"] .circ-card-body h3 { color: #fff; }
+html[data-theme="light"] .circ-card-body .cc-meta { color: #c3c9d2; }
+html[data-theme="light"] .circ-card.next .badge { background: var(--brand); color: #140a04; }
+
+html[data-theme="light"] .moment-tag {
+  background: color-mix(in srgb, var(--tag, #2a2e36) 58%, #06070a);
+  color: #fff;
+}
+
+html[data-theme="light"] .champ { color: var(--ink); }
+html[data-theme="light"] .champ h3 { color: var(--ink); }
+html[data-theme="light"] .champ-kind { color: #5b626d; }
+html[data-theme="light"] .champ-meta { color: #4f5661; }
+html[data-theme="light"] .champ-meta b { color: var(--ink); }
+html[data-theme="light"] .champ-state.live { color: color-mix(in srgb, var(--c) 68%, #111318); }
+
+html[data-theme="light"] .tile .tpos { color: rgba(255, 255, 255, .9); }
+html[data-theme="light"] .tile .tfoot span { color: rgba(255, 255, 255, .9); }
+
+/* las tarjetas oscuras con foto mantienen su velo también en claro */
+html[data-theme="light"] .cc-body, html[data-theme="light"] .res-time { color: #fff; }
+
+/* el carril del menú se encoge dentro de la barra: su exceso se desplaza dentro,
+   no empuja el documento (a 768–1180 px provocaba 182 px de scroll lateral) */
+.nav-in { min-width: 0; }
+.nav-links { flex-shrink: 1; min-width: 0; max-width: 100%; }
+
+/* etiquetas de tabla y de calendario: mismo suelo de 11 px */
+thead th, .qual-table thead th, .year-stats span, .cal-row .circ-link, .cal-row small,
+.cal-row .st, .dcard-pos, .circ-card .badge, .year-races, .year-more summary { font-size: max(11px, .68rem); }
+.fh-mark span, .fh-mark i { font-size: 9.5px; }
+
+/* suelo definitivo para cabeceras de tabla y fichas densas */
+thead th, .podium-mini span, .moment .podium-mini span, .chip-btn, .pc-meta { font-size: max(11px, .68rem) !important; }
+
+/* fecha del GP en la tarjeta de circuito: legible también sobre la tarjeta oscura */
+.cc-date { color: var(--dim); }
+html[data-theme="light"] .circ-card .cc-date { color: #c3c9d2; }
+
+/* ---------- redes en el pie ---------- */
+.foot-social { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+.foot-soc {
+  display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px;
+  border: 1px solid var(--line-2); border-radius: 999px;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--dim); transition: color .2s, border-color .2s, background .2s;
+}
+.foot-soc svg { width: 14px; height: 14px; flex: none; }
+.foot-soc:hover { color: var(--fg); border-color: var(--brand); background: var(--hover); }
+html[data-theme="light"] .foot-soc { color: #4f5661; border-color: rgba(17,19,24,.20); }
+html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--brand); }
 
 /* columnas numéricas del histórico: «427» se partía en dos líneas */
 .year-tables .res-table th.num,
