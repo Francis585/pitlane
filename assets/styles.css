@@ -2423,13 +2423,6 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
 .year-more summary::after { content: "+"; margin-left: auto; color: var(--c); font-size: .9rem; }
 .year-more[open] summary::after { content: "−"; }
 .year-more summary:hover { color: var(--fg); }
-.year-tables { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; margin-top: 12px; }
-.year-tables table { font-size: .74rem; width: 100%; border-collapse: collapse; }
-.year-tables th { text-align: left; font-family: var(--font-mono); font-size: .52rem; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--dim-2); padding: 4px 6px; font-weight: 600; }
-.year-tables td { padding: 5px 6px; border-top: 1px solid var(--line); }
-.year-tables tr.is-champ td { color: var(--fg); font-weight: 600; }
-.year-tables tr.is-champ td:first-child { box-shadow: inset 2px 0 0 var(--c); }
 
 /* franja de campeones en portada */
 .champ-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1px;
@@ -2951,6 +2944,24 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
 /* los enlaces del buscador llevan a /historico#2021: el ancla quedaba debajo de
    la barra fija, así que se deja aire por encima */
 .year { scroll-margin-top: 96px; }
+
+/* --- histórico: las dos tablas de cada año, apiladas y sin cortar palabras --- */
+.year-tables { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 14px; }
+.year-tables .res-table { display: table; width: 100%; max-width: 100%; table-layout: fixed;
+  border-collapse: collapse; font-size: .78rem; }
+.year-tables .res-table thead { display: table-header-group; }
+.year-tables .res-table tbody { display: table-row-group; }
+.year-tables .res-table tr { display: table-row; border: 0; padding: 0; background: none; }
+.year-tables .res-table th,
+.year-tables .res-table td { display: table-cell; padding: 7px 6px; border-top: 1px solid var(--line);
+  border-bottom: 0; line-height: 1.3; overflow-wrap: normal; word-break: normal; }
+.year-tables .res-table th { border-top: 0; border-bottom: 1px solid var(--line-2); font-size: .54rem; }
+.year-tables .res-table td:nth-child(3),
+.year-tables .res-table td:nth-child(5) { white-space: nowrap; }
+.year-tables .res-table .num { text-align: right; white-space: nowrap; }
+.year-tables .res-table td:nth-child(4) { display: table-cell; }
+.year-tables .res-table tr.is-champ td:first-child { padding-left: 8px; box-shadow: inset 2px 0 0 var(--c); }
+.year-tables .year-constr-table { border-top: 1px dashed var(--line); padding-top: 2px; }
 
 /* clasificación de cada año en el móvil: la tabla de cinco columnas quedaba
    aplastada y los equipos (Force India, RB…) no se podían leer. En pantallas
