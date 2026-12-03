@@ -2369,7 +2369,7 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
    entre 761 y 1240 px pasa a dos filas y por debajo de 760 queda el carril. */
 @media (min-width: 761px) {
   .nav-links { gap: 0; overflow: visible; flex-shrink: 0; }
-  .nav .nav-links a { font-size: .64rem; letter-spacing: .03em; padding: 6px 5px; }
+  .nav .nav-links a { font-size: .68rem; letter-spacing: .07em; padding: 7px 8px; }
   .nav-links a::before { display: none; }
   .nav-in { gap: 14px; }
 }
