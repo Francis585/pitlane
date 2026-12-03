@@ -18,7 +18,7 @@
     <div class="sec-head"><div><div class="eyebrow">Pilotos</div><h2>Victorias</h2></div>
       <a class="btn" href="{{ root }}comparador.html">Comparar dos pilotos →</a></div>
     <div class="hist-bars">
-      {% for d in stats.drivers if d.wins %}
+      {% for d in stats.drivers if d.wins and d.name in current_names %}
       {% set tm = meta.get(d.team_id) %}
       <div class="hist-bar">
         <span class="hb-name">{{ d.name.split(' ')[-1] }}</span>
@@ -45,13 +45,13 @@
 <section class="sec">
   <div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Tabla completa</div><h2>Pilotos</h2></div></div>
-    <table class="res-table stats-table">
+    <div class="tscroll"><table class="res-table stats-table">
       <thead>
         <tr><th>Piloto</th><th class="num">Carreras</th><th class="num">Victorias</th><th class="num">Podios</th>
             <th class="num">Poles</th><th class="num">V. rápidas</th><th class="num">Abandonos</th><th class="num">Mejor</th><th class="num">Puntos</th></tr>
       </thead>
       <tbody>
-        {% for d in stats.drivers %}
+        {% for d in stats.drivers if d.name in current_names %}
         <tr>
           <td>{{ d.name }}</td>
           <td class="num">{{ d.races }}</td>
@@ -65,14 +65,14 @@
         </tr>
         {% endfor %}
       </tbody>
-    </table>
+    </table></div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Tabla completa</div><h2>Escuderías</h2></div></div>
-    <table class="res-table stats-table">
+    <div class="tscroll"><table class="res-table stats-table">
       <thead>
         <tr><th>Escudería</th><th class="num">Victorias</th><th class="num">Podios</th><th class="num">Poles</th>
             <th class="num">V. rápidas</th><th class="num">Abandonos</th><th class="num">Puntos</th></tr>
@@ -90,7 +90,7 @@
         </tr>
         {% endfor %}
       </tbody>
-    </table>
+    </table></div>
   </div>
 </section>
 {% endblock %}

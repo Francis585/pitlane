@@ -3011,3 +3011,59 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
     grid-area: pts; text-align: right; white-space: nowrap;
   }
 }
+
+/* tablas anchas en pantallas estrechas: se deslizan dentro de su caja en vez de
+   salirse de la tarjeta y quedar cortadas (ficha de equipo, pilotos, carreras) */
+.tscroll { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+.tscroll > table { margin-bottom: 2px; }
+@media (max-width: 760px) {
+  .tscroll { margin-right: calc(-1 * var(--pad)); padding-right: var(--pad); }
+}
+
+/* ---------- móvil: tablas de datos y fichas de equipo ---------- */
+/* La regla antigua convertía cada fila de .res-table en una rejilla de tres
+   columnas y las celdas sobrantes (tiempo, puntos) se montaban unas encima de
+   otras: «1:51:125:81», «+3.85718». Ahora la tabla se mantiene como tabla y se
+   desliza dentro de su caja; nunca se solapa ni se sale de la tarjeta. */
+@media (max-width: 760px) {
+  .tscroll .res-table { display: table; width: 100%; }
+  .tscroll .res-table thead { display: table-header-group; }
+  .tscroll .res-table tbody { display: table-row-group; }
+  .tscroll .res-table tr { display: table-row; border: 0; padding: 0; }
+  .tscroll .res-table th,
+  .tscroll .res-table td { display: table-cell; border-top: 1px solid var(--line); border-bottom: 0;
+    padding: 8px 7px; white-space: nowrap; }
+  .tscroll .res-table th { border-top: 0; border-bottom: 1px solid var(--line-2); }
+  .tscroll .res-table td:nth-child(4),
+  .tscroll .res-table td:nth-child(5) { display: table-cell; }
+  .tscroll .res-table td.num, .tscroll .res-table th.num { text-align: right; }
+  .tscroll .res-table .res-team,
+  .tscroll .res-table .res-code { white-space: nowrap; }
+
+  /* los datos de la ficha de equipo se apilan: etiqueta arriba, valor debajo */
+  .t-tecnico .team-facts div { flex-direction: column; align-items: flex-start; gap: 3px; }
+  .t-tecnico .team-facts div b { text-align: left; font-size: 1.02rem; }
+}
+
+/* en móvil el menú va en su propia fila a todo el ancho (antes quedaba
+   encajado en ~170 px al lado de los iconos y los enlaces salían cortados) */
+@media (max-width: 760px) {
+  .nav-in { flex-wrap: wrap; height: auto; padding-block: 10px; row-gap: 2px; }
+  .nav-links { order: 3; flex: 1 0 100%; width: 100%; margin-left: 0; overflow-x: auto; flex-wrap: nowrap; }
+  /* la plantilla de la escudería es de tres columnas: cabe sin deslizarse */
+  .tscroll .dlog { min-width: 0; font-size: .8rem; }
+  .tscroll .dlog th, .tscroll .dlog td { white-space: normal; }
+}
+
+/* el sello de autoría va fijo abajo a la derecha y en páginas cortas (404,
+   metodología) tapaba el último enlace del pie: se le deja un carril libre */
+@media (min-width: 761px) {
+  .foot { padding-bottom: 60px; }
+  .foot-bot { padding-right: 190px; }
+}
+
+/* el podio de cada tarjeta de resultados: los nombres se partían en vertical
+   («P1 / Antonelli / P2 / Hamilton…») porque cada span se encogía. Ahora cada
+   «P1 Apellido» queda en una pieza y la fila entera salta de línea si hace falta */
+.podium-mini { flex-wrap: wrap; gap: 2px 10px; }
+.podium-mini span { white-space: nowrap; }

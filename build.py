@@ -647,7 +647,10 @@ def render_all(site: dict, asset_versions: dict, complete_meta: dict) -> int:
               c=circuits_by_id.get(r["circuit_id"], {}),
               fastest=next((x for x in r["results"] if str(x["fastest_rank"]) == "1"), None),
               prev_race=done_races[i - 1] if i > 0 else None,
-              next_race=done_races[i + 1] if i + 1 < len(done_races) else None)
+              next_race=done_races[i + 1] if i + 1 < len(done_races) else None,
+              # solo los pilotos con ficha enlazan: Ocon, Tsunoda o Hirakawa ya no
+              # tienen página y sus nombres quedaban como enlaces rotos en 22 carreras
+              driver_pages={d["id"] for d in site["drivers"]})
     stats = season_stats(site)
 
     def brand_of(team_id):
@@ -706,7 +709,10 @@ def render_all(site: dict, asset_versions: dict, complete_meta: dict) -> int:
                             "u": f"/resultados/{r['circuit_id']}" if r.get("results") else f"/circuitos/{r['circuit_id']}",
                             "k": "gran premio"})
 
-    write("estadisticas.html", "stats.html", "", stats=stats)
+    # la tabla completa solo con los pilotos en activo (Ocon, Tsunoda y Hirakawa
+    # corrieron este año pero ya no tienen asiento ni ficha en el sitio)
+    write("estadisticas.html", "stats.html", "", stats=stats,
+          current_names={d["full"] for d in site["drivers"]})
     write("comparador.html", "compare.html", "", data=json.dumps(cmp_rows, ensure_ascii=False))
     write("buscador.html", "search.html", "", data=json.dumps(search_rows, ensure_ascii=False))
 
@@ -714,7 +720,7 @@ def render_all(site: dict, asset_versions: dict, complete_meta: dict) -> int:
     write("clasificacion.html", "standings.html", "")
     write("noticias.html", "news.html", "")
     write("historico.html", "historico.html", "")
-    write("metodologia.html", "method.html", "")
+    write("metodologia.html", "method.html", "", pages=pages + 2)
     write("404.html", "404.html", "")
     return pages
 
