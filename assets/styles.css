@@ -2381,3 +2381,7 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
 /* columnas numéricas del histórico: «427» se partía en dos líneas */
 .year-tables .res-table th.num,
 .year-tables .res-table td.num { white-space: nowrap; }
+
+/* los enlaces del buscador llevan a /historico#2021: el ancla quedaba debajo de
+   la barra fija, así que se deja aire por encima */
+.year { scroll-margin-top: 96px; }
