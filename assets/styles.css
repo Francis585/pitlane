@@ -2963,26 +2963,42 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
 .year-tables .res-table tr.is-champ td:first-child { padding-left: 8px; box-shadow: inset 2px 0 0 var(--c); }
 .year-tables .year-constr-table { border-top: 1px dashed var(--line); padding-top: 2px; }
 
-/* clasificación de cada año en el móvil: la tabla de cinco columnas quedaba
-   aplastada y los equipos (Force India, RB…) no se podían leer. En pantallas
-   estrechas se quita la columna de victorias y el resto se reparte con holgura */
+/* clasificación de cada año en el móvil: en 300 px la tabla de cinco columnas
+   no cabe, pero no se esconde ningún dato. Cada piloto va en dos líneas:
+   puesto · nombre · puntos / equipo · victorias */
 @media (max-width: 700px) {
-  .year-tables .res-table { display: table; table-layout: fixed; width: 100%; font-size: .74rem; }
-  .year-tables .res-table thead { display: table-header-group; }
-  .year-tables .res-table tbody { display: table-row-group; }
-  .year-tables .res-table tr { display: table-row; padding: 0; border: 0; }
-  .year-tables .res-table th,
-  .year-tables .res-table td { display: table-cell; padding: 6px 4px; border-top: 1px solid var(--line);
-    border-bottom: 0; white-space: normal; overflow-wrap: anywhere; line-height: 1.3; }
-  .year-tables .res-table th { border-top: 0; border-bottom: 1px solid var(--line-2); }
-  .year-tables .res-table.year-drivers-table th:nth-child(4),
-  .year-tables .res-table.year-drivers-table td:nth-child(4) { display: none; }
-  .year-tables .res-table.year-drivers-table th:nth-child(1), .year-tables .res-table.year-drivers-table td:nth-child(1) { width: 9%; }
-  .year-tables .res-table.year-drivers-table th:nth-child(2), .year-tables .res-table.year-drivers-table td:nth-child(2) { width: 46%; }
-  .year-tables .res-table.year-drivers-table th:nth-child(3), .year-tables .res-table.year-drivers-table td:nth-child(3) { width: 30%; }
-  .year-tables .res-table.year-drivers-table th:nth-child(5), .year-tables .res-table.year-drivers-table td:nth-child(5) { width: 15%; }
-  .year-tables .res-table.year-constr-table th:nth-child(1), .year-tables .res-table.year-constr-table td:nth-child(1) { width: 10%; }
-  .year-tables .res-table.year-constr-table th:nth-child(2), .year-tables .res-table.year-constr-table td:nth-child(2) { width: 70%; }
-  .year-tables .res-table.year-constr-table th:nth-child(3), .year-tables .res-table.year-constr-table td:nth-child(3) { width: 20%; }
-  .year-tables .res-table td.num, .year-tables .res-table th.num { text-align: right; white-space: nowrap; }
+  .year-tables .res-table,
+  .year-tables .res-table tbody { display: block; width: 100%; max-width: 100%; min-width: 0; }
+  .year-tables .res-table thead { display: none; }
+  .year-tables .res-table.year-drivers-table tr {
+    display: grid; grid-template-columns: 22px minmax(0, 1fr) auto;
+    grid-template-areas: "pos name pts" "pos team v";
+    column-gap: 9px; width: 100%; max-width: 100%; padding: 8px 0;
+    border-top: 1px solid var(--line);
+  }
+  .year-tables .res-table.year-constr-table tr {
+    display: grid; grid-template-columns: 22px minmax(0, 1fr) auto;
+    grid-template-areas: "pos name pts";
+    column-gap: 9px; width: 100%; max-width: 100%; padding: 7px 0;
+    border-top: 1px solid var(--line);
+  }
+  .year-tables .res-table.year-drivers-table td,
+  .year-tables .res-table.year-constr-table td {
+    display: block; border: 0; padding: 0; min-width: 0; line-height: 1.3;
+    overflow-wrap: normal; word-break: normal;
+  }
+  .year-tables .res-table.year-drivers-table td:nth-child(1) { grid-area: pos; align-self: start; }
+  .year-tables .res-table.year-drivers-table td:nth-child(2) { grid-area: name; font-weight: 500; }
+  .year-tables .res-table.year-drivers-table td:nth-child(3) {
+    grid-area: team; font-size: .8rem; color: var(--dim);
+  }
+  .year-tables .res-table.year-drivers-table td:nth-child(4) {
+    grid-area: v; font-size: .72rem; color: var(--dim-2); text-align: right; white-space: nowrap;
+  }
+  .year-tables .res-table.year-drivers-table td:nth-child(5) { grid-area: pts; align-self: start; }
+  .year-tables .res-table.year-constr-table td:nth-child(1) { grid-area: pos; }
+  .year-tables .res-table.year-constr-table td:nth-child(2) { grid-area: name; }
+  .year-tables .res-table.year-constr-table td:nth-child(3) {
+    grid-area: pts; text-align: right; white-space: nowrap;
+  }
 }
