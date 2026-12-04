@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2026-12-03T19:11:22+00:00",
+ "generated": "2026-12-04T05:53:09+00:00",
  "round": 22,
  "total_races": 23,
  "rounds_done": 22,
@@ -19677,7 +19677,7 @@
      "time_utc": "13:00"
     }
    ],
-   "days_until": 3
+   "days_until": 2
   }
  ],
  "next_race": {
@@ -19749,7 +19749,7 @@
     "time_utc": "13:00"
    }
   ],
-  "days_until": 3
+  "days_until": 2
  },
  "last_round": {
   "round": 22,
@@ -20494,7 +20494,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/03/6b11826d24c3d.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 2 h",
+     "age": "hace 13 h",
      "ts": 1796316381.0,
      "teams": [
       "mercedes",
@@ -20512,7 +20512,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 2 h",
+     "age": "hace 13 h",
      "ts": 1796315531.0,
      "teams": [
       "mercedes",
@@ -20529,7 +20529,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1165e5e325c.r_d.1951-1056-0.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 4 h",
+     "age": "hace 15 h",
      "ts": 1796306889.0,
      "teams": [
       "ferrari",
@@ -20546,7 +20546,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6DGgZ4KY/s6/charles-leclerc-ferrari.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 5 h",
+     "age": "hace 15 h",
      "ts": 1796306830.0,
      "teams": [
       "ferrari",
@@ -20563,7 +20563,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6Alv8oNY/s6/george-russell-mercedes.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 5 h",
+     "age": "hace 16 h",
      "ts": 1796305502.0,
      "teams": [
       "mercedes"
@@ -20579,7 +20579,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/27NobmR0/s6/lewis-hamilton-ferrari.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 6 h",
+     "age": "hace 17 h",
      "ts": 1796299797.0,
      "teams": [
       "ferrari",
@@ -20635,6 +20635,23 @@
    ],
    "news": [
     {
+     "title": "Red Bull usará el GP de Abu Dhabi como indicador \"importante\" para el desarrollo de F1 2027",
+     "url": "https://es.motorsport.com/f1/news/red-bull-abu-dhabi-2027-ensayo/10879883/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "El jefe de Red Bull, Laurent Mekies, considera que el GP de Abu Dhabi dará a su escudería un indicador \"importante\" sobre hacia dónde llevar el desarrollo del coche en la temporada 2027 de Fórmula 1. La temporada 2026 termina este",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-03",
+     "date_human": "3 dic",
+     "age": "hace 10 h",
+     "ts": 1796326259.0,
+     "teams": [
+      "ferrari",
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
      "title": "Lewis Hamilton sorprende al hablar de su lucha con Leclerc: \"Presenté un plan a Ferrari después de Monza y espero poder ponerlo en práctica\"",
      "url": "https://www.mundodeportivo.com/motor/f1/20261203/1004258789/hamilton-sorprende-hablar-lucha-leclerc-presente-plan-ferrari-monza-espero-ponerlo-practica.html",
      "desc": "Poco a poco, se van conociendo más detalles sobre la complicada gestión interna que debe realiza r Fred Vasseur, Team Principal de Ferrari , entre sus dos pilotos, Lewis Hamilton y Charles Leclerc. El último, lo reveló el propio H",
@@ -20643,7 +20660,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1165e5e325c.r_d.1951-1056-0.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 4 h",
+     "age": "hace 15 h",
      "ts": 1796306889.0,
      "teams": [
       "ferrari",
@@ -20660,7 +20677,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6DGgZ4KY/s6/charles-leclerc-ferrari.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 5 h",
+     "age": "hace 15 h",
      "ts": 1796306830.0,
      "teams": [
       "ferrari",
@@ -20677,7 +20694,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/27NobmR0/s6/lewis-hamilton-ferrari.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 6 h",
+     "age": "hace 17 h",
      "ts": 1796299797.0,
      "teams": [
       "ferrari",
@@ -20694,7 +20711,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/27NQkkO0/s6/fernando-alonso-aston-martin-r.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 10 h",
+     "age": "hace 21 h",
      "ts": 1796285733.0,
      "teams": [
       "ferrari",
@@ -20716,23 +20733,6 @@
      "teams": [
       "ferrari",
       "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Marchionne quería comprar Sauber: el proyecto secreto del expresidente de Ferrari",
-     "url": "https://es.motorsport.com/f1/news/expresidente-ferrari-plan-comprar-sauber-antes-morir/10877711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Sergio Marchionne tenía un plan para su futuro. En 2018 iba a dejar la dirección de Fiat Chrysler para dedicarse por completo a Ferrari y trasladarse a Módena, donde ya había empezado a buscar casa. Pero también había otra idea qu",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6AlvMxGY/s6/sergio-marchionne-ceo-fiat.jpg",
-     "date": "2026-12-02",
-     "date_human": "2 dic",
-     "age": "hace 1 d",
-     "ts": 1796204857.0,
-     "teams": [
-      "ferrari",
-      "audi"
      ],
      "own": true
     }
@@ -20784,6 +20784,23 @@
    ],
    "news": [
     {
+     "title": "Red Bull usará el GP de Abu Dhabi como indicador \"importante\" para el desarrollo de F1 2027",
+     "url": "https://es.motorsport.com/f1/news/red-bull-abu-dhabi-2027-ensayo/10879883/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "El jefe de Red Bull, Laurent Mekies, considera que el GP de Abu Dhabi dará a su escudería un indicador \"importante\" sobre hacia dónde llevar el desarrollo del coche en la temporada 2027 de Fórmula 1. La temporada 2026 termina este",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-03",
+     "date_human": "3 dic",
+     "age": "hace 10 h",
+     "ts": 1796326259.0,
+     "teams": [
+      "ferrari",
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
      "title": "Verstappen señala el principal reto de competir en las 24 Horas de Daytona",
      "url": "https://es.motorsport.com/f1/news/verstappen-principal-reto-competir-24horas-daytona/10880113/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Max Verstappen se ha sincerado sobre algunos de los retos a los que espera enfrentarse en su debut en las 24 Horas de Daytona el próximo mes de enero, aunque considera que el principal será, simplemente, acostumbrarse a que un 'sp",
@@ -20792,7 +20809,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 2 h",
+     "age": "hace 12 h",
      "ts": 1796317208.0,
      "teams": [
       "red_bull"
@@ -20808,7 +20825,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/03/6b11826d24c3d.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 2 h",
+     "age": "hace 13 h",
      "ts": 1796316381.0,
      "teams": [
       "mercedes",
@@ -20826,7 +20843,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11612b88433.r_d.1559-609-0.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 5 h",
+     "age": "hace 16 h",
      "ts": 1796305504.0,
      "teams": [
       "red_bull"
@@ -20842,7 +20859,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/21/6b0138905e77d.r_d.1210-381-0.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 5 h",
+     "age": "hace 16 h",
      "ts": 1796305128.0,
      "teams": [
       "red_bull"
@@ -20858,27 +20875,11 @@
      "image": "https://cdn-1.motorsport.com/images/amp/254qaPJ0/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 6 h",
+     "age": "hace 17 h",
      "ts": 1796301099.0,
      "teams": [
       "red_bull",
       "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "¡Max Verstappen confirma que será padre por segunda vez con Kelly Piquet!",
-     "url": "https://es.motorsport.com/f1/news/verstappen-kelly-piquet-padre-segunda-vez/10880045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "¡Otro bebé en camino! Este jueves 3 de diciembre de 2026, en la previa del Gran Premio de Abu Dhabi, Max Verstappen y Kelly Piquet han puesto fin a los rumores de las últimas semanas sobre un posible embarazo y han confirmado que ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6zoDapp0/s6/saveclip-app-942836312-1866609.jpg",
-     "date": "2026-12-03",
-     "date_human": "3 dic",
-     "age": "hace 8 h",
-     "ts": 1796294910.0,
-     "teams": [
-      "red_bull"
      ],
      "own": true
     }
@@ -20938,7 +20939,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/03/6b11826d24c3d.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 2 h",
+     "age": "hace 13 h",
      "ts": 1796316381.0,
      "teams": [
       "mercedes",
@@ -20956,7 +20957,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2eZxeRKY/s6/oscar-piastri-mclaren.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 4 h",
+     "age": "hace 14 h",
      "ts": 1796309709.0,
      "teams": [
       "mclaren"
@@ -20972,7 +20973,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/254qaPJ0/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 6 h",
+     "age": "hace 17 h",
      "ts": 1796301099.0,
      "teams": [
       "red_bull",
@@ -20989,7 +20990,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjgAnY/s6/lando-norris-mclaren.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 7 h",
+     "age": "hace 18 h",
      "ts": 1796297908.0,
      "teams": [
       "mclaren"
@@ -21086,7 +21087,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/68VwpjV2/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-01",
      "date_human": "1 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796154052.0,
      "teams": [
       "red_bull",
@@ -21119,7 +21120,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b2b2b4f50b.r_d.1479-660-0.jpeg",
      "date": "2026-11-28",
      "date_human": "28 nov",
-     "age": "hace 4 d",
+     "age": "hace 5 d",
      "ts": 1795898337.0,
      "teams": [
       "ferrari",
@@ -21341,6 +21342,25 @@
    ],
    "news": [
     {
+     "title": "Red Bull vs McLaren, Haas vs Audi and more talking points for the 2026 Abu Dhabi GP | Formula 1",
+     "url": "https://www.racefans.net/2026/12/02/red-bull-vs-mclaren-haas-vs-audi-and-more-talking-points-for-the-2026-abu-dhabi-grand-prix/",
+     "desc": "How will the final championship positions be settled in this weekend's season finale? Here are the talking points for the Abu Dhabi Grand Prix.",
+     "source": "RaceFans",
+     "lang": "en",
+     "image": null,
+     "date": "2026-12-02",
+     "date_human": "2 dic",
+     "age": "hace 1 d",
+     "ts": 1796195729.0,
+     "teams": [
+      "red_bull",
+      "mclaren",
+      "haas",
+      "audi"
+     ],
+     "own": true
+    },
+    {
      "title": "Ollie Bearman hits out at Haas after losing crucial point to Audi in Qatar GP",
      "url": "https://www.crash.net/f1/news/1111772/1/ollie-bearman-hits-out-haas-after-losing-crucial-point-audi-qatar-gp",
      "desc": "Ollie Bearman has issued a stark warning to Haas over their ability to perform under pressure following costly strategic errors at the Qatar Grand Prix",
@@ -21460,6 +21480,25 @@
      "own": true
     },
     {
+     "title": "Red Bull vs McLaren, Haas vs Audi and more talking points for the 2026 Abu Dhabi GP | Formula 1",
+     "url": "https://www.racefans.net/2026/12/02/red-bull-vs-mclaren-haas-vs-audi-and-more-talking-points-for-the-2026-abu-dhabi-grand-prix/",
+     "desc": "How will the final championship positions be settled in this weekend's season finale? Here are the talking points for the Abu Dhabi Grand Prix.",
+     "source": "RaceFans",
+     "lang": "en",
+     "image": null,
+     "date": "2026-12-02",
+     "date_human": "2 dic",
+     "age": "hace 1 d",
+     "ts": 1796195729.0,
+     "teams": [
+      "red_bull",
+      "mclaren",
+      "haas",
+      "audi"
+     ],
+     "own": true
+    },
+    {
      "title": "Ollie Bearman hits out at Haas after losing crucial point to Audi in Qatar GP",
      "url": "https://www.crash.net/f1/news/1111772/1/ollie-bearman-hits-out-haas-after-losing-crucial-point-audi-qatar-gp",
      "desc": "Ollie Bearman has issued a stark warning to Haas over their ability to perform under pressure following costly strategic errors at the Qatar Grand Prix",
@@ -21549,7 +21588,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b119486b9446.r_d.1757-881-0.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 1 h",
+     "age": "hace 12 h",
      "ts": 1796318615.0,
      "teams": [
       "williams"
@@ -21565,7 +21604,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVo5l7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 6 h",
+     "age": "hace 16 h",
      "ts": 1796303140.0,
      "teams": [
       "williams"
@@ -21613,7 +21652,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c84f4b319a.r_d.745-658-0.jpeg",
      "date": "2026-11-29",
      "date_human": "29 nov",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1795986510.0,
      "teams": [
       "williams"
@@ -21629,7 +21668,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b51acbad94.r_d.1749-1102-0.jpeg",
      "date": "2026-11-28",
      "date_human": "28 nov",
-     "age": "hace 4 d",
+     "age": "hace 5 d",
      "ts": 1795907915.0,
      "teams": [
       "williams"
@@ -21692,7 +21731,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/05/6aecca0a63d04.r_d.1444-841-0.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 3 h",
+     "age": "hace 14 h",
      "ts": 1796312836.0,
      "teams": [
       "aston_martin"
@@ -21708,7 +21747,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/07/29/6a6a1e32a8689.r_d.272-434-0.jpeg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 7 h",
+     "age": "hace 17 h",
      "ts": 1796298678.0,
      "teams": [
       "aston_martin"
@@ -21724,7 +21763,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5AaXDY/s6/lance-stroll-aston-martin-raci.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 7 h",
+     "age": "hace 18 h",
      "ts": 1796296682.0,
      "teams": [
       "aston_martin"
@@ -21740,7 +21779,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjR37Y/s6/shintaro-orihara-ingeniero-jef.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 9 h",
+     "age": "hace 20 h",
      "ts": 1796289757.0,
      "teams": [
       "aston_martin"
@@ -21756,7 +21795,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/27NQkkO0/s6/fernando-alonso-aston-martin-r.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 10 h",
+     "age": "hace 21 h",
      "ts": 1796285733.0,
      "teams": [
       "ferrari",
@@ -21825,7 +21864,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 2 h",
+     "age": "hace 13 h",
      "ts": 1796315531.0,
      "teams": [
       "mercedes",
@@ -21842,7 +21881,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 3 h",
+     "age": "hace 14 h",
      "ts": 1796312463.0,
      "teams": [
       "cadillac"
@@ -21875,7 +21914,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 6 h",
+     "age": "hace 16 h",
      "ts": 1796303017.0,
      "teams": [
       "cadillac"
@@ -21891,7 +21930,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 6 h",
+     "age": "hace 16 h",
      "ts": 1796302755.0,
      "teams": [
       "cadillac"
@@ -21907,7 +21946,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZAXr2/s6/valtteri-bottas-cadillac-racin-3.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 7 h",
+     "age": "hace 17 h",
      "ts": 1796299120.0,
      "teams": [
       "mercedes",
@@ -22572,6 +22611,22 @@
  ],
  "news": [
   {
+   "title": "Red Bull usará el GP de Abu Dhabi como indicador \"importante\" para el desarrollo de F1 2027",
+   "url": "https://es.motorsport.com/f1/news/red-bull-abu-dhabi-2027-ensayo/10879883/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "El jefe de Red Bull, Laurent Mekies, considera que el GP de Abu Dhabi dará a su escudería un indicador \"importante\" sobre hacia dónde llevar el desarrollo del coche en la temporada 2027 de Fórmula 1. La temporada 2026 termina este",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-03",
+   "date_human": "3 dic",
+   "age": "hace 10 h",
+   "ts": 1796326259.0,
+   "teams": [
+    "ferrari",
+    "red_bull"
+   ]
+  },
+  {
    "title": "Carlos Sainz: \"Más que tener ganas de vacaciones, tengo ganas de pilotar un coche mejor en 2027\"",
    "url": "https://www.mundodeportivo.com/motor/f1/20261203/1004258855/carlos-sainz-ganas-vacaciones-ganas-pilotar-coche-mejor-2027.html",
    "desc": "La mejor noticia para Carlos Sainz en el GP de Abu Dhabi es que el curso 2026 se termina. Es la última carrera que pilotará su Williams actual, un coche lleno de deficiencias , que no ha permitido al español aspirar a los puntos d",
@@ -22580,7 +22635,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b119486b9446.r_d.1757-881-0.jpeg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 1 h",
+   "age": "hace 12 h",
    "ts": 1796318615.0,
    "teams": [
     "williams"
@@ -22595,7 +22650,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 2 h",
+   "age": "hace 12 h",
    "ts": 1796317208.0,
    "teams": [
     "red_bull"
@@ -22610,7 +22665,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/03/6b11826d24c3d.jpeg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 2 h",
+   "age": "hace 13 h",
    "ts": 1796316381.0,
    "teams": [
     "mercedes",
@@ -22627,7 +22682,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 2 h",
+   "age": "hace 13 h",
    "ts": 1796315531.0,
    "teams": [
     "mercedes",
@@ -22643,7 +22698,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/05/6aecca0a63d04.r_d.1444-841-0.jpeg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 3 h",
+   "age": "hace 14 h",
    "ts": 1796312836.0,
    "teams": [
     "aston_martin"
@@ -22658,7 +22713,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 3 h",
+   "age": "hace 14 h",
    "ts": 1796312463.0,
    "teams": [
     "cadillac"
@@ -22673,7 +22728,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2eZxeRKY/s6/oscar-piastri-mclaren.jpg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 4 h",
+   "age": "hace 14 h",
    "ts": 1796309709.0,
    "teams": [
     "mclaren"
@@ -22688,24 +22743,8 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1165e5e325c.r_d.1951-1056-0.jpeg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 4 h",
+   "age": "hace 15 h",
    "ts": 1796306889.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Leclerc responde a Hamilton: \"Prefiero que lo que comparto con Ferrari se quede dentro\"",
-   "url": "https://es.motorsport.com/f1/news/leclerc-responde-a-hamilton-prefiero-que-lo-que-comparto-con-ferrari-se-quede-dentro-10880151/10880151/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "La relación entre Charles Leclerc y Lewis Hamilton sigue siendo uno de los temas que más interés suscitan en el paddock. Incluso en vísperas del último fin de semana de la temporada, en Abu Dhabi, muchas de las preguntas dirigidas",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgZ4KY/s6/charles-leclerc-ferrari.jpg",
-   "date": "2026-12-03",
-   "date_human": "3 dic",
-   "age": "hace 5 h",
-   "ts": 1796306830.0,
    "teams": [
     "ferrari",
     "mercedes"
@@ -22720,11 +22759,24 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11612b88433.r_d.1559-609-0.jpeg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 5 h",
+   "age": "hace 16 h",
    "ts": 1796305504.0,
    "teams": [
     "red_bull"
    ]
+  },
+  {
+   "title": "Social Media: Drivers meet for end-of-season dinner ahead of final race weekend | Brief",
+   "url": "https://www.racefans.net/2026/12/03/social-media-drivers-meet-for-end-of-season-dinner-ahead-of-final-race-weekend/",
+   "desc": "19 of the current F1 drivers met for an end-of-season dinner",
+   "source": "RaceFans",
+   "lang": "en",
+   "image": null,
+   "date": "2026-12-03",
+   "date_human": "3 dic",
+   "age": "hace 8 h",
+   "ts": 1796332323.0,
+   "teams": []
   },
   {
    "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
@@ -22735,7 +22787,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0R7B3yA2/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 2 h",
+   "age": "hace 13 h",
    "ts": 1796315667.0,
    "teams": [
     "mclaren"
@@ -22750,7 +22802,7 @@
    "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458363_hires.jpg?width=1200",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 2 h",
+   "age": "hace 13 h",
    "ts": 1796315500.0,
    "teams": [
     "mercedes"
@@ -22765,7 +22817,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/25dL1Wn0/s6/lando-norris-mclaren.jpg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 2 h",
+   "age": "hace 13 h",
    "ts": 1796315238.0,
    "teams": [
     "mclaren"
@@ -22780,7 +22832,7 @@
    "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457921_hires.jpg?width=1200",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 3 h",
+   "age": "hace 13 h",
    "ts": 1796313382.0,
    "teams": [
     "ferrari",
@@ -22796,30 +22848,15 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10880189-b704-2.jpg",
    "date": "2026-12-03",
    "date_human": "3 dic",
-   "age": "hace 3 h",
+   "age": "hace 14 h",
    "ts": 1796311001.0,
    "teams": [
     "ferrari",
     "mercedes"
    ]
-  },
-  {
-   "title": "Herta will not be Cadillac reserve driver in F1 2027",
-   "url": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 afte",
-   "source": "Autosport",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-   "date": "2026-12-03",
-   "date_human": "3 dic",
-   "age": "hace 6 h",
-   "ts": 1796303017.0,
-   "teams": [
-    "cadillac"
-   ]
   }
  ],
- "news_pool": 255,
+ "news_pool": 275,
  "history": [
   {
    "year": 2025,
