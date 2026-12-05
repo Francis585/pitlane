@@ -3124,8 +3124,8 @@
    }
   }
  ],
- "generated": "2026-12-05T14:07:31+00:00",
- "round": 22,
+ "generated": "2026-12-05T23:37:12+00:00",
+ "round": 23,
  "total_races": 23,
  "rounds_done": 22,
  "calendar": [
@@ -19677,6 +19677,250 @@
      "time_utc": "13:00"
     }
    ],
+   "qualifying": [
+    {
+     "pos": "1",
+     "driver": "Isack Hadjar",
+     "driver_id": "hadjar",
+     "code": "HAD",
+     "team": "Red Bull",
+     "team_id": "red_bull",
+     "q1": "1:24.544",
+     "q2": "1:24.110",
+     "q3": "1:23.956"
+    },
+    {
+     "pos": "2",
+     "driver": "Andrea Kimi Antonelli",
+     "driver_id": "antonelli",
+     "code": "ANT",
+     "team": "Mercedes",
+     "team_id": "mercedes",
+     "q1": "1:25.142",
+     "q2": "1:24.692",
+     "q3": "1:24.073"
+    },
+    {
+     "pos": "3",
+     "driver": "George Russell",
+     "driver_id": "russell",
+     "code": "RUS",
+     "team": "Mercedes",
+     "team_id": "mercedes",
+     "q1": "1:24.965",
+     "q2": "1:24.495",
+     "q3": "1:24.160"
+    },
+    {
+     "pos": "4",
+     "driver": "Max Verstappen",
+     "driver_id": "max_verstappen",
+     "code": "VER",
+     "team": "Red Bull",
+     "team_id": "red_bull",
+     "q1": "1:24.635",
+     "q2": "1:24.171",
+     "q3": "1:24.164"
+    },
+    {
+     "pos": "5",
+     "driver": "Oscar Piastri",
+     "driver_id": "piastri",
+     "code": "PIA",
+     "team": "McLaren",
+     "team_id": "mclaren",
+     "q1": "1:25.028",
+     "q2": "1:24.360",
+     "q3": "1:24.222"
+    },
+    {
+     "pos": "6",
+     "driver": "Lewis Hamilton",
+     "driver_id": "hamilton",
+     "code": "HAM",
+     "team": "Ferrari",
+     "team_id": "ferrari",
+     "q1": "1:25.000",
+     "q2": "1:24.578",
+     "q3": "1:24.225"
+    },
+    {
+     "pos": "7",
+     "driver": "Lando Norris",
+     "driver_id": "norris",
+     "code": "NOR",
+     "team": "McLaren",
+     "team_id": "mclaren",
+     "q1": "1:25.303",
+     "q2": "1:24.534",
+     "q3": "1:24.309"
+    },
+    {
+     "pos": "8",
+     "driver": "Charles Leclerc",
+     "driver_id": "leclerc",
+     "code": "LEC",
+     "team": "Ferrari",
+     "team_id": "ferrari",
+     "q1": "1:24.980",
+     "q2": "1:24.648",
+     "q3": "1:24.390"
+    },
+    {
+     "pos": "9",
+     "driver": "Arvid Lindblad",
+     "driver_id": "arvid_lindblad",
+     "code": "LIN",
+     "team": "RB F1 Team",
+     "team_id": "rb",
+     "q1": "1:25.171",
+     "q2": "1:24.713",
+     "q3": "1:24.966"
+    },
+    {
+     "pos": "10",
+     "driver": "Liam Lawson",
+     "driver_id": "lawson",
+     "code": "LAW",
+     "team": "RB F1 Team",
+     "team_id": "rb",
+     "q1": "1:25.375",
+     "q2": "1:25.053",
+     "q3": "1:25.219"
+    },
+    {
+     "pos": "11",
+     "driver": "Pierre Gasly",
+     "driver_id": "gasly",
+     "code": "GAS",
+     "team": "Alpine F1 Team",
+     "team_id": "alpine",
+     "q1": "1:25.503",
+     "q2": "1:25.169",
+     "q3": ""
+    },
+    {
+     "pos": "12",
+     "driver": "Nico Hülkenberg",
+     "driver_id": "hulkenberg",
+     "code": "HUL",
+     "team": "Audi",
+     "team_id": "audi",
+     "q1": "1:25.414",
+     "q2": "1:25.210",
+     "q3": ""
+    },
+    {
+     "pos": "13",
+     "driver": "Franco Colapinto",
+     "driver_id": "colapinto",
+     "code": "COL",
+     "team": "Alpine F1 Team",
+     "team_id": "alpine",
+     "q1": "1:25.738",
+     "q2": "1:25.320",
+     "q3": ""
+    },
+    {
+     "pos": "14",
+     "driver": "Oliver Bearman",
+     "driver_id": "bearman",
+     "code": "BEA",
+     "team": "Haas F1 Team",
+     "team_id": "haas",
+     "q1": "1:25.602",
+     "q2": "1:25.548",
+     "q3": ""
+    },
+    {
+     "pos": "15",
+     "driver": "Carlos Sainz",
+     "driver_id": "sainz",
+     "code": "SAI",
+     "team": "Williams",
+     "team_id": "williams",
+     "q1": "1:26.051",
+     "q2": "1:25.801",
+     "q3": ""
+    },
+    {
+     "pos": "16",
+     "driver": "Gabriel Bortoleto",
+     "driver_id": "bortoleto",
+     "code": "BOR",
+     "team": "Audi",
+     "team_id": "audi",
+     "q1": "1:25.476",
+     "q2": "",
+     "q3": ""
+    },
+    {
+     "pos": "17",
+     "driver": "Alexander Albon",
+     "driver_id": "albon",
+     "code": "ALB",
+     "team": "Williams",
+     "team_id": "williams",
+     "q1": "1:26.102",
+     "q2": "",
+     "q3": ""
+    },
+    {
+     "pos": "18",
+     "driver": "Rafael Camara",
+     "driver_id": "rafael_camara",
+     "code": "CAM",
+     "team": "Haas F1 Team",
+     "team_id": "haas",
+     "q1": "1:26.458",
+     "q2": "",
+     "q3": ""
+    },
+    {
+     "pos": "19",
+     "driver": "Fernando Alonso",
+     "driver_id": "alonso",
+     "code": "ALO",
+     "team": "Aston Martin",
+     "team_id": "aston_martin",
+     "q1": "1:26.513",
+     "q2": "",
+     "q3": ""
+    },
+    {
+     "pos": "20",
+     "driver": "Lance Stroll",
+     "driver_id": "stroll",
+     "code": "STR",
+     "team": "Aston Martin",
+     "team_id": "aston_martin",
+     "q1": "1:26.810",
+     "q2": "",
+     "q3": ""
+    },
+    {
+     "pos": "21",
+     "driver": "Valtteri Bottas",
+     "driver_id": "bottas",
+     "code": "BOT",
+     "team": "Cadillac F1 Team",
+     "team_id": "cadillac",
+     "q1": "1:26.851",
+     "q2": "",
+     "q3": ""
+    },
+    {
+     "pos": "22",
+     "driver": "Sergio Pérez",
+     "driver_id": "perez",
+     "code": "PER",
+     "team": "Cadillac F1 Team",
+     "team_id": "cadillac",
+     "q1": "1:26.994",
+     "q2": "",
+     "q3": ""
+    }
+   ],
    "days_until": 1
   }
  ],
@@ -19747,6 +19991,250 @@
     "day": "dom 6",
     "time_es": "14:00",
     "time_utc": "13:00"
+   }
+  ],
+  "qualifying": [
+   {
+    "pos": "1",
+    "driver": "Isack Hadjar",
+    "driver_id": "hadjar",
+    "code": "HAD",
+    "team": "Red Bull",
+    "team_id": "red_bull",
+    "q1": "1:24.544",
+    "q2": "1:24.110",
+    "q3": "1:23.956"
+   },
+   {
+    "pos": "2",
+    "driver": "Andrea Kimi Antonelli",
+    "driver_id": "antonelli",
+    "code": "ANT",
+    "team": "Mercedes",
+    "team_id": "mercedes",
+    "q1": "1:25.142",
+    "q2": "1:24.692",
+    "q3": "1:24.073"
+   },
+   {
+    "pos": "3",
+    "driver": "George Russell",
+    "driver_id": "russell",
+    "code": "RUS",
+    "team": "Mercedes",
+    "team_id": "mercedes",
+    "q1": "1:24.965",
+    "q2": "1:24.495",
+    "q3": "1:24.160"
+   },
+   {
+    "pos": "4",
+    "driver": "Max Verstappen",
+    "driver_id": "max_verstappen",
+    "code": "VER",
+    "team": "Red Bull",
+    "team_id": "red_bull",
+    "q1": "1:24.635",
+    "q2": "1:24.171",
+    "q3": "1:24.164"
+   },
+   {
+    "pos": "5",
+    "driver": "Oscar Piastri",
+    "driver_id": "piastri",
+    "code": "PIA",
+    "team": "McLaren",
+    "team_id": "mclaren",
+    "q1": "1:25.028",
+    "q2": "1:24.360",
+    "q3": "1:24.222"
+   },
+   {
+    "pos": "6",
+    "driver": "Lewis Hamilton",
+    "driver_id": "hamilton",
+    "code": "HAM",
+    "team": "Ferrari",
+    "team_id": "ferrari",
+    "q1": "1:25.000",
+    "q2": "1:24.578",
+    "q3": "1:24.225"
+   },
+   {
+    "pos": "7",
+    "driver": "Lando Norris",
+    "driver_id": "norris",
+    "code": "NOR",
+    "team": "McLaren",
+    "team_id": "mclaren",
+    "q1": "1:25.303",
+    "q2": "1:24.534",
+    "q3": "1:24.309"
+   },
+   {
+    "pos": "8",
+    "driver": "Charles Leclerc",
+    "driver_id": "leclerc",
+    "code": "LEC",
+    "team": "Ferrari",
+    "team_id": "ferrari",
+    "q1": "1:24.980",
+    "q2": "1:24.648",
+    "q3": "1:24.390"
+   },
+   {
+    "pos": "9",
+    "driver": "Arvid Lindblad",
+    "driver_id": "arvid_lindblad",
+    "code": "LIN",
+    "team": "RB F1 Team",
+    "team_id": "rb",
+    "q1": "1:25.171",
+    "q2": "1:24.713",
+    "q3": "1:24.966"
+   },
+   {
+    "pos": "10",
+    "driver": "Liam Lawson",
+    "driver_id": "lawson",
+    "code": "LAW",
+    "team": "RB F1 Team",
+    "team_id": "rb",
+    "q1": "1:25.375",
+    "q2": "1:25.053",
+    "q3": "1:25.219"
+   },
+   {
+    "pos": "11",
+    "driver": "Pierre Gasly",
+    "driver_id": "gasly",
+    "code": "GAS",
+    "team": "Alpine F1 Team",
+    "team_id": "alpine",
+    "q1": "1:25.503",
+    "q2": "1:25.169",
+    "q3": ""
+   },
+   {
+    "pos": "12",
+    "driver": "Nico Hülkenberg",
+    "driver_id": "hulkenberg",
+    "code": "HUL",
+    "team": "Audi",
+    "team_id": "audi",
+    "q1": "1:25.414",
+    "q2": "1:25.210",
+    "q3": ""
+   },
+   {
+    "pos": "13",
+    "driver": "Franco Colapinto",
+    "driver_id": "colapinto",
+    "code": "COL",
+    "team": "Alpine F1 Team",
+    "team_id": "alpine",
+    "q1": "1:25.738",
+    "q2": "1:25.320",
+    "q3": ""
+   },
+   {
+    "pos": "14",
+    "driver": "Oliver Bearman",
+    "driver_id": "bearman",
+    "code": "BEA",
+    "team": "Haas F1 Team",
+    "team_id": "haas",
+    "q1": "1:25.602",
+    "q2": "1:25.548",
+    "q3": ""
+   },
+   {
+    "pos": "15",
+    "driver": "Carlos Sainz",
+    "driver_id": "sainz",
+    "code": "SAI",
+    "team": "Williams",
+    "team_id": "williams",
+    "q1": "1:26.051",
+    "q2": "1:25.801",
+    "q3": ""
+   },
+   {
+    "pos": "16",
+    "driver": "Gabriel Bortoleto",
+    "driver_id": "bortoleto",
+    "code": "BOR",
+    "team": "Audi",
+    "team_id": "audi",
+    "q1": "1:25.476",
+    "q2": "",
+    "q3": ""
+   },
+   {
+    "pos": "17",
+    "driver": "Alexander Albon",
+    "driver_id": "albon",
+    "code": "ALB",
+    "team": "Williams",
+    "team_id": "williams",
+    "q1": "1:26.102",
+    "q2": "",
+    "q3": ""
+   },
+   {
+    "pos": "18",
+    "driver": "Rafael Camara",
+    "driver_id": "rafael_camara",
+    "code": "CAM",
+    "team": "Haas F1 Team",
+    "team_id": "haas",
+    "q1": "1:26.458",
+    "q2": "",
+    "q3": ""
+   },
+   {
+    "pos": "19",
+    "driver": "Fernando Alonso",
+    "driver_id": "alonso",
+    "code": "ALO",
+    "team": "Aston Martin",
+    "team_id": "aston_martin",
+    "q1": "1:26.513",
+    "q2": "",
+    "q3": ""
+   },
+   {
+    "pos": "20",
+    "driver": "Lance Stroll",
+    "driver_id": "stroll",
+    "code": "STR",
+    "team": "Aston Martin",
+    "team_id": "aston_martin",
+    "q1": "1:26.810",
+    "q2": "",
+    "q3": ""
+   },
+   {
+    "pos": "21",
+    "driver": "Valtteri Bottas",
+    "driver_id": "bottas",
+    "code": "BOT",
+    "team": "Cadillac F1 Team",
+    "team_id": "cadillac",
+    "q1": "1:26.851",
+    "q2": "",
+    "q3": ""
+   },
+   {
+    "pos": "22",
+    "driver": "Sergio Pérez",
+    "driver_id": "perez",
+    "code": "PER",
+    "team": "Cadillac F1 Team",
+    "team_id": "cadillac",
+    "q1": "1:26.994",
+    "q2": "",
+    "q3": ""
    }
   ],
   "days_until": 1
@@ -20486,7 +20974,91 @@
    ],
    "news": [
     {
-     "title": "\"Hamilton no es el director técnico, ni el responsable de estrategia, ni el jefe del equipo\"",
+     "title": "Russell ve a Mercedes con opciones en Abu Dhabi: \"Podemos arriesgar más\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-russell-clasificacion-abu-dhabi-2026/10880835/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "George Russell consiguió una meritoria segunda posición en la clasificación del Gran Premio de Abu Dhabi 2026, en una sesión en la que Mercedes dio un paso adelante respecto a los entrenamientos. El británico partirá desde la segu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NV56/s6/george-russell-mercedes.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 5 h",
+     "ts": 1796495427.0,
+     "teams": [
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Antonelli detecta el problema de Mercedes en Abu Dhabi: \"El asfalto es la diferencia\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-antonelli-clasificacion-abu-dhabi-2026/10880823/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Andrea Kimi Antonelli terminó segundo en la clasificación del Gran Premio de Abu Dhabi, pero el resultado no escondió las dificultades que Mercedes ha tenido durante el fin de semana en Yas Marina. El italiano reconoció que no hab",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0o5AJNaY/s6/andrea-kimi-antonelli-mercedes.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 5 h",
+     "ts": 1796493657.0,
+     "teams": [
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Así queda la parrilla de salida del GP de Abu Dhabi de F1 2026",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259520/red-bull-russell-cerca-bronce-asi-queda-parrilla-salida-gp-abu-dhabi-f1-2026.html",
+     "desc": "Isack Hadjar saldrá por primera vez desde la pole en la parrilla de salida del GP de Abu Dhabi de F1 2026 de este domingo tras lograr la pole y superar a los Mercedes de Kimi Antonelli y George Russell , que no pudieron superarle ",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b14313eaae9c.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796489342.0,
+     "teams": [
+      "mercedes",
+      "rb"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hamilton: \"He hecho una vuelta como cuando estaba en Mercedes, pero solo soy sexto\"",
+     "url": "https://es.motorsport.com/f1/news/hamilton-declaraciones-clasificacion-abu-dhabi-2026/10880761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Hacer una vuelta excelente, tener muy buenas sensaciones con el coche, estar contento con el equilibrio y… acabar en sexta posición. Lewis Hamilton se ha mostrado satisfecho con el trabajo realizado por él y por el equipo en la úl",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796488464.0,
+     "teams": [
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hadjar sorprende con la última pole del año en la F1",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259518/isack-hadjar-sorprende-todos-ultima-pole-ano-f1.html",
+     "desc": "Todos miraban a Lando Norris, Max Verstappen y a los Mercedes como grandes favoritos a hacerse con la última pole del año en el GP de Abu Dhabi de F1 2026 . Pero cuando nadie le esperaba, el francés de Red Bull Isack Hadjar (28 de",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b142df7c3b9e.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487655.0,
+     "teams": [
+      "mercedes",
+      "red_bull",
+      "mclaren",
+      "rb"
+     ],
+     "own": true
+    },
+    {
+     "title": "Fred Vasseur, jefe de Ferrari: \"Hamilton no es el director técnico, ni el responsable de estrategia, ni el jefe del equipo\"",
      "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259482/fred-vasseur-jefe-ferrari-58-anos-hamilton-no-director-tecnico-responsable-estrategia-jefe-equipo-siempre-contribuye-copiar-pegar-propuestas-historia.html",
      "desc": "Después de que Ferrari se asegurara el segundo puesto en el Mundial de Constructores, Lewis Hamilton destacó lo positivos que habían sido los cambios que impulsó desde dentro en Ferrari este año. Y unos días más tarde, Fred Vasseu",
      "source": "Mundo Deportivo",
@@ -20494,94 +21066,10 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2025/11/24/6924a72ff214a.r_d.1508-824-0.jpeg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 1 h",
+     "age": "hace 9 h",
      "ts": 1796479248.0,
      "teams": [
       "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Elon Musk tacha de \"hipócrita\" a Hamilton tras sus críticas a los más ricos del mundo",
-     "url": "https://es.motorsport.com/f1/news/elon-musk-critica-hamilton-hipocrita/10880657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El multimillonario magnate tecnológico Elon Musk ha tachado de \"hipócrita\" a Lewis Hamilton después de que el siete veces campeón del mundo de Fórmula 1 criticara la desigualdad entre las personas más ricas del planeta y los niños",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6n7ba1g0/s6/lewis-hamilton-ferrari-3.jpg",
-     "date": "2026-12-05",
-     "date_human": "5 dic",
-     "age": "hace 1 h",
-     "ts": 1796472636.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Mercedes no copió antes el alerón macarena de Ferrari porque esperaba que la FIA lo prohibiera",
-     "url": "https://es.motorsport.com/f1/news/mercedes-no-copio-antes-aleron-macaren-ferrari-prohibir/10880621/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "La gran sorpresa de este fin de semana desde el punto de vista técnico gira en torno a Mercedes, y no solo por la decisión de dividir los dos paquetes aerodinámicos, con Andrea Kimi Antonelli recuperando la configuración de los po",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YXyKead6/s6/dettaglio-tecnico-mercedes-w17.jpg",
-     "date": "2026-12-05",
-     "date_human": "5 dic",
-     "age": "hace 2 h",
-     "ts": 1796472137.0,
-     "teams": [
-      "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Norris manda en la FP3 de Abu Dhabi y Mercedes y Red Bull se apuntan a la pelea por la pole",
-     "url": "https://es.motorsport.com/f1/news/cronica-resumen-resultados-libres3-fp3-sabado-abu-dhabi-2026/10880634/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Se acabaron los entrenamientos libres de la Fórmula 1 en 2026 y en Abu Dhabi todavía quedan más dudas que certezas. La más interesante se resolverá cuando caiga el sol en Yas Marina. Lando Norris llega a la última clasificación de",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YN7v51e6/s6/lando-norris-mclaren.jpg",
-     "date": "2026-12-05",
-     "date_human": "5 dic",
-     "age": "hace 2 h",
-     "ts": 1796470346.0,
-     "teams": [
-      "mercedes",
-      "red_bull",
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Ferrari mide en Abu Dhabi el aumento de potencia y la pérdida de carga sin el  FTM pensando en 2027",
-     "url": "https://es.motorsport.com/f1/news/ferrari-prueba-sin-ftm-pensando-2027/10880391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Mercedes no es la única que está realizando pruebas de cara a la temporada 2027: Ferrari no presentó novedades en Abu Dhabi, ya que había concluido el desarrollo del SF-26, pero los técnicos del Cavallino trabajaron en la primera ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0R7BO5A2/s6/dettaglio-tecnico-ferrari-sf-2.jpg",
-     "date": "2026-12-05",
-     "date_human": "5 dic",
-     "age": "hace 5 h",
-     "ts": 1796458123.0,
-     "teams": [
-      "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "El rompecabezas de Mercedes: vuelven los \"viejos\" problemas pese al experimento de Abu Dhabi",
-     "url": "https://es.motorsport.com/f1/news/rompecabezas-mercedes-prueba-abu-dhabi-viernes/10880547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Hace tan solo cinco días, Mercedes dominaba el Gran Premio de Qatar, ganando con una ventaja de más de 30 segundos. Cinco días después, en Abu Dhabi, no solo ya no disfruta de ese margen sobre sus rivales, sino que ni siquiera es ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0kZXJZy6/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 19 h",
-     "ts": 1796409313.0,
-     "teams": [
       "mercedes"
      ],
      "own": true
@@ -20634,7 +21122,7 @@
    ],
    "news": [
     {
-     "title": "\"Hamilton no es el director técnico, ni el responsable de estrategia, ni el jefe del equipo\"",
+     "title": "Fred Vasseur, jefe de Ferrari: \"Hamilton no es el director técnico, ni el responsable de estrategia, ni el jefe del equipo\"",
      "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259482/fred-vasseur-jefe-ferrari-58-anos-hamilton-no-director-tecnico-responsable-estrategia-jefe-equipo-siempre-contribuye-copiar-pegar-propuestas-historia.html",
      "desc": "Después de que Ferrari se asegurara el segundo puesto en el Mundial de Constructores, Lewis Hamilton destacó lo positivos que habían sido los cambios que impulsó desde dentro en Ferrari este año. Y unos días más tarde, Fred Vasseu",
      "source": "Mundo Deportivo",
@@ -20642,7 +21130,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2025/11/24/6924a72ff214a.r_d.1508-824-0.jpeg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 1 h",
+     "age": "hace 9 h",
      "ts": 1796479248.0,
      "teams": [
       "ferrari",
@@ -20659,7 +21147,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YXyKead6/s6/dettaglio-tecnico-mercedes-w17.jpg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 2 h",
+     "age": "hace 11 h",
      "ts": 1796472137.0,
      "teams": [
       "ferrari",
@@ -20676,7 +21164,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7BO5A2/s6/dettaglio-tecnico-ferrari-sf-2.jpg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 5 h",
+     "age": "hace 15 h",
      "ts": 1796458123.0,
      "teams": [
       "ferrari",
@@ -20693,7 +21181,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/25dL5EJ0/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 19 h",
+     "age": "hace 1 d",
      "ts": 1796407550.0,
      "teams": [
       "ferrari",
@@ -20712,7 +21200,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6DGgZX7Y/s6/lewis-hamilton-ferrari.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 21 h",
+     "age": "hace 1 d",
      "ts": 1796402865.0,
      "teams": [
       "ferrari",
@@ -20729,7 +21217,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 22 h",
+     "age": "hace 1 d",
      "ts": 1796397602.0,
      "teams": [
       "ferrari",
@@ -20785,6 +21273,77 @@
    ],
    "news": [
     {
+     "title": "Piastri identifica la única opción de McLaren para frenar a Red Bull en Abu Dhabi",
+     "url": "https://es.motorsport.com/f1/news/piastri-opcion-mclaren-frenar-red-bull-abu-dhabi/10880838/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Oscar Piastri no pudo cumplir con las expectativas en la clasificación del Gran Premio de Abu Dhabi 2026 y tendrá que afrontar una carrera especialmente complicada si quiere ayudar a McLaren en su batalla contra Red Bull por el te",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2y7QE8g6/s6/oscar-piastri-mclaren.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 4 h",
+     "ts": 1796497308.0,
+     "teams": [
+      "red_bull",
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
+     "title": "Verstappen, desconcertado: \"No podemos equilibrar el coche\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-verstappen-clasificacion-abu-dhabi-2026/10880780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Por primera vez desde el Gran Premio de Miami de 2023, el compañero de equipo de Max Verstappen ha conseguido una pole position en la Fórmula 1. En aquella ocasión fue Sergio Pérez, con Isack Hadjar cogiendo el relevo ahora en Abu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796489667.0,
+     "teams": [
+      "red_bull",
+      "rb",
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hadjar sorprende con la última pole del año en la F1",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259518/isack-hadjar-sorprende-todos-ultima-pole-ano-f1.html",
+     "desc": "Todos miraban a Lando Norris, Max Verstappen y a los Mercedes como grandes favoritos a hacerse con la última pole del año en el GP de Abu Dhabi de F1 2026 . Pero cuando nadie le esperaba, el francés de Red Bull Isack Hadjar (28 de",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b142df7c3b9e.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487655.0,
+     "teams": [
+      "mercedes",
+      "red_bull",
+      "mclaren",
+      "rb"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hadjar quiere más: \"Estoy preparado para terminar por todo lo alto\"",
+     "url": "https://es.motorsport.com/f1/news/hadjar-quiere-mas-abu-dhabi-pole-2026/10880750/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Isack Hadjar firmó una de las grandes actuaciones de la temporada en la clasificación del Gran Premio de Abu Dhabi 2026. El piloto de Red Bull consiguió la pole en Yas Marina, la primera de su carrera en la máxima categoría, despu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/25dL5pQ0/s6/isack-hadjar-red-bull-racing.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487361.0,
+     "teams": [
+      "red_bull",
+      "rb"
+     ],
+     "own": true
+    },
+    {
      "title": "Norris manda en la FP3 de Abu Dhabi y Mercedes y Red Bull se apuntan a la pelea por la pole",
      "url": "https://es.motorsport.com/f1/news/cronica-resumen-resultados-libres3-fp3-sabado-abu-dhabi-2026/10880634/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Se acabaron los entrenamientos libres de la Fórmula 1 en 2026 y en Abu Dhabi todavía quedan más dudas que certezas. La más interesante se resolverá cuando caiga el sol en Yas Marina. Lando Norris llega a la última clasificación de",
@@ -20793,7 +21352,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YN7v51e6/s6/lando-norris-mclaren.jpg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 2 h",
+     "age": "hace 12 h",
      "ts": 1796470346.0,
      "teams": [
       "mercedes",
@@ -20811,80 +21370,11 @@
      "image": "https://cdn-1.motorsport.com/images/amp/25dL5EJ0/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 19 h",
+     "age": "hace 1 d",
      "ts": 1796407550.0,
      "teams": [
       "ferrari",
       "mercedes",
-      "red_bull",
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Red Bull F1, sorprendido por McLaren en Abu Dhabi: \"Necesitamos algo más\"",
-     "url": "https://es.motorsport.com/f1/news/red-bull-sorprendido-mclaren-abu-dhabi-necesitamos-algo-mas/10880501/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "De los cuatro equipos punteros de la Fórmula 1, solo dos siguen teniendo algo por lo que luchar durante el último fin de semana en Abu Dhabi. Red Bull y McLaren se disputan el tercer puesto en el campeonato de constructores; el ga",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 21 h",
-     "ts": 1796401908.0,
-     "teams": [
-      "red_bull",
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Hadjar avisa pese al potencial de Red Bull: \"Sigue siendo difícil de pilotar\"",
-     "url": "https://es.motorsport.com/f1/news/declaraciones-hadjar-viernes-abu-dhabi-2026/10880477/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Isack Hadjar acabó la jornada del viernes en el Gran Premio de Abu Dhabi con sensaciones positivas en cuanto al rendimiento de su Red Bull, aunque también con algunas dudas sobre el comportamiento del coche en un punto concreto de",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0LdeXN90/s6/isack-hadjar-red-bull-racing.jpg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 22 h",
-     "ts": 1796398907.0,
-     "teams": [
-      "red_bull",
-      "rb"
-     ],
-     "own": true
-    },
-    {
-     "title": "Lando Norris reta a Max Verstappen y Aston Martin sufre otro problema",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259207/lando-norris-reta-max-verstappen-aston-martin-sufre-problema.html",
-     "desc": "Llega el momento de las despedidas en la F1. El GP de Abu Dhabi de Fórmula 1 , la última carrera del año 2026, entre otras cosas, es la última cita de Lando Norris con el dorsal número 1 de campeón del pasado año, y también la últ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12c9410fd07.r_d.1521-1168-0.jpeg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 22 h",
-     "ts": 1796398686.0,
-     "teams": [
-      "red_bull",
-      "mclaren",
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "McLaren se ve en la pelea por la pole con Red Bull tras el viernes de F1 en Abu Dhabi",
-     "url": "https://es.motorsport.com/f1/news/piastri-declaraciones-viernes-abu-dhabi-2026/10880436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El viernes de Oscar Piastri en Abu Dhabi cabe en dos cifras que cuentan historias distintas. La primera son las 877 milésimas que le sacó Lando Norris en la tabla de los Libres 2. La segunda es el número de la curva, la 1, en la q",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2wlK8PMY/s6/oscar-piastri-mclaren.jpg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 23 h",
-     "ts": 1796395139.0,
-     "teams": [
       "red_bull",
       "mclaren"
      ],
@@ -20938,6 +21428,58 @@
    ],
    "news": [
     {
+     "title": "Piastri identifica la única opción de McLaren para frenar a Red Bull en Abu Dhabi",
+     "url": "https://es.motorsport.com/f1/news/piastri-opcion-mclaren-frenar-red-bull-abu-dhabi/10880838/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Oscar Piastri no pudo cumplir con las expectativas en la clasificación del Gran Premio de Abu Dhabi 2026 y tendrá que afrontar una carrera especialmente complicada si quiere ayudar a McLaren en su batalla contra Red Bull por el te",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2y7QE8g6/s6/oscar-piastri-mclaren.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 4 h",
+     "ts": 1796497308.0,
+     "teams": [
+      "red_bull",
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hadjar sorprende con la última pole del año en la F1",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259518/isack-hadjar-sorprende-todos-ultima-pole-ano-f1.html",
+     "desc": "Todos miraban a Lando Norris, Max Verstappen y a los Mercedes como grandes favoritos a hacerse con la última pole del año en el GP de Abu Dhabi de F1 2026 . Pero cuando nadie le esperaba, el francés de Red Bull Isack Hadjar (28 de",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b142df7c3b9e.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487655.0,
+     "teams": [
+      "mercedes",
+      "red_bull",
+      "mclaren",
+      "rb"
+     ],
+     "own": true
+    },
+    {
+     "title": "Norris y el 'engañoso' McLaren que explica el bajón en clasificación: \"Menos gasolina\"",
+     "url": "https://es.motorsport.com/f1/news/norris-declaraciones-sabado-abu-dhabi-2026/10880752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Lando Norris había sido el más rápido el viernes en Abu Dhabi y el sábado acabó séptimo. Quería más, claro, pero al bajarse del McLaren tenía una explicación para el bajón. Según el británico, en los libres habían rodado con menos",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0LdeRrm0/s6/lando-norris-mclaren.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487063.0,
+     "teams": [
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
      "title": "Norris manda en la FP3 de Abu Dhabi y Mercedes y Red Bull se apuntan a la pelea por la pole",
      "url": "https://es.motorsport.com/f1/news/cronica-resumen-resultados-libres3-fp3-sabado-abu-dhabi-2026/10880634/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Se acabaron los entrenamientos libres de la Fórmula 1 en 2026 y en Abu Dhabi todavía quedan más dudas que certezas. La más interesante se resolverá cuando caiga el sol en Yas Marina. Lando Norris llega a la última clasificación de",
@@ -20946,7 +21488,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YN7v51e6/s6/lando-norris-mclaren.jpg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 2 h",
+     "age": "hace 12 h",
      "ts": 1796470346.0,
      "teams": [
       "mercedes",
@@ -20964,7 +21506,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/25dL5EJ0/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 19 h",
+     "age": "hace 1 d",
      "ts": 1796407550.0,
      "teams": [
       "ferrari",
@@ -20983,63 +21525,11 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeDn2/s6/lance-stroll-aston-martin-raci.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 20 h",
+     "age": "hace 1 d",
      "ts": 1796404267.0,
      "teams": [
       "mclaren",
       "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Red Bull F1, sorprendido por McLaren en Abu Dhabi: \"Necesitamos algo más\"",
-     "url": "https://es.motorsport.com/f1/news/red-bull-sorprendido-mclaren-abu-dhabi-necesitamos-algo-mas/10880501/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "De los cuatro equipos punteros de la Fórmula 1, solo dos siguen teniendo algo por lo que luchar durante el último fin de semana en Abu Dhabi. Red Bull y McLaren se disputan el tercer puesto en el campeonato de constructores; el ga",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 21 h",
-     "ts": 1796401908.0,
-     "teams": [
-      "red_bull",
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Lando Norris reta a Max Verstappen y Aston Martin sufre otro problema",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259207/lando-norris-reta-max-verstappen-aston-martin-sufre-problema.html",
-     "desc": "Llega el momento de las despedidas en la F1. El GP de Abu Dhabi de Fórmula 1 , la última carrera del año 2026, entre otras cosas, es la última cita de Lando Norris con el dorsal número 1 de campeón del pasado año, y también la últ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12c9410fd07.r_d.1521-1168-0.jpeg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 22 h",
-     "ts": 1796398686.0,
-     "teams": [
-      "red_bull",
-      "mclaren",
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "McLaren se ve en la pelea por la pole con Red Bull tras el viernes de F1 en Abu Dhabi",
-     "url": "https://es.motorsport.com/f1/news/piastri-declaraciones-viernes-abu-dhabi-2026/10880436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El viernes de Oscar Piastri en Abu Dhabi cabe en dos cifras que cuentan historias distintas. La primera son las 877 milésimas que le sacó Lando Norris en la tabla de los Libres 2. La segunda es el número de la curva, la 1, en la q",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2wlK8PMY/s6/oscar-piastri-mclaren.jpg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 23 h",
-     "ts": 1796395139.0,
-     "teams": [
-      "red_bull",
-      "mclaren"
      ],
      "own": true
     }
@@ -21091,71 +21581,106 @@
    ],
    "news": [
     {
-     "title": "Hadjar avisa pese al potencial de Red Bull: \"Sigue siendo difícil de pilotar\"",
-     "url": "https://es.motorsport.com/f1/news/declaraciones-hadjar-viernes-abu-dhabi-2026/10880477/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Isack Hadjar acabó la jornada del viernes en el Gran Premio de Abu Dhabi con sensaciones positivas en cuanto al rendimiento de su Red Bull, aunque también con algunas dudas sobre el comportamiento del coche en un punto concreto de",
+     "title": "Leclerc se quita un peso de encima: \"Estoy contento por pasar al coche del año que viene\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-leclerc-clasificacion-abu-dhabi-2026/10880794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Las cuatro décimas y media de diferencia que le sacó Isack Hadjar siguen siendo difíciles de asimilar. Sin embargo, al término de la clasificación de Abu Dhabi, Charles Leclerc dejó entrever también una especie de alivio, como si ",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0LdeXN90/s6/isack-hadjar-red-bull-racing.jpg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 22 h",
-     "ts": 1796398907.0,
+     "image": "https://cdn-1.motorsport.com/images/amp/0rVPJoy0/s6/charles-leclerc-ferrari.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796491205.0,
      "teams": [
-      "red_bull",
       "rb"
      ],
      "own": true
     },
     {
-     "title": "Hadjar sorprende a Verstappen y Ferrari se hunde: así queda la parrilla de salida del GP de Qatar de F1 2026",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261128/1004256757/hadjar-sorprende-verstappen-ferrari-hunde-asi-queda-parrilla-salida-gp-qatar-f1-2026.html",
-     "desc": "George Russell saldrá desde la pole en la parrilla de salida del GP de Qatar de F1 2026 de este domingo tras lograr la pole y compartirá primera línea ante un Kimi Antonelli que no pudo superarle a un giro, y que buscará su revanc",
+     "title": "Verstappen, desconcertado: \"No podemos equilibrar el coche\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-verstappen-clasificacion-abu-dhabi-2026/10880780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Por primera vez desde el Gran Premio de Miami de 2023, el compañero de equipo de Max Verstappen ha conseguido una pole position en la Fórmula 1. En aquella ocasión fue Sergio Pérez, con Isack Hadjar cogiendo el relevo ahora en Abu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796489667.0,
+     "teams": [
+      "red_bull",
+      "rb",
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Así queda la parrilla de salida del GP de Abu Dhabi de F1 2026",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259520/red-bull-russell-cerca-bronce-asi-queda-parrilla-salida-gp-abu-dhabi-f1-2026.html",
+     "desc": "Isack Hadjar saldrá por primera vez desde la pole en la parrilla de salida del GP de Abu Dhabi de F1 2026 de este domingo tras lograr la pole y superar a los Mercedes de Kimi Antonelli y George Russell , que no pudieron superarle ",
      "source": "Mundo Deportivo",
      "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b2b2b4f50b.r_d.1479-660-0.jpeg",
-     "date": "2026-11-28",
-     "date_human": "28 nov",
-     "age": "hace 6 d",
-     "ts": 1795898337.0,
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b14313eaae9c.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796489342.0,
      "teams": [
-      "ferrari",
       "mercedes",
+      "rb"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hadjar sorprende con la última pole del año en la F1",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259518/isack-hadjar-sorprende-todos-ultima-pole-ano-f1.html",
+     "desc": "Todos miraban a Lando Norris, Max Verstappen y a los Mercedes como grandes favoritos a hacerse con la última pole del año en el GP de Abu Dhabi de F1 2026 . Pero cuando nadie le esperaba, el francés de Red Bull Isack Hadjar (28 de",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b142df7c3b9e.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487655.0,
+     "teams": [
+      "mercedes",
+      "red_bull",
+      "mclaren",
+      "rb"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hadjar quiere más: \"Estoy preparado para terminar por todo lo alto\"",
+     "url": "https://es.motorsport.com/f1/news/hadjar-quiere-mas-abu-dhabi-pole-2026/10880750/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Isack Hadjar firmó una de las grandes actuaciones de la temporada en la clasificación del Gran Premio de Abu Dhabi 2026. El piloto de Red Bull consiguió la pole en Yas Marina, la primera de su carrera en la máxima categoría, despu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/25dL5pQ0/s6/isack-hadjar-red-bull-racing.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487361.0,
+     "teams": [
       "red_bull",
       "rb"
      ],
      "own": true
     },
     {
-     "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
-     "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at t",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
-     "date": "2026-11-29",
-     "date_human": "29 nov",
-     "age": "hace 5 d",
-     "ts": 1795985355.0,
+     "title": "¡Hadjar sorprende y logra su primera pole en F1 y la última de 2026 en Abu Dhabi!",
+     "url": "https://es.motorsport.com/f1/news/cronica-resultados-clasificacion-abu-dhabi-2026/10880691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Después de una Q1 y una Q2 sin grandes sorpresas en la clasificación del Gran Premio de Abu Dhabi, con Fernando Alonso eliminado en la 19ª posición y Carlos Sainz en la 15ª, los pilotos más rápidos disputaron una emocionante Q3 en",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOzx2/s6/isack-hadjar-red-bull-racing-2.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 8 h",
+     "ts": 1796483413.0,
      "teams": [
-      "mercedes",
-      "rb"
-     ],
-     "own": true
-    },
-    {
-     "title": "Audi loses F1 appeal over Tsunoda’s Italian GP restart – here’s why",
-     "url": "https://www.autosport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878359/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "More than two months after the Formula 1 race at Monza, the result of the Italian Grand Prix has finally been confirmed. Audi believed that Racing Bulls driver Yuki Tsunoda – who was given the opportunity to stand in following Isa",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
-     "date": "2026-11-27",
-     "date_human": "27 nov",
-     "age": "hace 7 d",
-     "ts": 1795802285.0,
-     "teams": [
-      "audi",
+      "aston_martin",
+      "williams",
       "rb"
      ],
      "own": true
@@ -21224,32 +21749,35 @@
      "own": true
     },
     {
-     "title": "Pirelli recupera su neumático más blando para dar más juego a las estrategias en la F1 2027",
-     "url": "https://es.motorsport.com/f1/news/pirelli-recuperara-neumatico-mas-blando-2027/10880583/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El fabricante de neumáticos de la Fórmula 1, Pirelli, ha anunciado su gama completa de compuestos para 2027 con el objetivo de mejorar el espectáculo aumentando el número de paradas en boxes. Tras un exhaustivo programa de pruebas",
+     "title": "Verstappen, desconcertado: \"No podemos equilibrar el coche\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-verstappen-clasificacion-abu-dhabi-2026/10880780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Por primera vez desde el Gran Premio de Miami de 2023, el compañero de equipo de Max Verstappen ha conseguido una pole position en la Fórmula 1. En aquella ocasión fue Sergio Pérez, con Isack Hadjar cogiendo el relevo ahora en Abu",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 5 h",
-     "ts": 1796459015.0,
-     "teams": [],
+     "age": "hace 6 h",
+     "ts": 1796489667.0,
+     "teams": [
+      "red_bull",
+      "rb",
+      "cadillac"
+     ],
      "own": false
     },
     {
-     "title": "Ferrari mide en Abu Dhabi el aumento de potencia y la pérdida de carga sin el  FTM pensando en 2027",
-     "url": "https://es.motorsport.com/f1/news/ferrari-prueba-sin-ftm-pensando-2027/10880391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Mercedes no es la única que está realizando pruebas de cara a la temporada 2027: Ferrari no presentó novedades en Abu Dhabi, ya que había concluido el desarrollo del SF-26, pero los técnicos del Cavallino trabajaron en la primera ",
+     "title": "Hamilton: \"He hecho una vuelta como cuando estaba en Mercedes, pero solo soy sexto\"",
+     "url": "https://es.motorsport.com/f1/news/hamilton-declaraciones-clasificacion-abu-dhabi-2026/10880761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Hacer una vuelta excelente, tener muy buenas sensaciones con el coche, estar contento con el equilibrio y… acabar en sexta posición. Lewis Hamilton se ha mostrado satisfecho con el trabajo realizado por él y por el equipo en la úl",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0R7BO5A2/s6/dettaglio-tecnico-ferrari-sf-2.jpg",
+     "image": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 5 h",
-     "ts": 1796458123.0,
+     "age": "hace 6 h",
+     "ts": 1796488464.0,
      "teams": [
-      "ferrari",
       "mercedes"
      ],
      "own": false
@@ -21302,16 +21830,16 @@
    ],
    "news": [
     {
-     "title": "Ollie Bearman hits out at Haas after losing crucial point to Audi in Qatar GP",
-     "url": "https://www.crash.net/f1/news/1111772/1/ollie-bearman-hits-out-haas-after-losing-crucial-point-audi-qatar-gp",
-     "desc": "Ollie Bearman has issued a stark warning to Haas over their ability to perform under pressure following costly strategic errors at the Qatar Grand Prix",
-     "source": "Crash.net",
+     "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
+     "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "desc": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car. The Brazilian was on his first timed lap in Q2 at the Yas Marina cir",
+     "source": "Motorsport.com",
      "lang": "en",
-     "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457846_hires.jpg?width=1200",
-     "date": "2026-12-01",
-     "date_human": "1 dic",
-     "age": "hace 3 d",
-     "ts": 1796144400.0,
+     "image": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796490695.0,
      "teams": [
       "haas",
       "audi"
@@ -21319,36 +21847,38 @@
      "own": true
     },
     {
-     "title": "F1 2027 grid: Who will be racing and where?",
-     "url": "https://www.autosport.com/f1/news/f1-2027-grid-who-will-be-racing-and-where/10847600/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "The 2027 Formula 1 grid is now complete following the announcement from Haas that it has retained star youngster Oliver Bearman. But the American squad is also the only team that is altering its driver pairing for next season, as ",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/2GdKBmOY/s6/rafael-camara-haas-f1-team-lan-3.jpg",
-     "date": "2026-11-26",
-     "date_human": "26 nov",
-     "age": "hace 9 d",
-     "ts": 1795695217.0,
+     "title": "Verstappen, desconcertado: \"No podemos equilibrar el coche\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-verstappen-clasificacion-abu-dhabi-2026/10880780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Por primera vez desde el Gran Premio de Miami de 2023, el compañero de equipo de Max Verstappen ha conseguido una pole position en la Fórmula 1. En aquella ocasión fue Sergio Pérez, con Isack Hadjar cogiendo el relevo ahora en Abu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796489667.0,
      "teams": [
-      "haas"
+      "red_bull",
+      "rb",
+      "cadillac"
      ],
-     "own": true
+     "own": false
     },
     {
-     "title": "Haas finally announces Bearman for F1 2027",
-     "url": "https://www.autosport.com/f1/news/haas-announce-bearman-f1-2027/10877815/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "Oliver Bearman will officially stay at Haas for the 2027 Formula 1 season after he and the team finally put pen to paper on a new deal. The American squad announced the renewal on Thursday, meaning the 21-year-old Briton will part",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/68VwB882/s6/oliver-bearman-haas-f1-team-2.jpg",
-     "date": "2026-11-26",
-     "date_human": "26 nov",
-     "age": "hace 9 d",
-     "ts": 1795683877.0,
+     "title": "Hamilton: \"He hecho una vuelta como cuando estaba en Mercedes, pero solo soy sexto\"",
+     "url": "https://es.motorsport.com/f1/news/hamilton-declaraciones-clasificacion-abu-dhabi-2026/10880761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Hacer una vuelta excelente, tener muy buenas sensaciones con el coche, estar contento con el equilibrio y… acabar en sexta posición. Lewis Hamilton se ha mostrado satisfecho con el trabajo realizado por él y por el equipo en la úl",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796488464.0,
      "teams": [
-      "haas"
+      "mercedes"
      ],
-     "own": true
+     "own": false
     }
    ],
    "photo": "assets/drivers/bearman.jpg",
@@ -21387,6 +21917,39 @@
    "prev": [],
    "news": [
     {
+     "title": "Bortoleto, muy furioso tras un fallo mecánico de Audi en la clasificación de Abu Dhabi",
+     "url": "https://es.motorsport.com/f1/news/bortoleto-furioso-error-audi-clasificacion-abu-dhabi-2026/10880813/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Gabriel Bortoleto no ha tenido ningún problema en expresar su frustración por su pronta eliminación durante la sesión de clasificación del Gran Premio de Abu Dhabi, debido a un fallo mecánico en su Audi. El brasileño se encontraba",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 5 h",
+     "ts": 1796492288.0,
+     "teams": [
+      "audi"
+     ],
+     "own": true
+    },
+    {
+     "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
+     "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "desc": "Gabriel Bortoleto has explained his frustration at his early exit during Abu Dhabi Grand Prix qualifying due to a mechanical failure with his Audi Formula 1 car. The Brazilian was on his first timed lap in Q2 at the Yas Marina cir",
+     "source": "Motorsport.com",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796490695.0,
+     "teams": [
+      "haas",
+      "audi"
+     ],
+     "own": true
+    },
+    {
      "title": "On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP | Brief",
      "url": "https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/",
      "desc": "Bad-tempered Jeddah race leaves Hamilton and Verstappen tied",
@@ -21395,28 +21958,11 @@
      "image": null,
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 14 h",
+     "age": "hace 23 h",
      "ts": 1796428860.0,
      "teams": [
       "mercedes",
       "red_bull",
-      "audi"
-     ],
-     "own": true
-    },
-    {
-     "title": "Ollie Bearman hits out at Haas after losing crucial point to Audi in Qatar GP",
-     "url": "https://www.crash.net/f1/news/1111772/1/ollie-bearman-hits-out-haas-after-losing-crucial-point-audi-qatar-gp",
-     "desc": "Ollie Bearman has issued a stark warning to Haas over their ability to perform under pressure following costly strategic errors at the Qatar Grand Prix",
-     "source": "Crash.net",
-     "lang": "en",
-     "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1457846_hires.jpg?width=1200",
-     "date": "2026-12-01",
-     "date_human": "1 dic",
-     "age": "hace 3 d",
-     "ts": 1796144400.0,
-     "teams": [
-      "haas",
       "audi"
      ],
      "own": true
@@ -21430,7 +21976,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
      "date": "2026-11-27",
      "date_human": "27 nov",
-     "age": "hace 7 d",
+     "age": "hace 8 d",
      "ts": 1795802285.0,
      "teams": [
       "audi",
@@ -21486,6 +22032,73 @@
    ],
    "news": [
     {
+     "title": "Sainz: \"Lo fácil era tirar la toalla, bajar los brazos y no exigirme al mismo nivel. He reaccionado\"",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259525/carlos-sainz-facil-tirar-toalla-bajar-brazos-no-exigirme-nivel-he-reaccionado-psicologicamente-dandolo-equipo-sacando-maximo-sea-q1.html",
+     "desc": "Aquellos que solo juzguen el valor de una temporada de un piloto de F1 a través de sus resultados, nunca lo verán. Por desgracia, es algo que se suele hacer en demasiadas ocasiones, y que en F1 es sinónimo de conclusiones básicas ",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14323ea397b.r_d.1358-617-0.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796490835.0,
+     "teams": [
+      "williams"
+     ],
+     "own": true
+    },
+    {
+     "title": "F1 GP Abu Dhabi, en directo: resultado de la clasificación de Fórmula 1 en Yas Marina con Alonso y Sainz",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259129/f1-gp-abu-dhabi-libres-3-clasificacion-formula-1-yas-marina-alonso-sainz.html",
+     "desc": "",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b142c40d9591.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487823.0,
+     "teams": [
+      "aston_martin",
+      "williams"
+     ],
+     "own": true
+    },
+    {
+     "title": "Sainz reivindica su temporada a una vuelta: \"Ha sido uno de mis puntos muy fuertes este año\"",
+     "url": "https://es.motorsport.com/f1/news/sainz-declaraciones-clasificacion-abu-dhabi-2026/10880729/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Carlos Sainz se bajó del Williams en Abu Dhabi convencido de que le había sacado todo al coche. La última clasificación de 2026 le dejó 15º, con un 18-4 definitivo ante Alex Albon y una petición para 2027: que el coche se comporte",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6x7LBvRY/s6/carlos-sainz-williams.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796485314.0,
+     "teams": [
+      "williams"
+     ],
+     "own": true
+    },
+    {
+     "title": "¡Hadjar sorprende y logra su primera pole en F1 y la última de 2026 en Abu Dhabi!",
+     "url": "https://es.motorsport.com/f1/news/cronica-resultados-clasificacion-abu-dhabi-2026/10880691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Después de una Q1 y una Q2 sin grandes sorpresas en la clasificación del Gran Premio de Abu Dhabi, con Fernando Alonso eliminado en la 19ª posición y Carlos Sainz en la 15ª, los pilotos más rápidos disputaron una emocionante Q3 en",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOzx2/s6/isack-hadjar-red-bull-racing-2.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 8 h",
+     "ts": 1796483413.0,
+     "teams": [
+      "aston_martin",
+      "williams",
+      "rb"
+     ],
+     "own": true
+    },
+    {
      "title": "Alonso y Sainz ya tienen dorsal para el Dakar 2027: todos los números de la categoría reina",
      "url": "https://es.motorsport.com/dakar/news/dorsales-dakar2027-ultimate-coches-alonso-sainz-espanoles/10880590/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Ya queda menos para el Dakar y hay tres números que conviene apuntar en España antes de que el polvo complique las cosas. El 214 será el Aston Martin de Fernando Alonso, el 225 seguirá en el Ford de Carlos Sainz y el 227 identific",
@@ -21494,7 +22107,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/24QGjW5Y/s6/el-aston-martin-de-alonso-en-e.jpg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 4 h",
+     "age": "hace 14 h",
      "ts": 1796462138.0,
      "teams": [
       "aston_martin",
@@ -21511,76 +22124,8 @@
      "image": "https://cdn-1.motorsport.com/images/amp/01QNyW50/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 21 h",
+     "age": "hace 1 d",
      "ts": 1796400790.0,
-     "teams": [
-      "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "Max Verstappen empieza fuerte ante Ferrari; Sainz, 11º en una sesión sin Fernando Alonso",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259104/max-verstappen-empieza-fuerte-ferrari-sainz-11o-sesion-fernando-alonso.html",
-     "desc": "Cuando Max Verstappen empieza bien un fin de semana, arriba en los Libres 1, es sinónimo de que estará en la batalla. Y en el GP de Abu Dhabi de F1 , el neerlandés empezó liderando de forma cómoda ante los Ferrari en los primeros ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6aefb79fb7630.r_d.1448-1192-0.jpeg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 1 d",
-     "ts": 1796384486.0,
-     "teams": [
-      "ferrari",
-      "red_bull",
-      "aston_martin",
-      "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "F1, en directo hoy | Gran Premio Abu Dhabi de Fórmula 1: mejores tiempos en Yas Marina con Alonso y Sainz",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004258707/f1-gp-abu-dhabi-directo-libres-1-libres-2-formula-1-yas-marina-fernando-alonso-carlos-sainz.html",
-     "desc": "",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b12b3e031133.jpeg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 1 d",
-     "ts": 1796378143.0,
-     "teams": [
-      "aston_martin",
-      "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "Carlos Sainz: \"Más que tener ganas de vacaciones, tengo ganas de pilotar un coche mejor en 2027\"",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261203/1004258855/carlos-sainz-ganas-vacaciones-ganas-pilotar-coche-mejor-2027.html",
-     "desc": "La mejor noticia para Carlos Sainz en el GP de Abu Dhabi es que el curso 2026 se termina. Es la última carrera que pilotará su Williams actual, un coche lleno de deficiencias , que no ha permitido al español aspirar a los puntos d",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b119486b9446.r_d.1757-881-0.jpeg",
-     "date": "2026-12-03",
-     "date_human": "3 dic",
-     "age": "hace 1 d",
-     "ts": 1796318615.0,
-     "teams": [
-      "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "Sainz: \"Más que de vacaciones, tengo ganas de pilotar un coche mejor en 2027\"",
-     "url": "https://es.motorsport.com/f1/news/sainz-ganas-pilotar-coche-mejor-no-vacaciones/10880134/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Carlos Sainz no esconde las ganas de cerrar una temporada 2026 especialmente complicada. El piloto español afronta la última carrera del año en el Gran Premio de Abu Dhabi 2026 con la esperanza de dejar atrás un curso en el que, a",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVo5l7Y/s6/carlos-sainz-williams.jpg",
-     "date": "2026-12-03",
-     "date_human": "3 dic",
-     "age": "hace 2 d",
-     "ts": 1796303140.0,
      "teams": [
       "williams"
      ],
@@ -21634,6 +22179,73 @@
    ],
    "news": [
     {
+     "title": "Alonso saca la calculadora: \"Con un motor normal podríamos haber liderado la mayoría de Q1 este año\"",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259548/fernando-alonso-saca-calculadora-motor-normal-haber-liderado-mayoria-q1-ano-hay-cosas-escapan-nuestro-control-dos-segundos-perdemos-1-7-rectas.html",
+     "desc": "Fernando Alonso no puede ser más claro. Aston Martin empezó el año con un mal coche y un mal motor, y llega al final del curso con un buen chasis y buenas perspectivas para 2027 en cuando al coche, pero con un propulsor con un eno",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14409db1f02.r_d.973-458-0.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 4 h",
+     "ts": 1796498354.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
+     "title": "F1 GP Abu Dhabi, en directo: resultado de la clasificación de Fórmula 1 en Yas Marina con Alonso y Sainz",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259129/f1-gp-abu-dhabi-libres-3-clasificacion-formula-1-yas-marina-alonso-sainz.html",
+     "desc": "",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b142c40d9591.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487823.0,
+     "teams": [
+      "aston_martin",
+      "williams"
+     ],
+     "own": true
+    },
+    {
+     "title": "Alonso: \"Con un motor normal, podríamos haber liderado la mayoría de Q1 este año\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-alonso-clasificacion-abu-dhabi-2026/10880728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Fernando Alonso volvió a quedarse fuera en la Q1 de la clasificación del Gran Premio de Abu Dhabi 2026 de la F1. El piloto de Aston Martin terminó en la 19ª posición, con un tiempo de 1:26.513, a 2,557 segundos de la pole position",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/Y9lNO9G2/s6/fernando-alonso-aston-martin-r.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796484903.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
+     "title": "¡Hadjar sorprende y logra su primera pole en F1 y la última de 2026 en Abu Dhabi!",
+     "url": "https://es.motorsport.com/f1/news/cronica-resultados-clasificacion-abu-dhabi-2026/10880691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Después de una Q1 y una Q2 sin grandes sorpresas en la clasificación del Gran Premio de Abu Dhabi, con Fernando Alonso eliminado en la 19ª posición y Carlos Sainz en la 15ª, los pilotos más rápidos disputaron una emocionante Q3 en",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOzx2/s6/isack-hadjar-red-bull-racing-2.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 8 h",
+     "ts": 1796483413.0,
+     "teams": [
+      "aston_martin",
+      "williams",
+      "rb"
+     ],
+     "own": true
+    },
+    {
      "title": "Alonso y Sainz ya tienen dorsal para el Dakar 2027: todos los números de la categoría reina",
      "url": "https://es.motorsport.com/dakar/news/dorsales-dakar2027-ultimate-coches-alonso-sainz-espanoles/10880590/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Ya queda menos para el Dakar y hay tres números que conviene apuntar en España antes de que el polvo complique las cosas. El 214 será el Aston Martin de Fernando Alonso, el 225 seguirá en el Ford de Carlos Sainz y el 227 identific",
@@ -21642,7 +22254,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/24QGjW5Y/s6/el-aston-martin-de-alonso-en-e.jpg",
      "date": "2026-12-05",
      "date_human": "5 dic",
-     "age": "hace 4 h",
+     "age": "hace 14 h",
      "ts": 1796462138.0,
      "teams": [
       "aston_martin",
@@ -21659,79 +22271,10 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6b8ZeDn2/s6/lance-stroll-aston-martin-raci.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 20 h",
+     "age": "hace 1 d",
      "ts": 1796404267.0,
      "teams": [
       "mclaren",
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Lando Norris reta a Max Verstappen y Aston Martin sufre otro problema",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259207/lando-norris-reta-max-verstappen-aston-martin-sufre-problema.html",
-     "desc": "Llega el momento de las despedidas en la F1. El GP de Abu Dhabi de Fórmula 1 , la última carrera del año 2026, entre otras cosas, es la última cita de Lando Norris con el dorsal número 1 de campeón del pasado año, y también la últ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12c9410fd07.r_d.1521-1168-0.jpeg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 22 h",
-     "ts": 1796398686.0,
-     "teams": [
-      "red_bull",
-      "mclaren",
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Alonso se toma con filosofía la última carrera de F1 2026: \"Igual que las otras 22\"",
-     "url": "https://es.motorsport.com/f1/news/declaraciones-alonso-viernes-abu-dhabi-2026/10880442/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Fernando Alonso disputó este viernes la segunda sesión de entrenamientos libres del Gran Premio de Abu Dhabi, última cita de la temporada 2026 de la Fórmula 1, después de ceder su monoplaza a Jak Crawford durante la FP1. El asturi",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/27Nobdv0/s6/fernando-alonso-aston-martin-r.jpg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 23 h",
-     "ts": 1796395930.0,
-     "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Max Verstappen empieza fuerte ante Ferrari; Sainz, 11º en una sesión sin Fernando Alonso",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259104/max-verstappen-empieza-fuerte-ferrari-sainz-11o-sesion-fernando-alonso.html",
-     "desc": "Cuando Max Verstappen empieza bien un fin de semana, arriba en los Libres 1, es sinónimo de que estará en la batalla. Y en el GP de Abu Dhabi de F1 , el neerlandés empezó liderando de forma cómoda ante los Ferrari en los primeros ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6aefb79fb7630.r_d.1448-1192-0.jpeg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 1 d",
-     "ts": 1796384486.0,
-     "teams": [
-      "ferrari",
-      "red_bull",
-      "aston_martin",
-      "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "Otro español al volante de un F1: el ilerdense Mari Boya (22 años) debutará en el Aston Martin de Fernando Alonso en el test de jóvenes de Abu Dhabi",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259071/espanol-volante-f1-ilerdense-mari-boya-22-anos-debutara-aston-martin-fernando-alonso-test-jovenes-abu-dhabi.html",
-     "desc": "\"¿Cuándo será tu primer test con un F1?\", le preguntaba Mundo Deportivo a Mari Boya (13 de abril de 2004, Les, Lleida) en marzo de este año, antes de iniciar la temporada de Fórmula 2. \"Al final, como piloto siempre lo he dicho: s",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0d59423411b.r_d.661-696-0.jpeg",
-     "date": "2026-12-04",
-     "date_human": "4 dic",
-     "age": "hace 1 d",
-     "ts": 1796381871.0,
-     "teams": [
       "aston_martin"
      ],
      "own": true
@@ -21773,6 +22316,24 @@
    "prev": [],
    "news": [
     {
+     "title": "Verstappen, desconcertado: \"No podemos equilibrar el coche\"",
+     "url": "https://es.motorsport.com/f1/news/declaraciones-verstappen-clasificacion-abu-dhabi-2026/10880780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Por primera vez desde el Gran Premio de Miami de 2023, el compañero de equipo de Max Verstappen ha conseguido una pole position en la Fórmula 1. En aquella ocasión fue Sergio Pérez, con Isack Hadjar cogiendo el relevo ahora en Abu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 6 h",
+     "ts": 1796489667.0,
+     "teams": [
+      "red_bull",
+      "rb",
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
      "title": "Cadillac F1 responde a Toto Wolff, acusándole de generar \"ruido innecesario\"",
      "url": "https://es.motorsport.com/f1/news/cadillac-responde-toto-wolff-acusaciones-venta-ruido-innecesario/10880101/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "El director del equipo Cadillac, Marcin Budkowski, afirma que las críticas del jefe de Mercedes en la Fórmula 1, Toto Wolff, sobre la situación de la propiedad de su equipo son \"ruido innecesario\". Se sabe que TWG Global, accionis",
@@ -21781,7 +22342,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796315531.0,
      "teams": [
       "mercedes",
@@ -21798,9 +22359,26 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
      "date": "2026-12-03",
      "date_human": "3 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796312463.0,
      "teams": [
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "\"On my side, again, it didn't work out\" – Max Verstappen puzzled by persistent balance issues",
+     "url": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "desc": "For the first time since the 2023 Miami Grand Prix, Max Verstappen's team-mate has managed to take pole position in Formula 1. Back then it was Sergio Perez – although the race that followed broke the Mexican’s momentum – and in A",
+     "source": "Motorsport.com",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 7 h",
+     "ts": 1796487994.0,
+     "teams": [
+      "red_bull",
       "cadillac"
      ],
      "own": true
@@ -21814,7 +22392,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10880482-b705-2.jpg",
      "date": "2026-12-04",
      "date_human": "4 dic",
-     "age": "hace 22 h",
+     "age": "hace 1 d",
      "ts": 1796399202.0,
      "teams": [
       "mercedes",
@@ -21833,38 +22411,6 @@
      "date_human": "4 dic",
      "age": "hace 1 d",
      "ts": 1796389438.0,
-     "teams": [
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "Herta will not be Cadillac reserve driver in F1 2027",
-     "url": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 afte",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-     "date": "2026-12-03",
-     "date_human": "3 dic",
-     "age": "hace 2 d",
-     "ts": 1796303017.0,
-     "teams": [
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
-     "url": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "desc": "Cadillac has confirmed that Colton Herta will not be its reserve driver in the 2027 Formula 1 season with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 ",
-     "source": "Motorsport.com",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
-     "date": "2026-12-03",
-     "date_human": "3 dic",
-     "age": "hace 2 d",
-     "ts": 1796302755.0,
      "teams": [
       "cadillac"
      ],
@@ -21901,7 +22447,7 @@
    "last_team": null,
    "bio": "Andrea Kimi Antonelli (italiano, 20 años) pilota para Mercedes en la temporada 2026. Es líder del mundial con 427 puntos y suma 10 victorias.",
    "photo": "assets/drivers/antonelli.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YBVjgN7Y/s6/andrea-kimi-antonelli-mercedes-a10879645-b705-2.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/0o5AJNaY/s6/andrea-kimi-antonelli-mercedes.jpg"
   },
   {
    "id": "max_verstappen",
@@ -21927,7 +22473,7 @@
    "last_team": null,
    "bio": "Max Verstappen (neerlandés, 29 años) pilota para Red Bull en la temporada 2026. Es segundo del mundial con 316 puntos y suma 4 victorias.",
    "photo": "assets/drivers/max_verstappen.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/25dL5EJ0/s6/max-verstappen-red-bull-racing.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg"
   },
   {
    "id": "russell",
@@ -21953,7 +22499,7 @@
    "last_team": null,
    "bio": "George Russell (británico, 28 años) pilota para Mercedes en la temporada 2026. Es tercero del mundial con 282 puntos y suma 3 victorias.",
    "photo": "assets/drivers/russell.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YWKAMXDY/s6/george-russell-mercedes.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/0Zq8NV56/s6/george-russell-mercedes.jpg"
   },
   {
    "id": "hamilton",
@@ -21979,7 +22525,7 @@
    "last_team": null,
    "bio": "Lewis Hamilton (británico, 41 años) pilota para Ferrari en la temporada 2026. Es cuarto del mundial con 275 puntos y ha logrado una victoria.",
    "photo": "assets/drivers/hamilton.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/6n7ba1g0/s6/lewis-hamilton-ferrari-3.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg"
   },
   {
    "id": "norris",
@@ -22005,7 +22551,7 @@
    "last_team": null,
    "bio": "Lando Norris (británico, 27 años) pilota para McLaren en la temporada 2026. Es quinto del mundial con 274 puntos y suma 3 victorias.",
    "photo": "assets/drivers/norris.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YN7v51e6/s6/lando-norris-mclaren.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/0LdeRrm0/s6/lando-norris-mclaren.jpg"
   },
   {
    "id": "leclerc",
@@ -22031,7 +22577,7 @@
    "last_team": null,
    "bio": "Charles Leclerc (monegasco, 29 años) pilota para Ferrari en la temporada 2026. Es 6º del mundial con 256 puntos y ha logrado una victoria.",
    "photo": "assets/drivers/leclerc.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/6DGgZ4KY/s6/charles-leclerc-ferrari.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/0rVPJoy0/s6/charles-leclerc-ferrari.jpg"
   },
   {
    "id": "piastri",
@@ -22057,7 +22603,7 @@
    "last_team": null,
    "bio": "Oscar Piastri (australiano, 25 años) pilota para McLaren en la temporada 2026. Es 7º del mundial con 182 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/piastri.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/2eZxeRKY/s6/oscar-piastri-mclaren.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/2y7QE8g6/s6/oscar-piastri-mclaren.jpg"
   },
   {
    "id": "hadjar",
@@ -22083,7 +22629,7 @@
    "last_team": null,
    "bio": "Isack Hadjar (francés, 22 años) pilota para Red Bull en la temporada 2026. Es 8º del mundial con 126 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/hadjar.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/0LdeXN90/s6/isack-hadjar-red-bull-racing.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/25dL5pQ0/s6/isack-hadjar-red-bull-racing.jpg"
   },
   {
    "id": "lawson",
@@ -22213,7 +22759,7 @@
    "last_team": null,
    "bio": "Oliver Bearman (británico, 21 años) pilota para Haas F1 Team en la temporada 2026. Es 13º del mundial con 23 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/bearman.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/68VwB882/s6/oliver-bearman-haas-f1-team-2.jpg"
+   "press_photo": null
   },
   {
    "id": "bortoleto",
@@ -22239,7 +22785,7 @@
    "last_team": null,
    "bio": "Gabriel Bortoleto (brasileño, 22 años) pilota para Audi en la temporada 2026. Es 14º del mundial con 15 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/bortoleto.jpg",
-   "press_photo": null
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg"
   },
   {
    "id": "hulkenberg",
@@ -22291,7 +22837,7 @@
    "last_team": null,
    "bio": "Carlos Sainz (español, 32 años) pilota para Williams en la temporada 2026. Es 16º del mundial con 11 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/sainz.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/01QNyW50/s6/carlos-sainz-williams.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/6x7LBvRY/s6/carlos-sainz-williams.jpg"
   },
   {
    "id": "ocon",
@@ -22342,7 +22888,7 @@
    "last_team": null,
    "bio": "Fernando Alonso (español, 45 años) pilota para Aston Martin en la temporada 2026. Es 18º del mundial con 7 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/alonso.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/24QGjW5Y/s6/el-aston-martin-de-alonso-en-e.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/Y9lNO9G2/s6/fernando-alonso-aston-martin-r.jpg"
   },
   {
    "id": "albon",
@@ -22527,251 +23073,251 @@
  ],
  "news": [
   {
-   "title": "\"Hamilton no es el director técnico, ni el responsable de estrategia, ni el jefe del equipo\"",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259482/fred-vasseur-jefe-ferrari-58-anos-hamilton-no-director-tecnico-responsable-estrategia-jefe-equipo-siempre-contribuye-copiar-pegar-propuestas-historia.html",
-   "desc": "Después de que Ferrari se asegurara el segundo puesto en el Mundial de Constructores, Lewis Hamilton destacó lo positivos que habían sido los cambios que impulsó desde dentro en Ferrari este año. Y unos días más tarde, Fred Vasseu",
+   "title": "Alonso saca la calculadora: \"Con un motor normal podríamos haber liderado la mayoría de Q1 este año\"",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259548/fernando-alonso-saca-calculadora-motor-normal-haber-liderado-mayoria-q1-ano-hay-cosas-escapan-nuestro-control-dos-segundos-perdemos-1-7-rectas.html",
+   "desc": "Fernando Alonso no puede ser más claro. Aston Martin empezó el año con un mal coche y un mal motor, y llega al final del curso con un buen chasis y buenas perspectivas para 2027 en cuando al coche, pero con un propulsor con un eno",
    "source": "Mundo Deportivo",
    "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2025/11/24/6924a72ff214a.r_d.1508-824-0.jpeg",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14409db1f02.r_d.973-458-0.jpeg",
    "date": "2026-12-05",
    "date_human": "5 dic",
-   "age": "hace 1 h",
-   "ts": 1796479248.0,
+   "age": "hace 4 h",
+   "ts": 1796498354.0,
    "teams": [
-    "ferrari",
-    "mercedes"
+    "aston_martin"
    ]
   },
   {
-   "title": "Elon Musk tacha de \"hipócrita\" a Hamilton tras sus críticas a los más ricos del mundo",
-   "url": "https://es.motorsport.com/f1/news/elon-musk-critica-hamilton-hipocrita/10880657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "El multimillonario magnate tecnológico Elon Musk ha tachado de \"hipócrita\" a Lewis Hamilton después de que el siete veces campeón del mundo de Fórmula 1 criticara la desigualdad entre las personas más ricas del planeta y los niños",
+   "title": "Piastri identifica la única opción de McLaren para frenar a Red Bull en Abu Dhabi",
+   "url": "https://es.motorsport.com/f1/news/piastri-opcion-mclaren-frenar-red-bull-abu-dhabi/10880838/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Oscar Piastri no pudo cumplir con las expectativas en la clasificación del Gran Premio de Abu Dhabi 2026 y tendrá que afrontar una carrera especialmente complicada si quiere ayudar a McLaren en su batalla contra Red Bull por el te",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7ba1g0/s6/lewis-hamilton-ferrari-3.jpg",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QE8g6/s6/oscar-piastri-mclaren.jpg",
    "date": "2026-12-05",
    "date_human": "5 dic",
-   "age": "hace 1 h",
-   "ts": 1796472636.0,
+   "age": "hace 4 h",
+   "ts": 1796497308.0,
    "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Oficial: anunciados los neumáticos de F1 para 2027",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259453/oficial-anunciados-neumaticos-f1-2027-dos-cambios-relevantes.html",
-   "desc": "Pirelli anunció este sábado, antes del inicio de la segunda jornada del GP de Abu Dhabi de F1 , los neumáticos que se usarán para la temporada 2027 de Fórmula 1 , con dos cambios principales.&nbsp;",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/10/04/6ac21d2701602.r_d.1553-1486-0.jpeg",
-   "date": "2026-12-05",
-   "date_human": "5 dic",
-   "age": "hace 1 h",
-   "ts": 1796472273.0,
-   "teams": []
-  },
-  {
-   "title": "Mercedes no copió antes el alerón macarena de Ferrari porque esperaba que la FIA lo prohibiera",
-   "url": "https://es.motorsport.com/f1/news/mercedes-no-copio-antes-aleron-macaren-ferrari-prohibir/10880621/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "La gran sorpresa de este fin de semana desde el punto de vista técnico gira en torno a Mercedes, y no solo por la decisión de dividir los dos paquetes aerodinámicos, con Andrea Kimi Antonelli recuperando la configuración de los po",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXyKead6/s6/dettaglio-tecnico-mercedes-w17.jpg",
-   "date": "2026-12-05",
-   "date_human": "5 dic",
-   "age": "hace 2 h",
-   "ts": 1796472137.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Norris manda en la FP3 de Abu Dhabi y Mercedes y Red Bull se apuntan a la pelea por la pole",
-   "url": "https://es.motorsport.com/f1/news/cronica-resumen-resultados-libres3-fp3-sabado-abu-dhabi-2026/10880634/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Se acabaron los entrenamientos libres de la Fórmula 1 en 2026 y en Abu Dhabi todavía quedan más dudas que certezas. La más interesante se resolverá cuando caiga el sol en Yas Marina. Lando Norris llega a la última clasificación de",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YN7v51e6/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-05",
-   "date_human": "5 dic",
-   "age": "hace 2 h",
-   "ts": 1796470346.0,
-   "teams": [
-    "mercedes",
     "red_bull",
     "mclaren"
    ]
   },
   {
-   "title": "La clasificación del GP de Abu Dhabi de F1, en directo",
+   "title": "Russell ve a Mercedes con opciones en Abu Dhabi: \"Podemos arriesgar más\"",
+   "url": "https://es.motorsport.com/f1/news/declaraciones-russell-clasificacion-abu-dhabi-2026/10880835/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "George Russell consiguió una meritoria segunda posición en la clasificación del Gran Premio de Abu Dhabi 2026, en una sesión en la que Mercedes dio un paso adelante respecto a los entrenamientos. El británico partirá desde la segu",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8NV56/s6/george-russell-mercedes.jpg",
+   "date": "2026-12-05",
+   "date_human": "5 dic",
+   "age": "hace 5 h",
+   "ts": 1796495427.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
+   "title": "Antonelli detecta el problema de Mercedes en Abu Dhabi: \"El asfalto es la diferencia\"",
+   "url": "https://es.motorsport.com/f1/news/declaraciones-antonelli-clasificacion-abu-dhabi-2026/10880823/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Andrea Kimi Antonelli terminó segundo en la clasificación del Gran Premio de Abu Dhabi, pero el resultado no escondió las dificultades que Mercedes ha tenido durante el fin de semana en Yas Marina. El italiano reconoció que no hab",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/0o5AJNaY/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "date": "2026-12-05",
+   "date_human": "5 dic",
+   "age": "hace 5 h",
+   "ts": 1796493657.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
+   "title": "Bortoleto, muy furioso tras un fallo mecánico de Audi en la clasificación de Abu Dhabi",
+   "url": "https://es.motorsport.com/f1/news/bortoleto-furioso-error-audi-clasificacion-abu-dhabi-2026/10880813/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Gabriel Bortoleto no ha tenido ningún problema en expresar su frustración por su pronta eliminación durante la sesión de clasificación del Gran Premio de Abu Dhabi, debido a un fallo mecánico en su Audi. El brasileño se encontraba",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+   "date": "2026-12-05",
+   "date_human": "5 dic",
+   "age": "hace 5 h",
+   "ts": 1796492288.0,
+   "teams": [
+    "audi"
+   ]
+  },
+  {
+   "title": "Leclerc se quita un peso de encima: \"Estoy contento por pasar al coche del año que viene\"",
+   "url": "https://es.motorsport.com/f1/news/declaraciones-leclerc-clasificacion-abu-dhabi-2026/10880794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Las cuatro décimas y media de diferencia que le sacó Isack Hadjar siguen siendo difíciles de asimilar. Sin embargo, al término de la clasificación de Abu Dhabi, Charles Leclerc dejó entrever también una especie de alivio, como si ",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rVPJoy0/s6/charles-leclerc-ferrari.jpg",
+   "date": "2026-12-05",
+   "date_human": "5 dic",
+   "age": "hace 6 h",
+   "ts": 1796491205.0,
+   "teams": [
+    "rb"
+   ]
+  },
+  {
+   "title": "Sainz: \"Lo fácil era tirar la toalla, bajar los brazos y no exigirme al mismo nivel. He reaccionado\"",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259525/carlos-sainz-facil-tirar-toalla-bajar-brazos-no-exigirme-nivel-he-reaccionado-psicologicamente-dandolo-equipo-sacando-maximo-sea-q1.html",
+   "desc": "Aquellos que solo juzguen el valor de una temporada de un piloto de F1 a través de sus resultados, nunca lo verán. Por desgracia, es algo que se suele hacer en demasiadas ocasiones, y que en F1 es sinónimo de conclusiones básicas ",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14323ea397b.r_d.1358-617-0.jpeg",
+   "date": "2026-12-05",
+   "date_human": "5 dic",
+   "age": "hace 6 h",
+   "ts": 1796490835.0,
+   "teams": [
+    "williams"
+   ]
+  },
+  {
+   "title": "Así queda la parrilla de salida del GP de Abu Dhabi de F1 2026",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259520/red-bull-russell-cerca-bronce-asi-queda-parrilla-salida-gp-abu-dhabi-f1-2026.html",
+   "desc": "Isack Hadjar saldrá por primera vez desde la pole en la parrilla de salida del GP de Abu Dhabi de F1 2026 de este domingo tras lograr la pole y superar a los Mercedes de Kimi Antonelli y George Russell , que no pudieron superarle ",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b14313eaae9c.jpeg",
+   "date": "2026-12-05",
+   "date_human": "5 dic",
+   "age": "hace 6 h",
+   "ts": 1796489342.0,
+   "teams": [
+    "mercedes",
+    "rb"
+   ]
+  },
+  {
+   "title": "F1 GP Abu Dhabi, en directo: resultado de la clasificación de Fórmula 1 en Yas Marina con Alonso y Sainz",
    "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259129/f1-gp-abu-dhabi-libres-3-clasificacion-formula-1-yas-marina-alonso-sainz.html",
    "desc": "",
    "source": "Mundo Deportivo",
    "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b129daa9429d.jpeg",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b142c40d9591.jpeg",
    "date": "2026-12-05",
    "date_human": "5 dic",
-   "age": "hace 2 h",
-   "ts": 1796469699.0,
-   "teams": []
+   "age": "hace 7 h",
+   "ts": 1796487823.0,
+   "teams": [
+    "aston_martin",
+    "williams"
+   ]
   },
   {
-   "title": "La F1 baja el telón en Abu Dhabi: entre el agotamiento, la nostalgia y las despedidas",
-   "url": "https://es.motorsport.com/f1/news/baja-telon-abu-dhabi-nostalgia-agotamiento-despedidas/10880378/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Con su espectacular puesta en escena y su festival de adelantamientos al más puro estilo de los óvalos, Las Vegas parecía el broche final natural de la temporada 2026. Con los grandes premios del curso decididos desde hacía tiempo",
-   "source": "Motorsport.com ES",
+   "title": "Hadjar sorprende con la última pole del año en la F1",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259518/isack-hadjar-sorprende-todos-ultima-pole-ano-f1.html",
+   "desc": "Todos miraban a Lando Norris, Max Verstappen y a los Mercedes como grandes favoritos a hacerse con la última pole del año en el GP de Abu Dhabi de F1 2026 . Pero cuando nadie le esperaba, el francés de Red Bull Isack Hadjar (28 de",
+   "source": "Mundo Deportivo",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/05/6b142df7c3b9e.jpeg",
    "date": "2026-12-05",
    "date_human": "5 dic",
-   "age": "hace 3 h",
-   "ts": 1796466074.0,
-   "teams": []
+   "age": "hace 7 h",
+   "ts": 1796487655.0,
+   "teams": [
+    "mercedes",
+    "red_bull",
+    "mclaren",
+    "rb"
+   ]
   },
   {
-   "title": "Alonso y Sainz ya tienen dorsal para el Dakar 2027: todos los números de la categoría reina",
-   "url": "https://es.motorsport.com/dakar/news/dorsales-dakar2027-ultimate-coches-alonso-sainz-espanoles/10880590/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Ya queda menos para el Dakar y hay tres números que conviene apuntar en España antes de que el polvo complique las cosas. El 214 será el Aston Martin de Fernando Alonso, el 225 seguirá en el Ford de Carlos Sainz y el 227 identific",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/24QGjW5Y/s6/el-aston-martin-de-alonso-en-e.jpg",
+   "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
+   "url": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "New Zealand drifter 'Mad Mike' Whiddett has revealed the livery of his long-awaited rotary-powered Formula 1 drift car, and Racing Bulls driver Liam Lawson has given it his seal of approval. The car, named FORM1DABUL, is built aro",
+   "source": "Motorsport.com",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/2y7QEVe6/s6/si202612040437-a10880707-b708-2.jpg",
    "date": "2026-12-05",
    "date_human": "5 dic",
    "age": "hace 4 h",
-   "ts": 1796462138.0,
+   "ts": 1796495702.0,
    "teams": [
-    "aston_martin",
-    "williams"
+    "rb"
    ]
   },
   {
-   "title": "Lando Norris reta a Max Verstappen y Aston Martin sufre otro problema",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259207/lando-norris-reta-max-verstappen-aston-martin-sufre-problema.html",
-   "desc": "Llega el momento de las despedidas en la F1. El GP de Abu Dhabi de Fórmula 1 , la última carrera del año 2026, entre otras cosas, es la última cita de Lando Norris con el dorsal número 1 de campeón del pasado año, y también la últ",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12c9410fd07.r_d.1521-1168-0.jpeg",
-   "date": "2026-12-04",
-   "date_human": "4 dic",
-   "age": "hace 22 h",
-   "ts": 1796398686.0,
-   "teams": [
-    "red_bull",
-    "mclaren",
-    "aston_martin"
-   ]
-  },
-  {
-   "title": "Max Verstappen empieza fuerte ante Ferrari; Sainz, 11º en una sesión sin Fernando Alonso",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261204/1004259104/max-verstappen-empieza-fuerte-ferrari-sainz-11o-sesion-fernando-alonso.html",
-   "desc": "Cuando Max Verstappen empieza bien un fin de semana, arriba en los Libres 1, es sinónimo de que estará en la batalla. Y en el GP de Abu Dhabi de F1 , el neerlandés empezó liderando de forma cómoda ante los Ferrari en los primeros ",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/08/6aefb79fb7630.r_d.1448-1192-0.jpeg",
-   "date": "2026-12-04",
-   "date_human": "4 dic",
-   "age": "hace 1 d",
-   "ts": 1796384486.0,
-   "teams": [
-    "ferrari",
-    "red_bull",
-    "aston_martin",
-    "williams"
-   ]
-  },
-  {
-   "title": "Inside Lewis Hamilton's sold-out $19,500 suite at the F1 Abu Dhabi GP",
-   "url": "https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "The most exclusive seats at this weekend's Abu Dhabi Grand Prix are not in a grandstand, or even on a yacht. They are in Lewis Hamilton's own suite above the pitlane. House 44, named after Hamilton's race number, is a pop-up hospi",
+   "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
+   "url": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "Much like the glamorous Monaco Grand Prix, the Abu Dhabi Grand Prix offers some very lucky and affluent fans the opportunity to watch the race from on board a yacht. Six private charter yachts have taken up berths for this weekend",
    "source": "Motorsport.com",
    "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/YMXb1yK2/s6/lewis-hamilton-ferrari-a10880695-b708-2.jpg",
+   "image": "https://cdn-1.motorsport.com/images/amp/0kZXJdV6/s6/lando-norris-mclaren-a10880703-b708-2.jpg",
    "date": "2026-12-05",
    "date_human": "5 dic",
-   "age": "hace 1 h",
-   "ts": 1796479376.0,
+   "age": "hace 5 h",
+   "ts": 1796493604.0,
+   "teams": []
+  },
+  {
+   "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
+   "url": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "McLaren's Abu Dhabi Grand Prix pole credentials may have been flattered by its practice pace, as the team finds itself with a fight on its hands to overturn Red Bull in their battle for third in Formula 1's constructors' champions",
+   "source": "Autosport",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg",
+   "date": "2026-12-05",
+   "date_human": "5 dic",
+   "age": "hace 5 h",
+   "ts": 1796493563.0,
+   "teams": [
+    "red_bull",
+    "mclaren"
+   ]
+  },
+  {
+   "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap | Formula 1",
+   "url": "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/",
+   "desc": "Andrea Kimi Antonelli says he lost time on his final flying lap in qualifying because of the mistake his team mate made in front of him.",
+   "source": "RaceFans",
+   "lang": "en",
+   "image": null,
+   "date": "2026-12-05",
+   "date_human": "5 dic",
+   "age": "hace 5 h",
+   "ts": 1796492799.0,
    "teams": [
     "mercedes"
    ]
   },
   {
-   "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident | Formula 1",
-   "url": "https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/",
-   "desc": "Stroll's \"potentially dangerous\" act got a lenient penalty",
-   "source": "RaceFans",
-   "lang": "en",
-   "image": null,
-   "date": "2026-12-05",
-   "date_human": "5 dic",
-   "age": "hace 1 h",
-   "ts": 1796476490.0,
-   "teams": [
-    "mclaren",
-    "aston_martin"
-   ]
-  },
-  {
-   "title": "F1 Abu Dhabi Grand Prix LIVE: Qualifying updates",
-   "url": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-qualifying-updates",
-   "desc": "Live coverage of Saturday's qualifying action at the F1 Abu Dhabi Grand Prix.",
+   "title": "What time is the F1 Abu Dhabi GP? Full schedule and how to watch",
+   "url": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
+   "desc": "The final round of the 2026 Formula 1 season takes place at the Abu Dhabi Grand Prix in the United Arab Emirates.",
    "source": "Crash.net",
    "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459737_hires.jpg?width=1200",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459949_hires.jpg?width=1200",
    "date": "2026-12-05",
    "date_human": "5 dic",
-   "age": "hace 1 h",
-   "ts": 1796475600.0,
+   "age": "hace 6 h",
+   "ts": 1796491485.0,
    "teams": []
   },
   {
-   "title": "Norris leads Russell in uneventful final practice session at Yas Marina | Formula 1",
-   "url": "https://www.racefans.net/2026/12/05/norris-leads-russell-in-uneventful-final-practice-session-at-yas-marina/",
-   "desc": "Lando Norris led the final practice session of 2027 for McLaren as Mercedes-powered cars claimed the top three places.",
+   "title": "McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | Formula 1",
+   "url": "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/",
+   "desc": "Oscar Piastri believes their was room for improvement in McLaren's qualifying performance but doubts they can rival Red Bull in the race.",
    "source": "RaceFans",
    "lang": "en",
    "image": null,
    "date": "2026-12-05",
    "date_human": "5 dic",
-   "age": "hace 2 h",
-   "ts": 1796470933.0,
+   "age": "hace 6 h",
+   "ts": 1796491321.0,
    "teams": [
-    "mercedes",
-    "mclaren"
-   ]
-  },
-  {
-   "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
-   "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Lando Norris has laid down a marker ahead of Formula 1 qualifying at Abu Dhabi's Yas Marina Circuit. The McLaren driver lapped more than a tenth and a half faster than George Russell in Free Practice 3, while Max Verstappen strugg",
-   "source": "Motorsport.com",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/YXyK74j6/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-05",
-   "date_human": "5 dic",
-   "age": "hace 2 h",
-   "ts": 1796470919.0,
-   "teams": [
-    "mercedes",
     "red_bull",
     "mclaren"
    ]
-  },
-  {
-   "title": "F1 Abu Dhabi Grand Prix: Full final practice results",
-   "url": "https://www.crash.net/f1/results/1112019/1/f1-abu-dhabi-grand-prix-full-final-practice-results",
-   "desc": "Full results from the final practice session at the 2026 F1 Abu Dhabi Grand Prix at the Yas Marina Circuit",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458997_hires.jpg?width=1200",
-   "date": "2026-12-05",
-   "date_human": "5 dic",
-   "age": "hace 2 h",
-   "ts": 1796470800.0,
-   "teams": []
   }
  ],
- "news_pool": 276,
+ "news_pool": 277,
  "history": [
   {
    "year": 2025,
