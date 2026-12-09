@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2026-12-09T03:05:20+00:00",
+ "generated": "2026-12-09T18:48:28+00:00",
  "round": 23,
  "total_races": 23,
  "rounds_done": 23,
@@ -21036,6 +21036,89 @@
    ],
    "news": [
     {
+     "title": "Vasseur aclara la influencia de Hamilton en Ferrari y reivindica a los ingenieros",
+     "url": "https://es.motorsport.com/f1/news/vasseur-aclara-influencia-hamilton-ferrari-reivindica-ingenieros/10881732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "¿En qué medida influye un piloto en el diseño de un monoplaza de Fórmula 1? Es una pregunta que ha vuelto a cobrar actualidad desde que Lewis Hamilton comenzó su aventura en Ferrari. El difícil aprendizaje de 2025 y los avances lo",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YE9EkEKY/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796840822.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Russell se aferra a su mejoría en el tramo final de la F1 2026 pese a los resultados",
+     "url": "https://es.motorsport.com/f1/news/russell-aferra-mejoria-final-2026-pese-resultados/10881789/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "George Russell considera que sus progresos en las últimas cinco carreras de una temporada 2026 de Fórmula 1 muy decepcionante han quedado eclipsados por la creciente igualdad en la parrilla. El piloto de Mercedes terminó tercero e",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796839359.0,
+     "teams": [
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Así es el Mercedes con el que Verstappen debutará en las 24 Horas de Daytona",
+     "url": "https://es.motorsport.com/imsa/news/verstappen-desvela-livery-24horas-daytona/10881834/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Max Verstappen ha desvelado la decoración que lucirá su Mercedes-AMG GT3 en las 24 Horas de Daytona de 2027. El anuncio llega una semana después de que el cuatro veces campeón del mundo de Fórmula 1 confirmara su participación en ",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/68VwXQV2/s6/max-verstappen-mercedes.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796837550.0,
+     "teams": [
+      "mercedes",
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hamilton, tras sus roces con Leclerc en Ferrari: \"Demostramos que podemos luchar\"",
+     "url": "https://es.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881627/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Lewis Hamilton considera que el Gran Premio de Abu Dhabi demostró claramente que puede competir limpiamente con su compañero de equipo en Ferrari en la Fórmula 1, Charles Leclerc, después de varios enfrentamientos a lo largo de 20",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 2 h",
+     "ts": 1796834012.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Marko responde a Hamilton tras llamarle 'viejo': \"Debería tener otras preocupaciones\"",
+     "url": "https://es.motorsport.com/f1/news/marko-responde-hamilton-tras-llamarle-viejo/10881549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Lewis Hamilton y Helmut Marko probablemente ya no serán amigos en esta vida. El último episodio de la disputa que ambos mantienen desde hace tiempo a través de los medios de comunicación tuvo lugar el pasado fin de semana, tras la",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/3YWkqbDY/s6/alten-kerl-losgeworden-so-reagiert-helmut-marko-auf-die-hamilton-kritik-26120808.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 9 h",
+     "ts": 1796808363.0,
+     "teams": [
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
      "title": "Verstappen contra Mercedes en 2027 y carta a los Reyes Magos de Alonso y Sainz",
      "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260684/verstappen-mercedes-2027-carta-reyes-magos-alonso-sainz.html",
      "desc": "La temporada 2026 de Fórmula 1 ya es historia, pero el futuro del campeonato empieza a generar debate. Fabio Marchi , junto a Oriol Muñoz y Nicolás Vázquez , analiza en un nuevo capítulo de 'El Gran Circo' lo sucedido en el GP de ",
@@ -21044,94 +21127,13 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/08/6b1865a1eb050.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 6 h",
+     "age": "hace 22 h",
      "ts": 1796760091.0,
      "teams": [
       "mercedes",
       "red_bull",
       "aston_martin",
       "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "Hamilton planta cara a Musk: \"Soy rico. Examinadme. El silencio sería lo más fácil, pero no lo correcto\"",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260650/lewis-hamilton-planta-cara-elon-musk-han-vuelto-cuestion-mi-mi-estilo-vida-pago-rico-examinadme-lupa-silencio-seria-facil-no-me-pareceria-correcto.html",
-     "desc": "Lewis Hamilton se ha visto envuelto en una polémica con Elon Musk,&nbsp; el hombre más rico del mundo, con una fortuna estimada en unos 890.000 millones de dólares, según datos de la revista 'Forbes'. El inglés visitó recientement",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1165e5e325c.r_d.1951-1056-0.jpeg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 7 h",
-     "ts": 1796757211.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Hamilton responde a Elon Musk tras llamarle hipócrita: \"Me beneficio del sistema que cuestiono\"",
-     "url": "https://es.motorsport.com/f1/news/hamilton-responde-critica-elon-musk/10881616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Lewis Hamilton acepta que le pregunten dónde vive, cuánto paga y qué hace con su dinero. Y, después de que Elon Musk le llamara \"hipócrita\", tiene una pregunta para quienes han llevado el debate hasta ahí. Si hay comida suficiente",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YE9E8rpY/s6/lewis-hamilton-ferrari.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 9 h",
-     "ts": 1796751716.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "El experimento de Antonelli con un coche eléctrico que explica su deseo de volver a los V8",
-     "url": "https://es.motorsport.com/f1/news/curioso-experimento-antonelli-coche-electrico-regreso-v8/10878697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Andrea Kimi Antonelli celebra el previsto regreso de los motores V8 a la Fórmula 1 a partir de 2030 y pone un interesante ejemplo de por qué, desde su punto de vista, el sonido del motor desempeña un papel tan importante. Durante ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0R7B1jM2/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 14 h",
-     "ts": 1796732816.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Cómo el rompecabezas de Mercedes F1 en Abu Dhabi podría afectar a su 2027",
-     "url": "https://es.motorsport.com/f1/news/como-mercedes-abu-dhabi-rompecabezas-afetar-2027/10880901/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Este fin de semana en Abu Dhabi, Mercedes está 100% inmerso en la planificación de su próxima campaña, debido a que ya hace semanas que tienen ambos títulos sellados. Por eso, el rendimiento de Mercedes resulta aún más intrigante,",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEl1Y/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 18 h",
-     "ts": 1796719519.0,
-     "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Por qué Vasseur ve más difícil gestionar a dos pilotos de F2 que a Hamilton y Leclerc",
-     "url": "https://es.motorsport.com/f1/news/vasseur-mas-dificil-gestionar-pilotos-f2-que-hamilton-leclerc/10880604/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Buena parte de las conversaciones en el paddock de la Fórmula 1 durante las últimas semanas han girado en torno a las tensiones internas en Ferrari. Tanto Charles Leclerc como el director del equipo, Frederic Vasseur, señalaron, c",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Zq81zL6/s6/charles-leclerc-ferrari-freder.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 18 h",
-     "ts": 1796717139.0,
-     "teams": [
-      "ferrari",
-      "mercedes"
      ],
      "own": true
     }
@@ -21183,7 +21185,57 @@
    ],
    "news": [
     {
-     "title": "Hadjar lidera el test de F1 de 2027 y problemas para Ferrari; Sainz, 78 vueltas y debut de Mari Boya",
+     "title": "Vasseur aclara la influencia de Hamilton en Ferrari y reivindica a los ingenieros",
+     "url": "https://es.motorsport.com/f1/news/vasseur-aclara-influencia-hamilton-ferrari-reivindica-ingenieros/10881732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "¿En qué medida influye un piloto en el diseño de un monoplaza de Fórmula 1? Es una pregunta que ha vuelto a cobrar actualidad desde que Lewis Hamilton comenzó su aventura en Ferrari. El difícil aprendizaje de 2025 y los avances lo",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YE9EkEKY/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796840822.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hamilton, tras sus roces con Leclerc en Ferrari: \"Demostramos que podemos luchar\"",
+     "url": "https://es.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881627/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Lewis Hamilton considera que el Gran Premio de Abu Dhabi demostró claramente que puede competir limpiamente con su compañero de equipo en Ferrari en la Fórmula 1, Charles Leclerc, después de varios enfrentamientos a lo largo de 20",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 2 h",
+     "ts": 1796834012.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
+     "title": "Vasseur: \"Nos centramos mucho en el chasis y pagamos las consecuencias\"",
+     "url": "https://es.motorsport.com/f1/news/vasseur-ferrar-centro-mucho-chasis-2026/10881335/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Cuando acaba un campeonato es el momento de hacer balance. Frederic Vasseur ha esperado a la última prueba de la temporada para entrar en detalle sobre algunas decisiones que han caracterizado el proyecto 2026 de Ferrari, las cual",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YWKA341Y/s6/dettaglio-tecnico-ferrari-sf-2.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 8 h",
+     "ts": 1796812470.0,
+     "teams": [
+      "ferrari"
+     ],
+     "own": true
+    },
+    {
+     "title": "Hadjar lidera el test de estreno de los neumáticos de F1 de 2027 y problemas para Ferrari; Sainz, 78 vueltas y debut de Mari Boya",
      "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260633/hadjar-lidera-test-estreno-neumaticos-f1-2027-problemas-ferrari-sainz-78-vueltas-debut-mari-boya.html",
      "desc": "Isack Hadjar lideró el día de test de post temporada de F1 2026 de Abu Dhabi, una jornada en la que coincidían en pista dos tipos de pruebas: los jóvenes pilotos que tradicionalmente realizan este test, y los pilotos oficiales (au",
      "source": "Mundo Deportivo",
@@ -21191,7 +21243,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b1834802b0f2.r_d.442-495-0.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 8 h",
+     "age": "hace 1 d",
      "ts": 1796753510.0,
      "teams": [
       "ferrari",
@@ -21209,7 +21261,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6zoDZKa0/s6/isack-hadjar-red-bull-rb22.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 12 h",
+     "age": "hace 1 d",
      "ts": 1796739712.0,
      "teams": [
       "ferrari",
@@ -21226,64 +21278,13 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YWKAMDOY/s6/oscar-piastri-mclaren.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 17 h",
+     "age": "hace 1 d",
      "ts": 1796722714.0,
      "teams": [
       "ferrari",
       "mclaren",
       "alpine",
       "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "Por qué Vasseur ve más difícil gestionar a dos pilotos de F2 que a Hamilton y Leclerc",
-     "url": "https://es.motorsport.com/f1/news/vasseur-mas-dificil-gestionar-pilotos-f2-que-hamilton-leclerc/10880604/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Buena parte de las conversaciones en el paddock de la Fórmula 1 durante las últimas semanas han girado en torno a las tensiones internas en Ferrari. Tanto Charles Leclerc como el director del equipo, Frederic Vasseur, señalaron, c",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Zq81zL6/s6/charles-leclerc-ferrari-freder.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 18 h",
-     "ts": 1796717139.0,
-     "teams": [
-      "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Órdenes de equipo en Ferrari: por qué Leclerc quiso incluso desconectar la radio",
-     "url": "https://es.motorsport.com/f1/news/ordenes-Ferrari-por-que-leclerc-quiso-desconectar-radio/10881215/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Para Lewis Hamilton, la estrategia de equipo de Ferrari en el Gran Premio de Abu Dhabi —en el que finalmente salió airoso y terminó sexto, 1,2 segundos por delante de Charles Leclerc— fue \"un buen experimento desde el punto de vis",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0JXRydBY/s6/charles-leclerc-ferrari.jpg",
-     "date": "2026-12-07",
-     "date_human": "7 dic",
-     "age": "hace 1 d",
-     "ts": 1796641954.0,
-     "teams": [
-      "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Vasseur pone nota a la temporada 2026 de Ferrari y avisa: \"Volveremos más fuertes\"",
-     "url": "https://es.motorsport.com/f1/news/vasseur-ferrari-nota-2026/10881122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Ferrari cerró el Mundial de Fórmula 1 2026 en la segunda posición del campeonato de constructores, aunque la Scuderia terminó la temporada como cuarta fuerza de la parrilla, con Lewis Hamilton sexto, justo por delante de Charles L",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0o5AJ1bY/s6/lewis-hamilton-ferrari.jpg",
-     "date": "2026-12-07",
-     "date_human": "7 dic",
-     "age": "hace 1 d",
-     "ts": 1796634900.0,
-     "teams": [
-      "ferrari",
-      "mercedes"
      ],
      "own": true
     }
@@ -21335,6 +21336,73 @@
    ],
    "news": [
     {
+     "title": "Así es el Mercedes con el que Verstappen debutará en las 24 Horas de Daytona",
+     "url": "https://es.motorsport.com/imsa/news/verstappen-desvela-livery-24horas-daytona/10881834/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Max Verstappen ha desvelado la decoración que lucirá su Mercedes-AMG GT3 en las 24 Horas de Daytona de 2027. El anuncio llega una semana después de que el cuatro veces campeón del mundo de Fórmula 1 confirmara su participación en ",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/68VwXQV2/s6/max-verstappen-mercedes.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796837550.0,
+     "teams": [
+      "mercedes",
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
+     "title": "Lambiase se lleva a McLaren los \"pequeños trucos\" de Verstappen tras 11 años juntos",
+     "url": "https://es.motorsport.com/f1/news/lambiase-trucos-verstappen-se-lleva-mclaren/10881533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Cuando Gianpiero Lambiase llegue finalmente a Woking, McLaren no solo incorporará a un estratega que sabe lo que es ganar campeonatos, sino también una década de conocimientos de primera mano sobre cómo Max Verstappen afronta cada",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6b7D5Kn0/s6/gianpiero-lambiase-ingeniero-d-3.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 5 h",
+     "ts": 1796823632.0,
+     "teams": [
+      "red_bull",
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
+     "title": "Max Verstappen y un 2026 salvaje: cuando no ganar el título vale más que cualquier corona",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004260891/max-verstappen-2026-salvaje-no-ganar-titulo-vale-corona.html",
+     "desc": "En muchas ocasiones, una persona se muestra realmente cómo es en los momentos más complicados. Es fácil ser la persona perfecta cuando las cosas van bien, pero cuando más se sufre es donde se ve el carácter y capacidad de salir ad",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0d6f44322b0.r_d.1481-492-0.jpeg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 7 h",
+     "ts": 1796815475.0,
+     "teams": [
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
+     "title": "\"La F1 tiene que volver a lo básico: un coche, un motor, cuatro ruedas, un piloto y que se adelanten\"",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004259495/fernando-alonso-f1-volver-basico-coche-motor-cuatro-ruedas-piloto-adelanten-aceleres-coche-corra-adelante-frenes-frene.html",
+     "desc": "Fernando Alonso ha sido uno de los pilotos más críticos junto a Max Verstappen al referirse a la nueva reglamentación de motores que se estrenó en la temporada 2026, con un 50% de potencia eléctrica respecto al total , algo que ha",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/09/11/6aa42fa0d5e7f.r_d.1678-989-0.jpeg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 11 h",
+     "ts": 1796799000.0,
+     "teams": [
+      "red_bull",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "Verstappen contra Mercedes en 2027 y carta a los Reyes Magos de Alonso y Sainz",
      "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260684/verstappen-mercedes-2027-carta-reyes-magos-alonso-sainz.html",
      "desc": "La temporada 2026 de Fórmula 1 ya es historia, pero el futuro del campeonato empieza a generar debate. Fabio Marchi , junto a Oriol Muñoz y Nicolás Vázquez , analiza en un nuevo capítulo de 'El Gran Circo' lo sucedido en el GP de ",
@@ -21343,7 +21411,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/08/6b1865a1eb050.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 6 h",
+     "age": "hace 22 h",
      "ts": 1796760091.0,
      "teams": [
       "mercedes",
@@ -21362,76 +21430,11 @@
      "image": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 13 h",
+     "age": "hace 1 d",
      "ts": 1796738361.0,
      "teams": [
       "red_bull",
       "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Lambiase revela por qué pidió perdón a Verstappen antes de su última carrera juntos",
-     "url": "https://es.motorsport.com/f1/news/lambiase-revela-pidio-perdon-verstappen-ultima-carrera-juntos/10881455/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Inmediatamente después del Gran Premio de Abu Dhabi, la última carrera de Fórmula 1 de una de las parejas de piloto e ingeniero de pista más exitosas de las últimas décadas, Max Verstappen sonrió: \"Gané la primera carrera con él y",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 14 h",
-     "ts": 1796733699.0,
-     "teams": [
-      "red_bull"
-     ],
-     "own": true
-    },
-    {
-     "title": "Verstappen: \"No volveré a tocar este coche nunca más, quizá solo para limpiarlo\"",
-     "url": "https://es.motorsport.com/f1/news/verstappen-no-volver-tocar-red-bull-2026/10881310/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El Gran Premio de Abu Dhabi 2026 puso fin a una temporada de Fórmula 1 un tanto atípica. Fue una temporada que comenzó en Bahrein, donde varios pilotos se mostraron muy críticos con el nuevo reglamento técnico, con Max Verstappen ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-07",
-     "date_human": "7 dic",
-     "age": "hace 1 d",
-     "ts": 1796668914.0,
-     "teams": [
-      "red_bull"
-     ],
-     "own": true
-    },
-    {
-     "title": "Isack Hadjar (22 años): \"Si no gano una carrera de F1 el año que viene tendré que parar\"",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261207/1004260173/isack-hadjar-22-anos-no-gano-carrera-f1-ano-viene-tendre-parar.html",
-     "desc": "Isak Hadjar estaba totalmente hundido tras el GP de Abu Dhabi de F1. De hecho , Laurent Mekies , el jefe del equipo Red Bull, tuvo que encargarse personalmente de llevarle a la celebración del equipo por la victoria de su compañer",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b142b8a1ef0a.r_d.1670-761-0.jpeg",
-     "date": "2026-12-07",
-     "date_human": "7 dic",
-     "age": "hace 1 d",
-     "ts": 1796647554.0,
-     "teams": [
-      "red_bull",
-      "rb"
-     ],
-     "own": true
-    },
-    {
-     "title": "Cómo Verstappen ganó una carrera que Red Bull daba por perdida en Abu Dhabi",
-     "url": "https://es.motorsport.com/f1/news/como-verstappen-gano-carrera-red-bull-daba-perdida/10881232/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Red Bull ha concluido su primera temporada en la era de Red Bull Powertrains con una victoria y el tercer puesto en la clasificación de constructores. Un balance positivo, pero durante gran parte del Gran Premio de Abu Dhabi el pa",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2dEoJKLY/s6/max-verstappen-red-bull-racing-2.jpg",
-     "date": "2026-12-07",
-     "date_human": "7 dic",
-     "age": "hace 1 d",
-     "ts": 1796645253.0,
-     "teams": [
-      "red_bull"
      ],
      "own": true
     }
@@ -21483,65 +21486,65 @@
    ],
    "news": [
     {
-     "title": "McLaren presenta una solicitud de revisión por la sanción a Norris: en juego, 95 millones de dólares",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260720/mclaren-presenta-solicitud-revision-sancion-lando-norris-juego-hay-95-millones-dolares.html",
-     "desc": "Dos días después del GP de Abu Dhabi de F1 , con la temporada del 'Gran Circo' ya terminada, McLaren decidió reaccionar a la sanción que le impusieron de 5 segundos a Lando Norris horas después de la última cita del año . Esa pena",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b18684c537ed.r_d.744-515-0.jpeg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 5 h",
-     "ts": 1796765928.0,
-     "teams": [
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Oficial: McLaren pide revisar la sanción a Norris para recuperar el 3º puesto del Mundial",
-     "url": "https://es.motorsport.com/f1/news/oficial-mclaren-pide-derecho-revision-fia-sancion-norris-abu-dhabi/10881651/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "McLaren ha solicitado formalmente el derecho de revisión de la decisión de los comisarios de imponer una sanción de cinco segundos a Lando Norris en el Gran Premio de Abu Dhabi, que le costó al equipo la tercera posición en el cam",
+     "title": "La FIA pone fecha a la audiencia por la sanción a Norris que podría cambiar el Mundial",
+     "url": "https://es.motorsport.com/f1/news/fia-pone-fecha-audiencia-sancion-norris-podria-cambiar-mundial/10881847/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "La temporada 2026 de Fórmula 1 terminó el pasado domingo en Abu Dhabi, pero su clasificación final todavía podría sufrir algún cambio. Y este miércoles, la FIA ha puesto fecha al primer paso de un proceso con el que McLaren preten",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 6 h",
-     "ts": 1796761075.0,
-     "teams": [
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Más allá de los tiempos: las verdaderas claves del test de F1 en Abu Dhabi",
-     "url": "https://es.motorsport.com/f1/news/analisis-test-abu-dhabi-2026/10881605/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El telón de la temporada 2026 de Fórmula 1 bajó a las 18:00 horas de Abu Dhabi. En la última jornada de actividad en pista, Isack Hadjar volvió a situarse al frente de la clasificación de tiempos, por delante de Lando Norris y del",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2eZxJEPY/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 9 h",
-     "ts": 1796752830.0,
+     "image": "https://cdn-1.motorsport.com/images/amp/24QGjxAY/s6/lando-norris-mclaren.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796836321.0,
      "teams": [
       "mclaren",
-      "rb"
+      "audi"
      ],
      "own": true
     },
     {
-     "title": "Red Bull no entiende las dudas sobre la sanción a Norris: \"Era una decisión fácil\"",
-     "url": "https://es.motorsport.com/f1/news/red-bull-no-entiende-dudas-sancion-norris/10881510/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El director de Red Bull, Laurent Mekies, considera que imponer a Lando Norris la polémica sanción de cinco segundos en el Gran Premio de Abu Dhabi de Fórmula 1 era una decisión \"muy clara\". El piloto de McLaren se saltó la chicane",
+     "title": "Dos talentos españoles para el futuro de McLaren: así es Bosco Arias \"Boscohete\", la nueva joya de futuro en busca de la F1",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004260929/dos-talentos-espanoles-futuro-mclaren-asi-bosco-arias-nueva-joya-futuro-busca-f1.html",
+     "desc": "Son grandes momentos para el futuro del automovilismo español . Bosco Arias Chavarri , piloto nacido en Madrid hace 15 años, se unirá a la Academia de McLaren &nbsp; F1 a partir del año 2027, cuando competirá con Drivex &nbsp;(equ",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/09/6b195c25a52bd.png",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 3 h",
+     "ts": 1796830534.0,
+     "teams": [
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
+     "title": "Por qué Norris no necesita ni simulador para saber que la F1 2027 será mejor",
+     "url": "https://es.motorsport.com/f1/news/norris-no-necesita-ni-simulador-saber-formual1-2027-mejor/10880222/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Tras lo que la FIA denominó \"ajustes\" para el Gran Premio de Miami, las carreras se han vuelto un poco más naturales, pero los pilotos de Fórmula 1 siguen esperando con impaciencia los nuevos cambios previstos para 2027. La F1 ava",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 13 h",
-     "ts": 1796738361.0,
+     "image": "https://cdn-1.motorsport.com/images/amp/25dL1Wn0/s6/lando-norris-mclaren.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 4 h",
+     "ts": 1796826328.0,
+     "teams": [
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
+     "title": "Lambiase se lleva a McLaren los \"pequeños trucos\" de Verstappen tras 11 años juntos",
+     "url": "https://es.motorsport.com/f1/news/lambiase-trucos-verstappen-se-lleva-mclaren/10881533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Cuando Gianpiero Lambiase llegue finalmente a Woking, McLaren no solo incorporará a un estratega que sabe lo que es ganar campeonatos, sino también una década de conocimientos de primera mano sobre cómo Max Verstappen afronta cada",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6b7D5Kn0/s6/gianpiero-lambiase-ingeniero-d-3.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 5 h",
+     "ts": 1796823632.0,
      "teams": [
       "red_bull",
       "mclaren"
@@ -21549,37 +21552,34 @@
      "own": true
     },
     {
-     "title": "Dos españoles en la academia de McLaren F1: sigue Costoya y se incorpora Bosco Arias",
-     "url": "https://es.motorsport.com/f1/news/dos-espanoles-academia-mclaren-sigue-costoya-incorpora-bosco-arias/10881493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "McLaren ha renovado su academia para 2027 y dos de sus cinco pilotos serán españoles. Bosco Arias es el único fichaje del nuevo programa y debutará en monoplazas en la Fórmula 4 española, mientras que Christian Costoya seguirá en ",
+     "title": "Las radios de Piastri que explican cómo McLaren perdió una victoria: \"No me digáis mierdas inútiles\"",
+     "url": "https://es.motorsport.com/f1/news/radios-piastri-mclaren-abu-dhabi/10881624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Con su segundo puesto en el Gran Premio de Abu Dhabi del pasado fin de semana, Oscar Piastri igualó su mejor resultado de la temporada 2026, después de haber terminado también segundo en el Gran Premio de Japón. Sin embargo, duran",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEMOY/s6/collage-de-los-dos-espanoles-d.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 15 h",
-     "ts": 1796728559.0,
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdKELoY/s6/oscar-piastri-mclaren.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 5 h",
+     "ts": 1796821777.0,
      "teams": [
       "mclaren"
      ],
      "own": true
     },
     {
-     "title": "Piastri domina la mañana de test de F1 en Abu Dhabi; Colapinto 4º, Sainz 6º y Ferrari rompe motor",
-     "url": "https://es.motorsport.com/f1/news/cronica-resumen-resultados-test-abu-dhabi-postemporada-2026-manana/10881442/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Las primeras cuatro horas de los test de postemporada en Yas Marina, Abu Dhabi, han pasado volando y hasta 22 pilotos han salido a pista durante la primera parte de la jornada. Los pilotos titulares han podido familiarizarse con c",
-     "source": "Motorsport.com ES",
+     "title": "McLaren presenta una solicitud de revisión por la sanción a Lando Norris: en juego hay 95 millones de dólares",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260720/mclaren-presenta-solicitud-revision-sancion-lando-norris-juego-hay-95-millones-dolares.html",
+     "desc": "Dos días después del GP de Abu Dhabi de F1 , con la temporada del 'Gran Circo' ya terminada, McLaren decidió reaccionar a la sanción que le impusieron de 5 segundos a Lando Norris horas después de la última cita del año . Esa pena",
+     "source": "Mundo Deportivo",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YWKAMDOY/s6/oscar-piastri-mclaren.jpg",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b18684c537ed.r_d.744-515-0.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 17 h",
-     "ts": 1796722714.0,
+     "age": "hace 21 h",
+     "ts": 1796765928.0,
      "teams": [
-      "ferrari",
-      "mclaren",
-      "alpine",
-      "williams"
+      "mclaren"
      ],
      "own": true
     }
@@ -21639,7 +21639,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 8 h",
+     "age": "hace 23 h",
      "ts": 1796756000.0,
      "teams": [
       "rb",
@@ -21648,7 +21648,7 @@
      "own": true
     },
     {
-     "title": "Hadjar lidera el test de F1 de 2027 y problemas para Ferrari; Sainz, 78 vueltas y debut de Mari Boya",
+     "title": "Hadjar lidera el test de estreno de los neumáticos de F1 de 2027 y problemas para Ferrari; Sainz, 78 vueltas y debut de Mari Boya",
      "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260633/hadjar-lidera-test-estreno-neumaticos-f1-2027-problemas-ferrari-sainz-78-vueltas-debut-mari-boya.html",
      "desc": "Isack Hadjar lideró el día de test de post temporada de F1 2026 de Abu Dhabi, una jornada en la que coincidían en pista dos tipos de pruebas: los jóvenes pilotos que tradicionalmente realizan este test, y los pilotos oficiales (au",
      "source": "Mundo Deportivo",
@@ -21656,7 +21656,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b1834802b0f2.r_d.442-495-0.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 8 h",
+     "age": "hace 1 d",
      "ts": 1796753510.0,
      "teams": [
       "ferrari",
@@ -21674,7 +21674,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2eZxJEPY/s6/andrea-kimi-antonelli-mercedes.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 9 h",
+     "age": "hace 1 d",
      "ts": 1796752830.0,
      "teams": [
       "mclaren",
@@ -21691,7 +21691,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6zoDZKa0/s6/isack-hadjar-red-bull-rb22.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 12 h",
+     "age": "hace 1 d",
      "ts": 1796739712.0,
      "teams": [
       "ferrari",
@@ -21708,7 +21708,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b142b8a1ef0a.r_d.1670-761-0.jpeg",
      "date": "2026-12-07",
      "date_human": "7 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796647554.0,
      "teams": [
       "red_bull",
@@ -21725,7 +21725,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
      "date": "2026-12-06",
      "date_human": "6 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1796578354.0,
      "teams": [
       "red_bull",
@@ -21789,7 +21789,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNObG2/s6/franco-colapinto-alpine.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 13 h",
+     "age": "hace 1 d",
      "ts": 1796737027.0,
      "teams": [
       "alpine"
@@ -21805,7 +21805,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YWKAMDOY/s6/oscar-piastri-mclaren.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 17 h",
+     "age": "hace 1 d",
      "ts": 1796722714.0,
      "teams": [
       "ferrari",
@@ -21824,7 +21824,7 @@
      "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458471_hires.jpg?width=1200",
      "date": "2026-12-06",
      "date_human": "6 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1796549465.0,
      "teams": [
       "alpine"
@@ -21879,40 +21879,6 @@
    ],
    "news": [
     {
-     "title": "Alonso 'muy contento' de despedirse de un Aston peligroso: \"Estamos al límite de ser seguros\"",
-     "url": "https://es.motorsport.com/f1/news/alonso-declaraciones-carrera-abu-dhabi-2026/10881058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "A Fernando Alonso le dijeron que había sido un final decente. Había visto la bandera a cuadros en Abu Dhabi, había peleado con los Haas F1 y había terminado por delante de un Williams. \"¿Para quién? ¿Para mí?\", devolvió el asturia",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2Qed1WJ2/s6/fernando-alonso-aston-martin-r.jpg",
-     "date": "2026-12-06",
-     "date_human": "6 dic",
-     "age": "hace 2 d",
-     "ts": 1796573353.0,
-     "teams": [
-      "aston_martin",
-      "haas",
-      "williams"
-     ],
-     "own": true
-    },
-    {
-     "title": "Oliver Bearman asked to sign $1.2million Richard Mille on a yacht at Abu Dhabi GP",
-     "url": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "desc": "Most F1 drivers are used to signing caps, programmes and the odd model car. Oliver Bearman was asked to sign a watch that cost more than most houses. A clip posted on Instagram by the account tothnotes shows the Haas driver, in a ",
-     "source": "Motorsport.com",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/2Qed1mP2/s6/oliver-bearman-haas-f1-team-a10880981-b708-2.jpg",
-     "date": "2026-12-06",
-     "date_human": "6 dic",
-     "age": "hace 2 d",
-     "ts": 1796566154.0,
-     "teams": [
-      "haas"
-     ],
-     "own": true
-    },
-    {
      "title": "Super Formula star makes F2 move after Haas F1 tests",
      "url": "https://www.the-race.com/formula-1/super-formula-star-makes-f2-move-after-haas-f1-tests/",
      "desc": "Super Formula champion Sho Tsuboi is the latest driver to make the bold switch to Formula 2, as he’ll race with Prema in 2027 with backing from Toyota and Haas's F1 team",
@@ -21929,54 +21895,37 @@
      "own": true
     },
     {
-     "title": "Haas confirm Ocon done for season after team boss row",
-     "url": "https://www.espn.com/f1/story/_/id/50371747/esteban-ocon-haas-f1-aayo-komatsu",
-     "desc": "Haas has confirmed Esteban Ocon will not race for them again in 2026 after his highly publicised row with team boss Aayo Komatsu.",
-     "source": "ESPN F1",
-     "lang": "en",
-     "image": null,
-     "date": "",
-     "date_human": "",
-     "age": "",
-     "ts": 0,
+     "title": "Lo que ganó Aston Martin al dejar de ser cliente y lo que aún le debe la alianza con Honda",
+     "url": "https://es.motorsport.com/f1/news/que-gano-aston-martin-dejar-cliente-alianza-honda/10881807/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Aston Martin ganó margen para trabajar con su motorista justo en el año en que más le costó sumar puntos. Esa es la paradoja que deja Mike Krack al hacer balance del estreno con Honda. En el garaje, el equipo pudo explorar límites",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjdw8Y/s6/lance-stroll-aston-martin-raci.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796835447.0,
      "teams": [
-      "haas"
+      "aston_martin"
      ],
-     "own": true
+     "own": false
     },
     {
-     "title": "Rafael Câmara to Haas: How F1's next rookie could shake up Ferrari's future",
-     "url": "https://www.espn.com/f1/story/_/id/50148089/rafael-camara-haas-how-f1-next-rookie-shake-ferrari-future",
-     "desc": "The arrival of Rafa Camara to Haas will give Ferrari an interesting conundrum for the future, writes ESPN's Nate Saunders.",
-     "source": "ESPN F1",
-     "lang": "en",
-     "image": null,
-     "date": "",
-     "date_human": "",
-     "age": "",
-     "ts": 0,
+     "title": "Hamilton, tras sus roces con Leclerc en Ferrari: \"Demostramos que podemos luchar\"",
+     "url": "https://es.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881627/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Lewis Hamilton considera que el Gran Premio de Abu Dhabi demostró claramente que puede competir limpiamente con su compañero de equipo en Ferrari en la Fórmula 1, Charles Leclerc, después de varios enfrentamientos a lo largo de 20",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 2 h",
+     "ts": 1796834012.0,
      "teams": [
       "ferrari",
-      "haas"
+      "mercedes"
      ],
-     "own": true
-    },
-    {
-     "title": "Ferrari protege Câmara joins Haas for F1 2027",
-     "url": "https://www.espn.com/f1/story/_/id/50131330/rafael-camara-haas-completes-driver-line-2027-formula-1",
-     "desc": "Brazilian sensation Rafael Câmara will replace Esteban Ocon at Haas in 2027, the team confirmed on Thursday.",
-     "source": "ESPN F1",
-     "lang": "en",
-     "image": null,
-     "date": "",
-     "date_human": "",
-     "age": "",
-     "ts": 0,
-     "teams": [
-      "ferrari",
-      "haas"
-     ],
-     "own": true
+     "own": false
     }
    ],
    "photo": "assets/drivers/bearman.jpg",
@@ -22015,6 +21964,23 @@
    "prev": [],
    "news": [
     {
+     "title": "La FIA pone fecha a la audiencia por la sanción a Norris que podría cambiar el Mundial",
+     "url": "https://es.motorsport.com/f1/news/fia-pone-fecha-audiencia-sancion-norris-podria-cambiar-mundial/10881847/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "La temporada 2026 de Fórmula 1 terminó el pasado domingo en Abu Dhabi, pero su clasificación final todavía podría sufrir algún cambio. Y este miércoles, la FIA ha puesto fecha al primer paso de un proceso con el que McLaren preten",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/24QGjxAY/s6/lando-norris-mclaren.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796836321.0,
+     "teams": [
+      "mclaren",
+      "audi"
+     ],
+     "own": true
+    },
+    {
      "title": "Audi fabricará un nuevo motor de F1 para 2028: el objetivo sigue siendo 2030",
      "url": "https://es.motorsport.com/f1/news/audi-nuevo-motor-2028-objetivo-2030/10881282/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Mattia Binotto ha revelado que Audi está trabajando en un nuevo motor para la temporada de 2028 de la Fórmula 1, con el objetivo de convertirse en un aspirante al título en 2030. La marca alemana debutó este año en la F1 y, aunque",
@@ -22023,7 +21989,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/68Vw13x2/s6/gabriel-bortoleto-audi-f1-team.jpg",
      "date": "2026-12-07",
      "date_human": "7 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796651662.0,
      "teams": [
       "audi"
@@ -22039,7 +22005,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg",
      "date": "2026-12-07",
      "date_human": "7 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796655647.0,
      "teams": [
       "audi"
@@ -22055,26 +22021,9 @@
      "image": "https://cdn-1.motorsport.com/images/amp/68Vw13x2/s6/gabriel-bortoleto-audi-f1-team.jpg",
      "date": "2026-12-07",
      "date_human": "7 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796655634.0,
      "teams": [
-      "audi"
-     ],
-     "own": true
-    },
-    {
-     "title": "Krack leaves Aston Martin, Wheatley expected to join",
-     "url": "https://www.the-race.com/formula-1/krack-leaves-aston-martin-wheatley-expected-to-join/",
-     "desc": "Mike Krack is leaving Aston Martin’s Formula 1 squad at the end of the year after five seasons in senior positions, with ex-Audi F1 boss Jonathan Wheatley joining",
-     "source": "The Race",
-     "lang": "en",
-     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/XPB_1459356_HiRes.jpg",
-     "date": "",
-     "date_human": "",
-     "age": "",
-     "ts": 0,
-     "teams": [
-      "aston_martin",
       "audi"
      ],
      "own": true
@@ -22135,7 +22084,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/08/6b1865a1eb050.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 6 h",
+     "age": "hace 22 h",
      "ts": 1796760091.0,
      "teams": [
       "mercedes",
@@ -22146,7 +22095,7 @@
      "own": true
     },
     {
-     "title": "Hadjar lidera el test de F1 de 2027 y problemas para Ferrari; Sainz, 78 vueltas y debut de Mari Boya",
+     "title": "Hadjar lidera el test de estreno de los neumáticos de F1 de 2027 y problemas para Ferrari; Sainz, 78 vueltas y debut de Mari Boya",
      "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260633/hadjar-lidera-test-estreno-neumaticos-f1-2027-problemas-ferrari-sainz-78-vueltas-debut-mari-boya.html",
      "desc": "Isack Hadjar lideró el día de test de post temporada de F1 2026 de Abu Dhabi, una jornada en la que coincidían en pista dos tipos de pruebas: los jóvenes pilotos que tradicionalmente realizan este test, y los pilotos oficiales (au",
      "source": "Mundo Deportivo",
@@ -22154,7 +22103,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b1834802b0f2.r_d.442-495-0.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 8 h",
+     "age": "hace 1 d",
      "ts": 1796753510.0,
      "teams": [
       "ferrari",
@@ -22172,7 +22121,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YWKAMDOY/s6/oscar-piastri-mclaren.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 17 h",
+     "age": "hace 1 d",
      "ts": 1796722714.0,
      "teams": [
       "ferrari",
@@ -22191,7 +22140,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg",
      "date": "2026-12-07",
      "date_human": "7 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796659971.0,
      "teams": [
       "williams"
@@ -22199,7 +22148,7 @@
      "own": true
     },
     {
-     "title": "Sainz: \"En 2027 es imperativo que hagamos un esfuerzo para recuperarnos del año tan difícil que hemos tenido\"",
+     "title": "Carlos Sainz: \"En 2027 es imperativo que hagamos un esfuerzo para recuperarnos del año tan difícil que hemos tenido\"",
      "url": "https://www.mundodeportivo.com/motor/f1/20261206/1004259949/carlos-sainz-2027-imperativo-hagamos-esfuerzo-recuperarnos-ano-dificil-hemos-tenido.html",
      "desc": "A Carlos Sainz aún le queda un último día al volante de su Williams de 2026, el próximo martes, en un test con las nuevas ruedas de Pirelli del próximo curso. Y después de eso, le tocará centrarse únicamente en 2027 , un año en el",
      "source": "Mundo Deportivo",
@@ -22207,7 +22156,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b159aa5581a1.r_d.1290-1205-0.jpeg",
      "date": "2026-12-06",
      "date_human": "6 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1796582076.0,
      "teams": [
       "williams"
@@ -22215,19 +22164,17 @@
      "own": true
     },
     {
-     "title": "Alonso 'muy contento' de despedirse de un Aston peligroso: \"Estamos al límite de ser seguros\"",
-     "url": "https://es.motorsport.com/f1/news/alonso-declaraciones-carrera-abu-dhabi-2026/10881058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "A Fernando Alonso le dijeron que había sido un final decente. Había visto la bandera a cuadros en Abu Dhabi, había peleado con los Haas F1 y había terminado por delante de un Williams. \"¿Para quién? ¿Para mí?\", devolvió el asturia",
-     "source": "Motorsport.com ES",
+     "title": "Carlos Sainz: \"Lo fácil era tirar la toalla, bajar los brazos y no exigirme al mismo nivel. He reaccionado psicológicamente, dándolo todo por el equipo y sacando el máximo, aunque eso sea una Q1\"",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261205/1004259525/carlos-sainz-facil-tirar-toalla-bajar-brazos-no-exigirme-nivel-he-reaccionado-psicologicamente-dandolo-equipo-sacando-maximo-sea-q1.html",
+     "desc": "Aquellos que solo juzguen el valor de una temporada de un piloto de F1 a través de sus resultados, nunca lo verán. Por desgracia, es algo que se suele hacer en demasiadas ocasiones, y que en F1 es sinónimo de conclusiones básicas ",
+     "source": "Mundo Deportivo",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2Qed1WJ2/s6/fernando-alonso-aston-martin-r.jpg",
-     "date": "2026-12-06",
-     "date_human": "6 dic",
-     "age": "hace 2 d",
-     "ts": 1796573353.0,
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14323ea397b.r_d.1358-617-0.jpeg",
+     "date": "2026-12-05",
+     "date_human": "5 dic",
+     "age": "hace 4 d",
+     "ts": 1796490835.0,
      "teams": [
-      "aston_martin",
-      "haas",
       "williams"
      ],
      "own": true
@@ -22280,6 +22227,39 @@
    ],
    "news": [
     {
+     "title": "Lo que ganó Aston Martin al dejar de ser cliente y lo que aún le debe la alianza con Honda",
+     "url": "https://es.motorsport.com/f1/news/que-gano-aston-martin-dejar-cliente-alianza-honda/10881807/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Aston Martin ganó margen para trabajar con su motorista justo en el año en que más le costó sumar puntos. Esa es la paradoja que deja Mike Krack al hacer balance del estreno con Honda. En el garaje, el equipo pudo explorar límites",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjdw8Y/s6/lance-stroll-aston-martin-raci.jpg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 1 h",
+     "ts": 1796835447.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
+     "title": "\"La F1 tiene que volver a lo básico: un coche, un motor, cuatro ruedas, un piloto y que se adelanten\"",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004259495/fernando-alonso-f1-volver-basico-coche-motor-cuatro-ruedas-piloto-adelanten-aceleres-coche-corra-adelante-frenes-frene.html",
+     "desc": "Fernando Alonso ha sido uno de los pilotos más críticos junto a Max Verstappen al referirse a la nueva reglamentación de motores que se estrenó en la temporada 2026, con un 50% de potencia eléctrica respecto al total , algo que ha",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/09/11/6aa42fa0d5e7f.r_d.1678-989-0.jpeg",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 11 h",
+     "ts": 1796799000.0,
+     "teams": [
+      "red_bull",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "Verstappen contra Mercedes en 2027 y carta a los Reyes Magos de Alonso y Sainz",
      "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260684/verstappen-mercedes-2027-carta-reyes-magos-alonso-sainz.html",
      "desc": "La temporada 2026 de Fórmula 1 ya es historia, pero el futuro del campeonato empieza a generar debate. Fabio Marchi , junto a Oriol Muñoz y Nicolás Vázquez , analiza en un nuevo capítulo de 'El Gran Circo' lo sucedido en el GP de ",
@@ -22288,7 +22268,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/08/6b1865a1eb050.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 6 h",
+     "age": "hace 22 h",
      "ts": 1796760091.0,
      "teams": [
       "mercedes",
@@ -22307,7 +22287,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b182f3a97cb6.r_d.472-625-0.jpeg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 9 h",
+     "age": "hace 1 d",
      "ts": 1796750824.0,
      "teams": [
       "aston_martin"
@@ -22323,7 +22303,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9E8ZMY/s6/fernando-alonso-aston-martin-r-2.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 10 h",
+     "age": "hace 1 d",
      "ts": 1796748881.0,
      "teams": [
       "aston_martin"
@@ -22339,40 +22319,8 @@
      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNOBq2/s6/shintaro-orihara-trackside-gen.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 15 h",
+     "age": "hace 1 d",
      "ts": 1796731162.0,
-     "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Oficial: Mike Krack deja Aston Martin y se espera un fichaje importante",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261207/1004260195/oficial-mike-krack-deja-aston-martin-espera-fichaje-importante.html",
-     "desc": "Hay cambios importantes en Aston Martin. Como se preveía, Mike Krack, que ha ocupado cargos directivos en los últimos cinco años en Aston Martin, se marcha del equipo de Silverstone después de la disputa del último Gran Premio de ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/06/15/6a2ff737705ea.r_d.1353-851-0.jpeg",
-     "date": "2026-12-07",
-     "date_human": "7 dic",
-     "age": "hace 1 d",
-     "ts": 1796650475.0,
-     "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Demoledor: Alonso se sintió más competitivo con Minardi que con Aston Martin en 2026",
-     "url": "https://es.motorsport.com/f1/news/demoledor-alonso-mas-competitivo-minardi-2026/10881281/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Al término del Gran Premio de Abu Dhabi 2026, la última carrera para el Aston Martin AMR26, Fernando Alonso reconoció que había vivido probablemente el año más duro de toda su trayectoria en la máxima categoría, hasta el punto de ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2GdKEGrY/s6/fernando-alonso-aston-martin-r.jpg",
-     "date": "2026-12-07",
-     "date_human": "7 dic",
-     "age": "hace 1 d",
-     "ts": 1796649490.0,
      "teams": [
       "aston_martin"
      ],
@@ -22423,7 +22371,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 8 h",
+     "age": "hace 23 h",
      "ts": 1796756000.0,
      "teams": [
       "rb",
@@ -22440,26 +22388,10 @@
      "image": "https://cdn-1.motorsport.com/images/amp/63QaB9w2/s6/sergio-perez-cadillac-racing.jpg",
      "date": "2026-12-07",
      "date_human": "7 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796657557.0,
      "teams": [
       "mercedes",
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "Zak Brown se une a las críticas al propietario de Cadillac: \"TWG no es bueno para la F1\"",
-     "url": "https://es.motorsport.com/f1/news/zak-brown-une-criticas-propietario-cadillac/10880885/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Los rumores sobre la posible venta de una participación de Cadillac por parte de TWG Global siguen causando revuelo en el paddock. Una semana después de que Toto Wolff criticara a los propietarios por ser \"todo apariencias y nada ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren.jpg",
-     "date": "2026-12-06",
-     "date_human": "6 dic",
-     "age": "hace 2 d",
-     "ts": 1796549415.0,
-     "teams": [
       "cadillac"
      ],
      "own": true
@@ -22473,7 +22405,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 8 h",
+     "age": "hace 1 d",
      "ts": 1796753176.0,
      "teams": [
       "rb",
@@ -22490,7 +22422,7 @@
      "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1446866_hires.jpg?width=1200",
      "date": "2026-12-08",
      "date_human": "8 dic",
-     "age": "hace 14 h",
+     "age": "hace 1 d",
      "ts": 1796732700.0,
      "teams": [
       "cadillac"
@@ -22506,10 +22438,27 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
      "date": "2026-12-07",
      "date_human": "7 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796636708.0,
      "teams": [
       "aston_martin",
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
+     "url": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "desc": "Formula 1’s 11th team has barely completed its pointless debut campaign, yet the paddock is already debating how to fortify the championship’s entry rules. Speaking on Sunday morning at the 2026 Abu Dhabi Grand Prix, McLaren Racin",
+     "source": "Motorsport.com",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg",
+     "date": "2026-12-06",
+     "date_human": "6 dic",
+     "age": "hace 2 d",
+     "ts": 1796601198.0,
+     "teams": [
+      "mclaren",
       "cadillac"
      ],
      "own": true
@@ -22571,7 +22520,7 @@
    "last_team": null,
    "bio": "Max Verstappen (neerlandés, 29 años) pilota para Red Bull en la temporada 2026. Es segundo del mundial con 341 puntos y suma 5 victorias.",
    "photo": "assets/drivers/max_verstappen.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/68VwXQV2/s6/max-verstappen-mercedes.jpg"
   },
   {
    "id": "russell",
@@ -22597,7 +22546,7 @@
    "last_team": null,
    "bio": "George Russell (británico, 28 años) pilota para Mercedes en la temporada 2026. Es tercero del mundial con 294 puntos y suma 3 victorias.",
    "photo": "assets/drivers/russell.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YP74Xz42/s6/george-russell-mercedes.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg"
   },
   {
    "id": "norris",
@@ -22623,7 +22572,7 @@
    "last_team": null,
    "bio": "Lando Norris (británico, 27 años) pilota para McLaren en la temporada 2026. Es cuarto del mundial con 284 puntos y suma 3 victorias.",
    "photo": "assets/drivers/norris.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/24QGjxAY/s6/lando-norris-mclaren.jpg"
   },
   {
    "id": "hamilton",
@@ -22649,7 +22598,7 @@
    "last_team": null,
    "bio": "Lewis Hamilton (británico, 41 años) pilota para Ferrari en la temporada 2026. Es quinto del mundial con 283 puntos y ha logrado una victoria.",
    "photo": "assets/drivers/hamilton.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YE9E8rpY/s6/lewis-hamilton-ferrari.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/YE9EkEKY/s6/lewis-hamilton-ferrari.jpg"
   },
   {
    "id": "leclerc",
@@ -22701,7 +22650,7 @@
    "last_team": null,
    "bio": "Oscar Piastri (australiano, 25 años) pilota para McLaren en la temporada 2026. Es 7º del mundial con 200 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/piastri.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YWKAMDOY/s6/oscar-piastri-mclaren.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/2GdKELoY/s6/oscar-piastri-mclaren.jpg"
   },
   {
    "id": "hadjar",
@@ -22857,7 +22806,7 @@
    "last_team": null,
    "bio": "Oliver Bearman (británico, 21 años) pilota para Haas F1 Team en la temporada 2026. Es 13º del mundial con 24 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/bearman.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/2Qed1mP2/s6/oliver-bearman-haas-f1-team-a10880981-b708-2.jpg"
+   "press_photo": null
   },
   {
    "id": "bortoleto",
@@ -23171,258 +23120,241 @@
  ],
  "news": [
   {
-   "title": "McLaren presenta una solicitud de revisión por la sanción a Norris: en juego, 95 millones de dólares",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260720/mclaren-presenta-solicitud-revision-sancion-lando-norris-juego-hay-95-millones-dolares.html",
-   "desc": "Dos días después del GP de Abu Dhabi de F1 , con la temporada del 'Gran Circo' ya terminada, McLaren decidió reaccionar a la sanción que le impusieron de 5 segundos a Lando Norris horas después de la última cita del año . Esa pena",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b18684c537ed.r_d.744-515-0.jpeg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 5 h",
-   "ts": 1796765928.0,
-   "teams": [
-    "mclaren"
-   ]
-  },
-  {
-   "title": "Oficial: McLaren pide revisar la sanción a Norris para recuperar el 3º puesto del Mundial",
-   "url": "https://es.motorsport.com/f1/news/oficial-mclaren-pide-derecho-revision-fia-sancion-norris-abu-dhabi/10881651/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "McLaren ha solicitado formalmente el derecho de revisión de la decisión de los comisarios de imponer una sanción de cinco segundos a Lando Norris en el Gran Premio de Abu Dhabi, que le costó al equipo la tercera posición en el cam",
+   "title": "Duelos en carrera en la F1 2026: ¿qué piloto ha ganado a su compañero?",
+   "url": "https://es.motorsport.com/f1/news/duelos-carrera-piloto-companero/10813999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "La temporada 2026 de Fórmula 1 ya es historia y, con todos los grandes premios disputados, es momento de hacer balance. Tan grandes fueron las diferencias entre equipos desde el inicio del curso que una de las mejores maneras de v",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 6 h",
-   "ts": 1796761075.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/6Vy7lmlY/s6/charles-leclerc-ferrari-lewis-.jpg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 1 h",
+   "ts": 1796841193.0,
+   "teams": []
+  },
+  {
+   "title": "Vasseur aclara la influencia de Hamilton en Ferrari y reivindica a los ingenieros",
+   "url": "https://es.motorsport.com/f1/news/vasseur-aclara-influencia-hamilton-ferrari-reivindica-ingenieros/10881732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "¿En qué medida influye un piloto en el diseño de un monoplaza de Fórmula 1? Es una pregunta que ha vuelto a cobrar actualidad desde que Lewis Hamilton comenzó su aventura en Ferrari. El difícil aprendizaje de 2025 y los avances lo",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9EkEKY/s6/lewis-hamilton-ferrari.jpg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 1 h",
+   "ts": 1796840822.0,
    "teams": [
-    "mclaren"
+    "ferrari",
+    "mercedes"
    ]
   },
   {
-   "title": "Verstappen contra Mercedes en 2027 y carta a los Reyes Magos de Alonso y Sainz",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260684/verstappen-mercedes-2027-carta-reyes-magos-alonso-sainz.html",
-   "desc": "La temporada 2026 de Fórmula 1 ya es historia, pero el futuro del campeonato empieza a generar debate. Fabio Marchi , junto a Oriol Muñoz y Nicolás Vázquez , analiza en un nuevo capítulo de 'El Gran Circo' lo sucedido en el GP de ",
-   "source": "Mundo Deportivo",
+   "title": "Russell se aferra a su mejoría en el tramo final de la F1 2026 pese a los resultados",
+   "url": "https://es.motorsport.com/f1/news/russell-aferra-mejoria-final-2026-pese-resultados/10881789/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "George Russell considera que sus progresos en las últimas cinco carreras de una temporada 2026 de Fórmula 1 muy decepcionante han quedado eclipsados por la creciente igualdad en la parrilla. El piloto de Mercedes terminó tercero e",
+   "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/08/6b1865a1eb050.jpeg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 6 h",
-   "ts": 1796760091.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 1 h",
+   "ts": 1796839359.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
+   "title": "Así es el Mercedes con el que Verstappen debutará en las 24 Horas de Daytona",
+   "url": "https://es.motorsport.com/imsa/news/verstappen-desvela-livery-24horas-daytona/10881834/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Max Verstappen ha desvelado la decoración que lucirá su Mercedes-AMG GT3 en las 24 Horas de Daytona de 2027. El anuncio llega una semana después de que el cuatro veces campeón del mundo de Fórmula 1 confirmara su participación en ",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/68VwXQV2/s6/max-verstappen-mercedes.jpg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 1 h",
+   "ts": 1796837550.0,
    "teams": [
     "mercedes",
-    "red_bull",
-    "aston_martin",
-    "williams"
+    "red_bull"
    ]
   },
   {
-   "title": "Hamilton planta cara a Musk: \"Soy rico. Examinadme. El silencio sería lo más fácil, pero no lo correcto\"",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260650/lewis-hamilton-planta-cara-elon-musk-han-vuelto-cuestion-mi-mi-estilo-vida-pago-rico-examinadme-lupa-silencio-seria-facil-no-me-pareceria-correcto.html",
-   "desc": "Lewis Hamilton se ha visto envuelto en una polémica con Elon Musk,&nbsp; el hombre más rico del mundo, con una fortuna estimada en unos 890.000 millones de dólares, según datos de la revista 'Forbes'. El inglés visitó recientement",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1165e5e325c.r_d.1951-1056-0.jpeg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 7 h",
-   "ts": 1796757211.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Liam Lawson se une a Vettel y Bottas en la Carrera de Campeones de 2027",
-   "url": "https://es.motorsport.com/f1/news/liam-lawson-correra-carrera-campeones-2027/10881631/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Liam Lawson ha confirmado su participación en la Carrera de Campeones de 2027, que se celebrará el próximo mes de enero en su país natal, Nueva Zelanda, en el Hnry Stadium de Wellington. El neozelandés se unirá a otro piloto de la",
+   "title": "La FIA pone fecha a la audiencia por la sanción a Norris que podría cambiar el Mundial",
+   "url": "https://es.motorsport.com/f1/news/fia-pone-fecha-audiencia-sancion-norris-podria-cambiar-mundial/10881847/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "La temporada 2026 de Fórmula 1 terminó el pasado domingo en Abu Dhabi, pero su clasificación final todavía podría sufrir algún cambio. Y este miércoles, la FIA ha puesto fecha al primer paso de un proceso con el que McLaren preten",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 8 h",
-   "ts": 1796756000.0,
-   "teams": [
-    "rb",
-    "cadillac"
-   ]
-  },
-  {
-   "title": "Hadjar lidera el test de F1 de 2027 y problemas para Ferrari; Sainz, 78 vueltas y debut de Mari Boya",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260633/hadjar-lidera-test-estreno-neumaticos-f1-2027-problemas-ferrari-sainz-78-vueltas-debut-mari-boya.html",
-   "desc": "Isack Hadjar lideró el día de test de post temporada de F1 2026 de Abu Dhabi, una jornada en la que coincidían en pista dos tipos de pruebas: los jóvenes pilotos que tradicionalmente realizan este test, y los pilotos oficiales (au",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b1834802b0f2.r_d.442-495-0.jpeg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 8 h",
-   "ts": 1796753510.0,
-   "teams": [
-    "ferrari",
-    "williams",
-    "rb"
-   ]
-  },
-  {
-   "title": "Más allá de los tiempos: las verdaderas claves del test de F1 en Abu Dhabi",
-   "url": "https://es.motorsport.com/f1/news/analisis-test-abu-dhabi-2026/10881605/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "El telón de la temporada 2026 de Fórmula 1 bajó a las 18:00 horas de Abu Dhabi. En la última jornada de actividad en pista, Isack Hadjar volvió a situarse al frente de la clasificación de tiempos, por delante de Lando Norris y del",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZxJEPY/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 9 h",
-   "ts": 1796752830.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/24QGjxAY/s6/lando-norris-mclaren.jpg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 1 h",
+   "ts": 1796836321.0,
    "teams": [
     "mclaren",
-    "rb"
+    "audi"
    ]
   },
   {
-   "title": "Hamilton responde a Elon Musk tras llamarle hipócrita: \"Me beneficio del sistema que cuestiono\"",
-   "url": "https://es.motorsport.com/f1/news/hamilton-responde-critica-elon-musk/10881616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Lewis Hamilton acepta que le pregunten dónde vive, cuánto paga y qué hace con su dinero. Y, después de que Elon Musk le llamara \"hipócrita\", tiene una pregunta para quienes han llevado el debate hasta ahí. Si hay comida suficiente",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8rpY/s6/lewis-hamilton-ferrari.jpg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 9 h",
-   "ts": 1796751716.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Mari Boya cierra con buena nota su estreno en un F1 con Aston Martin",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261208/1004260625/mari-boya-cierra-buena-nota-estreno-f1-aston-martin.html",
-   "desc": "Mari Boya ha cumplido este martes, en Abu Dabi , un sueño de la infancia. El piloto de la Academia del Aston Martin Aramco Formula One Team ha pilotado un monoplaza de F1 , concretamente un AMR26 como el que han llevado Fernando A",
+   "title": "Madring busca al artista que dará forma al trofeo del Gran Premio de España de Fórmula 1 de 2027",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004261013/madring-busca-artista-dara-forma-trofeo-gran-premio-espana-formula-1-2027.html",
+   "desc": "La victoria busca autor en MADRING . Dar forma al objeto que todo piloto sueña con levantar es el reto que el Gran Premio plantea a artistas y creadores de todo el mundo con el lanzamiento del concurso para el diseño del trofeo of",
    "source": "Mundo Deportivo",
    "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b182f3a97cb6.r_d.472-625-0.jpeg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 9 h",
-   "ts": 1796750824.0,
-   "teams": [
-    "aston_martin"
-   ]
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/09/15/6aa95de456540.r_d.1298-1553-0.jpeg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 3 h",
+   "ts": 1796830899.0,
+   "teams": []
   },
   {
-   "title": "Krack responde a Alonso sobre la seguridad del Aston Martin: \"Es difícil juzgarlo\"",
-   "url": "https://es.motorsport.com/f1/news/krack-responde-alonso-seguridad-aston-martin/10881598/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Fernando Alonso se bajó del Aston Martin en Abu Dhabi diciendo que, en algunas carreras, había rodado al límite de lo seguro. A Mike Krack le hicieron la pregunta más incómoda que dejó aquella frase: ¿sintió que Aston Martin estab",
-   "source": "Motorsport.com ES",
+   "title": "Dos talentos españoles para el futuro de McLaren: así es Bosco Arias \"Boscohete\", la nueva joya de futuro en busca de la F1",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004260929/dos-talentos-espanoles-futuro-mclaren-asi-bosco-arias-nueva-joya-futuro-busca-f1.html",
+   "desc": "Son grandes momentos para el futuro del automovilismo español . Bosco Arias Chavarri , piloto nacido en Madrid hace 15 años, se unirá a la Academia de McLaren &nbsp; F1 a partir del año 2027, cuando competirá con Drivex &nbsp;(equ",
+   "source": "Mundo Deportivo",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8ZMY/s6/fernando-alonso-aston-martin-r-2.jpg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 10 h",
-   "ts": 1796748881.0,
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/09/6b195c25a52bd.png",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 3 h",
+   "ts": 1796830534.0,
    "teams": [
-    "aston_martin"
+    "mclaren"
    ]
   },
   {
-   "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
-   "url": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Twelve months ago, Maranello belonged unmistakably to Charles Leclerc. By the chequered flag of the 2026 Abu Dhabi Grand Prix, the balance of power inside Ferrari looked very different. Debating which driver enters the off-season ",
-   "source": "Motorsport.com",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881539-b704-2.jpg",
+   "title": "La F1 de 2027 puede ser muy distinta: \"Va a estar muy reñido\"",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004260945/f1-2027-distinta-renido-esperamos-mejor-temporada-pelea-apretada-pilotos-coches.html",
+   "desc": "Al margen de la opinión de cada uno respecto al estreno de la nueva era de regulaciones de coches y motores de 2026, hay algo que el espectador ha echado en falta en la temporada de F1 2026: una lucha apretada por el título. Y por",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/07/6b169baff3dfd.r_d.1736-468-0.jpeg",
    "date": "2026-12-09",
    "date_human": "9 dic",
-   "age": "hace 2 h",
-   "ts": 1796777249.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
+   "age": "hace 6 h",
+   "ts": 1796819743.0,
+   "teams": []
   },
   {
-   "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win",
-   "url": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Fresh tyres only explain half of what unfolded under the Yas Marina floodlights on Sunday. When Max Verstappen pitted on Lap 35 of the 2026 Abu Dhabi Grand Prix for a saved set of new C5 softs, he rejoined sixth on the road - 9.8 ",
-   "source": "Motorsport.com",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/YvKBrV16/s6/max-verstappen-red-bull-racing-a10881537-b707-2.jpg",
+   "title": "Max Verstappen y un 2026 salvaje: cuando no ganar el título vale más que cualquier corona",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004260891/max-verstappen-2026-salvaje-no-ganar-titulo-vale-corona.html",
+   "desc": "En muchas ocasiones, una persona se muestra realmente cómo es en los momentos más complicados. Es fácil ser la persona perfecta cuando las cosas van bien, pero cuando más se sufre es donde se ve el carácter y capacidad de salir ad",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0d6f44322b0.r_d.1481-492-0.jpeg",
    "date": "2026-12-09",
    "date_human": "9 dic",
-   "age": "hace 2 h",
-   "ts": 1796776700.0,
+   "age": "hace 7 h",
+   "ts": 1796815475.0,
    "teams": [
     "red_bull"
    ]
   },
   {
-   "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
-   "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors' championship. T",
-   "source": "Autosport",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 6 h",
-   "ts": 1796761105.0,
+   "title": "\"La F1 tiene que volver a lo básico: un coche, un motor, cuatro ruedas, un piloto y que se adelanten\"",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004259495/fernando-alonso-f1-volver-basico-coche-motor-cuatro-ruedas-piloto-adelanten-aceleres-coche-corra-adelante-frenes-frene.html",
+   "desc": "Fernando Alonso ha sido uno de los pilotos más críticos junto a Max Verstappen al referirse a la nueva reglamentación de motores que se estrenó en la temporada 2026, con un 50% de potencia eléctrica respecto al total , algo que ha",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/09/11/6aa42fa0d5e7f.r_d.1678-989-0.jpeg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 11 h",
+   "ts": 1796799000.0,
    "teams": [
-    "mclaren"
-   ]
-  },
-  {
-   "title": "McLaren lodges right of review request over costly Lando Norris Abu Dhabi GP penalty",
-   "url": "https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty",
-   "desc": "McLaren confirms it is challenging the penalty issued to Lando Norris in Abu Dhabi.",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460658_hires_0.jpg?width=1200",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 6 h",
-   "ts": 1796760675.0,
-   "teams": [
-    "mclaren"
-   ]
-  },
-  {
-   "title": "Lewis Hamilton hits back after Elon Musk criticism: “I'm going to keep speaking up”",
-   "url": "https://www.crash.net/f1/news/1112283/1/lewis-hamilton-hits-back-after-elon-musk-criticism-im-going-keep-speaking",
-   "desc": "Lewis Hamilton has issued a response to criticism of his recent humanitarian plea, insisting he will not be deterred from speaking out despite questions over his own wealth and privilege",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458071_hires-1.jpg?width=1200",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 9 h",
-   "ts": 1796749800.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
-   "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and ",
-   "source": "Autosport",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/68Vw1Ax2/s6/isack-hadjar-red-bull-racing-2.jpg",
-   "date": "2026-12-08",
-   "date_human": "8 dic",
-   "age": "hace 12 h",
-   "ts": 1796740608.0,
-   "teams": [
-    "ferrari",
     "red_bull",
-    "mclaren",
-    "rb"
+    "aston_martin"
    ]
+  },
+  {
+   "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
+   "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas Marina but was ",
+   "source": "Autosport",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 1 h",
+   "ts": 1796837141.0,
+   "teams": [
+    "mclaren"
+   ]
+  },
+  {
+   "title": "FIA sets date for McLaren's right of review on Lando Norris F1 Abu Dhabi GP penalty",
+   "url": "https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas Marina but was ",
+   "source": "Motorsport.com",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/YE9E8oLY/s6/lando-norris-mclaren.jpg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 1 h",
+   "ts": 1796837045.0,
+   "teams": [
+    "mclaren"
+   ]
+  },
+  {
+   "title": "FIA to hear McLaren’s request to review Norris’s penalty on Friday | Formula 1",
+   "url": "https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/",
+   "desc": "McLaren's bid to overturn Lando Norris's Abu Dhabi Grand Prix penalty will be heard on Friday.",
+   "source": "RaceFans",
+   "lang": "en",
+   "image": null,
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 1 h",
+   "ts": 1796835954.0,
+   "teams": [
+    "mclaren"
+   ]
+  },
+  {
+   "title": "What gives Fernando Alonso cause for optimism in 2027?",
+   "url": "https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "When Fernando Alonso stepped out of his AMR26 at the end of Formula 1's Abu Dhabi Grand Prix, having finished 16th, he showed no signs of relief or pleasure at actually seeing the chequered flag. This was only the sixth time this ",
+   "source": "Motorsport.com",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNO9G2/s6/fernando-alonso-aston-martin-r-2.jpg",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 2 h",
+   "ts": 1796834649.0,
+   "teams": [
+    "aston_martin"
+   ]
+  },
+  {
+   "title": "2027 F1 race start times revealed",
+   "url": "https://www.crash.net/f1/news/1112297/1/2027-f1-race-start-times-revealed",
+   "desc": "The FIA has revealed the start times for every race in 2027",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1458164_hires.jpg?width=1200",
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 6 h",
+   "ts": 1796819063.0,
+   "teams": []
+  },
+  {
+   "title": "Spotlight: Starting times for every F1 session in 2027 confirmed – add to your calendar | Brief",
+   "url": "https://www.racefans.net/2026/12/09/spotlight-fia-confirms-starting-times-for-every-f1-session-in-2027/",
+   "desc": "Add the 2027 F1 session start times to your calendar",
+   "source": "RaceFans",
+   "lang": "en",
+   "image": null,
+   "date": "2026-12-09",
+   "date_human": "9 dic",
+   "age": "hace 6 h",
+   "ts": 1796816806.0,
+   "teams": []
   }
  ],
- "news_pool": 307,
+ "news_pool": 293,
  "history": [
   {
    "year": 2025,
