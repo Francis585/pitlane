@@ -1033,6 +1033,12 @@ def _main() -> None:
     # volante aparecían en la lista, en el comparador y en el buscador. Se
     # filtran aquí para que todas las páginas y recuentos coincidan.
     site["drivers"] = [d for d in site["drivers"] if d.get("seat")]
+    # al quitar a los que no corren quedaban huecos (…15, 16, 18, 19, 22…).
+    # Se renumera 1..N en orden de campeonato: la clasificación y las P de las
+    # tarjetas de pilotos tienen que cuadrar y leerse seguidas.
+    site["drivers"].sort(key=lambda d: d["pos"])
+    for _i, _d in enumerate(site["drivers"], 1):
+        _d["pos"] = _i
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
