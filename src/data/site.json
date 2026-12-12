@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2026-12-11T21:47:13+00:00",
+ "generated": "2026-12-12T09:07:05+00:00",
  "round": 23,
  "total_races": 23,
  "rounds_done": 23,
@@ -21044,7 +21044,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6lmA4Vk0/s6/la-festa-mercedes-a-kuala-lump.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 2 h",
+     "age": "hace 13 h",
      "ts": 1797017146.0,
      "teams": [
       "mercedes"
@@ -21060,7 +21060,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2jEAwbq0/s6/andrea-kimi-antonelli-mercedes.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 4 h",
+     "age": "hace 16 h",
      "ts": 1797007557.0,
      "teams": [
       "mercedes"
@@ -21076,7 +21076,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 5 h",
+     "age": "hace 16 h",
      "ts": 1797005742.0,
      "teams": [
       "mercedes",
@@ -21093,7 +21093,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/29/6b0c6b219a312.jpeg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 5 h",
+     "age": "hace 17 h",
      "ts": 1797004664.0,
      "teams": [
       "mercedes"
@@ -21109,7 +21109,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YpbPVpZ0/s6/lando-norris-mclaren-lifts-his-3.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 7 h",
+     "age": "hace 18 h",
      "ts": 1796999636.0,
      "teams": [
       "mercedes"
@@ -21189,7 +21189,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1ZX2/s6/charles-leclerc-ferrari.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 13 h",
+     "age": "hace 1 d",
      "ts": 1796978472.0,
      "teams": [
       "ferrari"
@@ -21328,6 +21328,23 @@
    ],
    "news": [
     {
+     "title": "Oficial: la FIA rechaza la petición de McLaren y Red Bull conserva el 3º del Mundial",
+     "url": "https://es.motorsport.com/f1/news/oficial-fia-rechaza-peticion-mclaren-red-bull-conserva-3º-mundial/10882386/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "La última batalla de la temporada 2026 de Fórmula 1 también se la ha llevado Red Bull, aunque esta vez lejos del asfalto. Seis días después de que ondease la bandera a cuadros en Abu Dhabi, los comisarios de la FIA han rechazado l",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0mXyk7z6/s6/lando-norris-mclaren-oscar-pia-2.jpg",
+     "date": "2026-12-12",
+     "date_human": "12 dic",
+     "age": "hace 1 h",
+     "ts": 1797065767.0,
+     "teams": [
+      "red_bull",
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
      "title": "Red Bull tiene un un problema grave que solucionar para la F1 2027",
      "url": "https://es.motorsport.com/f1/news/red-bull-problema-grave-solucionar-2027/10882058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Cuando Max Verstappen dijo que su coche parecía \"hecho de papel\" tras la clasificación del Gran Premio de Italia en septiembre, intentaba explicar un problema técnico que llevaba meses preocupándole a él y al equipo, y que siguió ",
@@ -21336,7 +21353,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 5 h",
+     "age": "hace 16 h",
      "ts": 1797005262.0,
      "teams": [
       "red_bull"
@@ -21352,7 +21369,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJepY/s6/isack-hadjar-red-bull-racing.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 14 h",
+     "age": "hace 1 d",
      "ts": 1796973988.0,
      "teams": [
       "red_bull",
@@ -21386,7 +21403,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1a45858f5ee.r_d.1363-1064-0.jpeg",
      "date": "2026-12-10",
      "date_human": "10 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796887932.0,
      "teams": [
       "mercedes",
@@ -21405,23 +21422,6 @@
      "date_human": "9 dic",
      "age": "hace 2 d",
      "ts": 1796845630.0,
-     "teams": [
-      "mercedes",
-      "red_bull"
-     ],
-     "own": true
-    },
-    {
-     "title": "Así es el Mercedes con el que Verstappen debutará en las 24 Horas de Daytona",
-     "url": "https://es.motorsport.com/imsa/news/verstappen-desvela-livery-24horas-daytona/10881834/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Max Verstappen ha desvelado la decoración que lucirá su Mercedes-AMG GT3 en las 24 Horas de Daytona de 2027. El anuncio llega una semana después de que el cuatro veces campeón del mundo de Fórmula 1 confirmara su participación en ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/68VwXQV2/s6/max-verstappen-mercedes.jpg",
-     "date": "2026-12-09",
-     "date_human": "9 dic",
-     "age": "hace 2 d",
-     "ts": 1796837550.0,
      "teams": [
       "mercedes",
       "red_bull"
@@ -21476,6 +21476,23 @@
    ],
    "news": [
     {
+     "title": "Oficial: la FIA rechaza la petición de McLaren y Red Bull conserva el 3º del Mundial",
+     "url": "https://es.motorsport.com/f1/news/oficial-fia-rechaza-peticion-mclaren-red-bull-conserva-3º-mundial/10882386/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "La última batalla de la temporada 2026 de Fórmula 1 también se la ha llevado Red Bull, aunque esta vez lejos del asfalto. Seis días después de que ondease la bandera a cuadros en Abu Dhabi, los comisarios de la FIA han rechazado l",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0mXyk7z6/s6/lando-norris-mclaren-oscar-pia-2.jpg",
+     "date": "2026-12-12",
+     "date_human": "12 dic",
+     "age": "hace 1 h",
+     "ts": 1797065767.0,
+     "teams": [
+      "red_bull",
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
      "title": "Zak Brown descarta que McLaren fabrique su propio motor de F1 en 2030",
      "url": "https://es.motorsport.com/f1/news/zak-brown-descarta-mclaren-fabrique-propio-motor-2030/10877587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Zak Brown ha descartado que McLaren ponga en marcha un programa de motores propio de cara a la temporada 2030 de Fórmula 1, ya que está \"muy satisfecho\" con su asociación con Mercedes. La marca británica es cliente de Mercedes des",
@@ -21484,7 +21501,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 5 h",
+     "age": "hace 16 h",
      "ts": 1797005742.0,
      "teams": [
       "mercedes",
@@ -21556,23 +21573,6 @@
       "mclaren"
      ],
      "own": true
-    },
-    {
-     "title": "Lambiase se lleva a McLaren los \"pequeños trucos\" de Verstappen tras 11 años juntos",
-     "url": "https://es.motorsport.com/f1/news/lambiase-trucos-verstappen-se-lleva-mclaren/10881533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Cuando Gianpiero Lambiase llegue finalmente a Woking, McLaren no solo incorporará a un estratega que sabe lo que es ganar campeonatos, sino también una década de conocimientos de primera mano sobre cómo Max Verstappen afronta cada",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6b7D5Kn0/s6/gianpiero-lambiase-ingeniero-d-3.jpg",
-     "date": "2026-12-09",
-     "date_human": "9 dic",
-     "age": "hace 2 d",
-     "ts": 1796823632.0,
-     "teams": [
-      "red_bull",
-      "mclaren"
-     ],
-     "own": true
     }
    ],
    "photo": "assets/drivers/norris.jpg",
@@ -21630,7 +21630,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2dEoJepY/s6/isack-hadjar-red-bull-racing.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 14 h",
+     "age": "hace 1 d",
      "ts": 1796973988.0,
      "teams": [
       "red_bull",
@@ -21647,7 +21647,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2Qed1kJ2/s6/liam-lawson-racing-bulls-franc.jpg",
      "date": "2026-12-10",
      "date_human": "10 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1796893344.0,
      "teams": [
       "rb"
@@ -21771,20 +21771,36 @@
    ],
    "news": [
     {
-     "title": "Colapinto y el reto de ser 'constante' en la F1: hacer \"algo increíble\" un domingo no basta",
-     "url": "https://es.motorsport.com/f1/news/colapinto-reto-ser-constante-formula1/10881421/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Un gran domingo en Fórmula 1 te puede abrir una puerta. Franco Colapinto lleva un año trabajando en lo que viene después: ser capaz de repetirlo. Ahora que tiene su primera temporada completa a las espaldas, al argentino le pregun",
+     "title": "Lo que Aston Martin necesita de Lawrence Stroll más allá del fichaje de Wheatley",
+     "url": "https://es.motorsport.com/f1/news/necesita-aston-martin-mas-jefe-equipo-wheatley-lawrence-stroll/10882298/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "En el paddock del Circuito Internacional de Losail, mi mente retrocedió por un momento a lo sucedido un año atrás. En 2025, Adrian Newey fue anunciado oficialmente como nuevo jefe de equipo y, por tanto, como sucesor de Andy Cowel",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/Y9lNObG2/s6/franco-colapinto-alpine.jpg",
-     "date": "2026-12-08",
-     "date_human": "8 dic",
-     "age": "hace 3 d",
-     "ts": 1796737027.0,
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
+     "date": "2026-12-11",
+     "date_human": "11 dic",
+     "age": "hace 15 h",
+     "ts": 1797009514.0,
      "teams": [
-      "alpine"
+      "aston_martin"
      ],
-     "own": true
+     "own": false
+    },
+    {
+     "title": "Antonelli y Mercedes, insaciables: los otros tres premios que conquistaron en 2026",
+     "url": "https://es.motorsport.com/f1/news/tres-premios-2026-antonelli-mercedes/10882293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "2026 ha sido un año mágico para Andrea Kimi Antonelli y Mercedes. El W17 ha demostrado ser, en términos generales, el mejor monoplaza de la temporada. Una combinación de decisiones acertadas en cuanto al chasis, la aerodinámica y ",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2jEAwbq0/s6/andrea-kimi-antonelli-mercedes.jpg",
+     "date": "2026-12-11",
+     "date_human": "11 dic",
+     "age": "hace 16 h",
+     "ts": 1797007557.0,
+     "teams": [
+      "mercedes"
+     ],
+     "own": false
     },
     {
      "title": "Zak Brown descarta que McLaren fabrique su propio motor de F1 en 2030",
@@ -21795,27 +21811,11 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 5 h",
+     "age": "hace 16 h",
      "ts": 1797005742.0,
      "teams": [
       "mercedes",
       "mclaren"
-     ],
-     "own": false
-    },
-    {
-     "title": "Red Bull tiene un un problema grave que solucionar para la F1 2027",
-     "url": "https://es.motorsport.com/f1/news/red-bull-problema-grave-solucionar-2027/10882058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Cuando Max Verstappen dijo que su coche parecía \"hecho de papel\" tras la clasificación del Gran Premio de Italia en septiembre, intentaba explicar un problema técnico que llevaba meses preocupándole a él y al equipo, y que siguió ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-11",
-     "date_human": "11 dic",
-     "age": "hace 5 h",
-     "ts": 1797005262.0,
-     "teams": [
-      "red_bull"
      ],
      "own": false
     }
@@ -21875,7 +21875,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 3 h",
+     "age": "hace 14 h",
      "ts": 1797013669.0,
      "teams": [
       "haas"
@@ -21908,7 +21908,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10882278-b707-2.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 4 h",
+     "age": "hace 16 h",
      "ts": 1797008402.0,
      "teams": [
       "red_bull",
@@ -21925,7 +21925,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9E87MY/s6/oscar-piastri-mclaren-a10882263-b706-2.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 7 h",
+     "age": "hace 18 h",
      "ts": 1796998053.0,
      "teams": [
       "mclaren",
@@ -21978,7 +21978,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YXyKW156/s6/newey-cardile-wheatley.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 8 h",
+     "age": "hace 20 h",
      "ts": 1796993783.0,
      "teams": [
       "aston_martin",
@@ -22257,7 +22257,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9EkOwY/s6/mari-boya-aston-martin.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 2 h",
+     "age": "hace 14 h",
      "ts": 1797015518.0,
      "teams": [
       "aston_martin"
@@ -22273,7 +22273,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 4 h",
+     "age": "hace 15 h",
      "ts": 1797009514.0,
      "teams": [
       "aston_martin"
@@ -22289,7 +22289,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YXyKW156/s6/newey-cardile-wheatley.jpg",
      "date": "2026-12-11",
      "date_human": "11 dic",
-     "age": "hace 8 h",
+     "age": "hace 20 h",
      "ts": 1796993783.0,
      "teams": [
       "aston_martin",
@@ -22797,7 +22797,7 @@
    "last_team": null,
    "bio": "Franco Colapinto (argentino, 23 años) pilota para Alpine F1 Team en la temporada 2026. Es 12º del mundial con 35 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/colapinto.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/Y9lNObG2/s6/franco-colapinto-alpine.jpg"
+   "press_photo": null
   },
   {
    "id": "bearman",
@@ -23137,6 +23137,35 @@
  ],
  "news": [
   {
+   "title": "Oficial: la FIA rechaza la petición de McLaren y Red Bull conserva el 3º del Mundial",
+   "url": "https://es.motorsport.com/f1/news/oficial-fia-rechaza-peticion-mclaren-red-bull-conserva-3º-mundial/10882386/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "La última batalla de la temporada 2026 de Fórmula 1 también se la ha llevado Red Bull, aunque esta vez lejos del asfalto. Seis días después de que ondease la bandera a cuadros en Abu Dhabi, los comisarios de la FIA han rechazado l",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyk7z6/s6/lando-norris-mclaren-oscar-pia-2.jpg",
+   "date": "2026-12-12",
+   "date_human": "12 dic",
+   "age": "hace 1 h",
+   "ts": 1797065767.0,
+   "teams": [
+    "red_bull",
+    "mclaren"
+   ]
+  },
+  {
+   "title": "Abu Dhabi 2021: el final de temporada más épico de la era híbrida en F1",
+   "url": "https://es.motorsport.com/f1/news/formula1-abu-dhabi-final-temporada-2021-campeon-verstappen-hamilton/10410444/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "En 2014 la Fórmula 1 introdujo por vez primera los motores híbridos que han acompañado y siguen acompañando a los monoplazas hasta el presente. El cambio normativo no tuvo una gran acogida entre los aficionados, y la emoción termi",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/24vAXZg6/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-12",
+   "date_human": "12 dic",
+   "age": "hace 1 h",
+   "ts": 1797062103.0,
+   "teams": []
+  },
+  {
    "title": "Antonelli y Russell desatan la locura en Kuala Lumpur con el Mercedes de 2022",
    "url": "https://es.motorsport.com/f1/news/exhibicion-antonelli-russell-mercedes-kuala-lumpur/10882334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
    "desc": "Continúan las celebraciones de Andrea Kimi Antonelli y Mercedes tras la conquista de los mundiales de pilotos y constructores. \"From Track to You: The Champions Edition\" fue el evento que se celebró el viernes 11 de diciembre en K",
@@ -23145,7 +23174,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6lmA4Vk0/s6/la-festa-mercedes-a-kuala-lump.jpg",
    "date": "2026-12-11",
    "date_human": "11 dic",
-   "age": "hace 2 h",
+   "age": "hace 13 h",
    "ts": 1797017146.0,
    "teams": [
     "mercedes"
@@ -23160,7 +23189,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9EkOwY/s6/mari-boya-aston-martin.jpg",
    "date": "2026-12-11",
    "date_human": "11 dic",
-   "age": "hace 2 h",
+   "age": "hace 14 h",
    "ts": 1797015518.0,
    "teams": [
     "aston_martin"
@@ -23175,40 +23204,10 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
    "date": "2026-12-11",
    "date_human": "11 dic",
-   "age": "hace 3 h",
+   "age": "hace 14 h",
    "ts": 1797013669.0,
    "teams": [
     "haas"
-   ]
-  },
-  {
-   "title": "Lo que Aston Martin necesita de Lawrence Stroll más allá del fichaje de Wheatley",
-   "url": "https://es.motorsport.com/f1/news/necesita-aston-martin-mas-jefe-equipo-wheatley-lawrence-stroll/10882298/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "En el paddock del Circuito Internacional de Losail, mi mente retrocedió por un momento a lo sucedido un año atrás. En 2025, Adrian Newey fue anunciado oficialmente como nuevo jefe de equipo y, por tanto, como sucesor de Andy Cowel",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
-   "date": "2026-12-11",
-   "date_human": "11 dic",
-   "age": "hace 4 h",
-   "ts": 1797009514.0,
-   "teams": [
-    "aston_martin"
-   ]
-  },
-  {
-   "title": "Antonelli y Mercedes, insaciables: los otros tres premios que conquistaron en 2026",
-   "url": "https://es.motorsport.com/f1/news/tres-premios-2026-antonelli-mercedes/10882293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "2026 ha sido un año mágico para Andrea Kimi Antonelli y Mercedes. El W17 ha demostrado ser, en términos generales, el mejor monoplaza de la temporada. Una combinación de decisiones acertadas en cuanto al chasis, la aerodinámica y ",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/2jEAwbq0/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "date": "2026-12-11",
-   "date_human": "11 dic",
-   "age": "hace 4 h",
-   "ts": 1797007557.0,
-   "teams": [
-    "mercedes"
    ]
   },
   {
@@ -23220,7 +23219,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/29/6b0c6b219a312.jpeg",
    "date": "2026-12-11",
    "date_human": "11 dic",
-   "age": "hace 5 h",
+   "age": "hace 17 h",
    "ts": 1797004664.0,
    "teams": [
     "mercedes"
@@ -23263,7 +23262,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1a45858f5ee.r_d.1363-1064-0.jpeg",
    "date": "2026-12-10",
    "date_human": "10 dic",
-   "age": "hace 1 d",
+   "age": "hace 2 d",
    "ts": 1796887932.0,
    "teams": [
     "mercedes",
@@ -23284,6 +23283,34 @@
    "teams": []
   },
   {
+   "title": "How F1 has changed in the five years since the 2021 Abu Dhabi GP controversy",
+   "url": "https://www.crash.net/f1/feature/1112242/1/how-f1-has-changed-five-years-2021-abu-dhabi-gp-controversy",
+   "desc": "What has changed in F1 since the 2021 Abu Dhabi Grand Prix five years ago today.",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1126175_hires.jpg?width=1200",
+   "date": "2026-12-12",
+   "date_human": "12 dic",
+   "age": "hace 1 h",
+   "ts": 1797062400.0,
+   "teams": []
+  },
+  {
+   "title": "FIA and Kimi Antonelli team up for ‘game-changing’ karting initiative",
+   "url": "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative",
+   "desc": "The FIA has unveiled a new affordable racing kart in a bid to more than halve the cost of purchasing a ready-to-race kart, with F1 world champion Kimi Antonelli appointed as an ambassador for the project",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-12/261211_fia_aga_2026_jd31426.jpg?width=1200",
+   "date": "2026-12-12",
+   "date_human": "12 dic",
+   "age": "hace 5 h",
+   "ts": 1797048000.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
    "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
    "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "desc": "After spending 2026 pursuing a path toward Formula 1, Herta is turning the page to a fresh start in the #22 Menards Chevrolet for Team Penske’s fourth entry in the 2027 Indianapolis 500. Rather than waiting on the sidelines in a r",
@@ -23292,7 +23319,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg",
    "date": "2026-12-11",
    "date_human": "11 dic",
-   "age": "hace 2 h",
+   "age": "hace 13 h",
    "ts": 1797017816.0,
    "teams": []
   },
@@ -23305,40 +23332,12 @@
    "image": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10882278-b707-2.jpg",
    "date": "2026-12-11",
    "date_human": "11 dic",
-   "age": "hace 4 h",
+   "age": "hace 16 h",
    "ts": 1797008402.0,
    "teams": [
     "red_bull",
     "haas"
    ]
-  },
-  {
-   "title": "How to watch Kimi Antonelli pick up F1 trophy at FIA Prize Giving Gala",
-   "url": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
-   "desc": "Information below on how to watch the 2026 FIA Prize Giving Ceremony, including timings and streaming details.",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1447918_hires.jpg?width=1200",
-   "date": "2026-12-11",
-   "date_human": "11 dic",
-   "age": "hace 4 h",
-   "ts": 1797008135.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "FIA demands Russian motorsport federation close offices in occupied Ukraine",
-   "url": "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine",
-   "desc": "The Russian Automobile Federation has been given three months to close its offices in Ukrainian territory after the FIA ruled that its presence breached the governing body's statutes and International Sporting Code",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1374089_hires.jpg?width=1200",
-   "date": "2026-12-11",
-   "date_human": "11 dic",
-   "age": "hace 4 h",
-   "ts": 1797008100.0,
-   "teams": []
   },
   {
    "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
@@ -23349,7 +23348,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
    "date": "2026-12-11",
    "date_human": "11 dic",
-   "age": "hace 12 h",
+   "age": "hace 23 h",
    "ts": 1796981468.0,
    "teams": [
     "mercedes",
