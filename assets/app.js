@@ -269,7 +269,24 @@
       }).join('');
       out.innerHTML = head + body;
     };
-    A.addEventListener('change', render); B.addEventListener('change', render);
+    // el mismo piloto no puede estar en los dos lados: la opción elegida en un
+    // selector se deshabilita en el otro y, si coinciden, el otro salta al
+    // primer piloto libre.
+    const sync = (changed) => {
+      const other = changed === A ? B : A;
+      const v = changed.value;
+      [...other.options].forEach((o) => { o.disabled = o.value === v; });
+      if (other.value === v) {
+        const alt = [...other.options].find((o) => o.value !== v);
+        if (alt) other.value = alt.value;
+      }
+      render();
+    };
+    A.addEventListener('change', () => sync(A));
+    B.addEventListener('change', () => sync(B));
+    A.value = '0';
+    B.value = rows.length > 1 ? '1' : '0';
+    sync(A);
     render();
   }
 
