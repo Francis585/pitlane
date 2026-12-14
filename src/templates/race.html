@@ -120,7 +120,7 @@
 {% endif %}
 
 <div class="next-team">
-  {% if prev_race %}<a href="{{ root }}resultados/{{ prev_race.circuit_id }}.html"><span class="eyebrow dim">Carrera anterior</span><h4>{{ prev_race.name }}</h4></a>{% else %}<a href="{{ root }}resultados/index.html"><span class="eyebrow dim">Todos</span><h4>Resultados</h4></a>{% endif %}
-  {% if next_race %}<a href="{{ root }}resultados/{{ next_race.circuit_id }}.html"><span class="eyebrow dim">Carrera siguiente</span><h4>{{ next_race.name }}</h4></a>{% else %}<a href="{{ root }}calendario.html"><span class="eyebrow dim">Siguiente</span><h4>Calendario</h4></a>{% endif %}
+  {% if prev_race %}<a href="{{ root }}resultados/{{ prev_race.circuit_id }}.html"><span class="eyebrow dim">Carrera anterior</span><h3>{{ prev_race.name }}</h3></a>{% else %}<a href="{{ root }}resultados/index.html"><span class="eyebrow dim">Todos</span><h3>Resultados</h3></a>{% endif %}
+  {% if next_race %}<a href="{{ root }}resultados/{{ next_race.circuit_id }}.html"><span class="eyebrow dim">Carrera siguiente</span><h3>{{ next_race.name }}</h3></a>{% else %}<a href="{{ root }}calendario.html"><span class="eyebrow dim">Siguiente</span><h3>Calendario</h3></a>{% endif %}
 </div>
 {% endblock %}

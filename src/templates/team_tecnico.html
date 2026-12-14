@@ -95,7 +95,7 @@ html:root{
       </div>
       <div>
         <div class="heritage">
-          <h4 style="font-family:var(--font-mono);font-size:.7rem;letter-spacing:.2em">Arquitectura del equipo</h4>
+          <h3 style="font-family:var(--font-mono);font-size:.7rem;letter-spacing:.2em">Arquitectura del equipo</h3>
           <p style="color:var(--dim)">{{ tm.heritage }}</p>
           <hr class="rule" style="margin:16px 0">
           <div class="mono" style="display:grid;gap:9px;color:var(--dim-2)">
@@ -172,7 +172,7 @@ html:root{
     {{ m.head2head(drivers, root) }}
     {% if tm.title_years %}
     <div style="margin-top:30px">
-      <h4 class="mono" style="color:var(--dim-2)">Títulos de constructores</h4>
+      <h3 class="mono" style="color:var(--dim-2)">Títulos de constructores</h3>
       {{ m.titles_chips(tm) }}
     </div>
     {% endif %}
@@ -180,7 +180,7 @@ html:root{
 </section>
 
 <div class="next-team">
-  <a href="{{ root }}escuderias/{{ prev_team.slug }}.html"><span class="eyebrow dim">Anterior</span><h4>{{ meta[prev_team.id].display }}</h4></a>
-  <a href="{{ root }}escuderias/{{ next_team.slug }}.html"><span class="eyebrow dim">Siguiente</span><h4>{{ meta[next_team.id].display }}</h4></a>
+  <a href="{{ root }}escuderias/{{ prev_team.slug }}.html"><span class="eyebrow dim">Anterior</span><h3>{{ meta[prev_team.id].display }}</h3></a>
+  <a href="{{ root }}escuderias/{{ next_team.slug }}.html"><span class="eyebrow dim">Siguiente</span><h3>{{ meta[next_team.id].display }}</h3></a>
 </div>
 {% endblock %}

@@ -15,6 +15,7 @@
 
 <section class="sec" style="padding-top:0">
   <div class="wrap">
+    <h2 class="sr-only">Los circuitos del calendario</h2>
     <div class="circ-grid">
       {% for c in site.circuits %}
       <a class="circ-card {% if c.is_next %}next{% endif %}" href="{{ root }}circuitos/{{ c.id }}.html">

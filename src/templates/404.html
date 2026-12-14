@@ -17,7 +17,8 @@
     </div>
     <div style="margin-top:44px">
       <div class="eyebrow dim">Quizá buscabas</div>
-      <div class="tiles" style="margin-top:14px">
+      <h2 class="sr-only">Quizá buscabas una de estas escuderías</h2>
+    <div class="tiles" style="margin-top:14px">
         {% for t in site.teams[:4] %}
         {% set mm = meta[t.id] %}
         <a class="tile" href="{{ root }}escuderias/{{ t.slug if t.slug else t.id }}.html" style="--c1:{{ mm.brand }}">

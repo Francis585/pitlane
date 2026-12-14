@@ -45,7 +45,8 @@ html:root{
       <p style="font-family:var(--font-display);font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.16;
                 text-transform:uppercase;margin:0">{{ tm.blurb }}</p>
       <div class="heritage">
-        <h4 style="font-family:var(--font-display);letter-spacing:.04em">Ficha rápida</h4>
+        <h2 class="sr-only">Ficha del equipo</h2>
+      <h3 style="font-family:var(--font-display);letter-spacing:.04em">Ficha rápida</h3>
         <div class="mono" style="display:grid;gap:9px;color:var(--dim-2);margin-top:12px">
           <div style="display:flex;justify-content:space-between"><span>Sede</span><span style="color:var(--fg)">{{ tm.base }}</span></div>
           <div style="display:flex;justify-content:space-between"><span>Fundación</span><span style="color:var(--fg)">{{ tm.founded }}</span></div>
@@ -124,7 +125,7 @@ html:root{
 </section>
 
 <div class="next-team">
-  <a href="{{ root }}escuderias/{{ prev_team.slug }}.html"><span class="eyebrow dim">Anterior</span><h4>{{ meta[prev_team.id].display }}</h4></a>
-  <a href="{{ root }}escuderias/{{ next_team.slug }}.html"><span class="eyebrow dim">Siguiente</span><h4>{{ meta[next_team.id].display }}</h4></a>
+  <a href="{{ root }}escuderias/{{ prev_team.slug }}.html"><span class="eyebrow dim">Anterior</span><h3>{{ meta[prev_team.id].display }}</h3></a>
+  <a href="{{ root }}escuderias/{{ next_team.slug }}.html"><span class="eyebrow dim">Siguiente</span><h3>{{ meta[next_team.id].display }}</h3></a>
 </div>
 {% endblock %}

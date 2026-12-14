@@ -54,7 +54,7 @@ html:root{
         </div>
       </div>
       <aside class="heritage" style="background:transparent">
-        <h4 style="font-family:var(--font-display);font-style:italic;font-weight:700;text-transform:none;font-size:1.3rem">Herencia</h4>
+        <h3 style="font-family:var(--font-display);font-style:italic;font-weight:700;text-transform:none;font-size:1.3rem">Herencia</h3>
         <p style="color:#a8a29a">{{ tm.heritage }}</p>
         <hr class="rule" style="margin:18px 0">
         <div class="mono" style="display:grid;gap:8px;color:#78736c">
@@ -84,7 +84,7 @@ html:root{
       <div>{{ m.hist(tm.timeline) }}</div>
       <div>
         <div class="heritage">
-          <h4>Trayectoria reciente</h4>
+          <h3>Trayectoria reciente</h3>
           {% for row in team.prev %}
           <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)">
             <span class="mono" style="color:var(--dim)">{{ row.season }}</span>
@@ -161,11 +161,11 @@ html:root{
 <div class="next-team">
   <a href="{{ root }}escuderias/{{ prev_team.slug }}.html">
     <span class="eyebrow dim">Anterior en la parrilla</span>
-    <h4>{{ meta[prev_team.id].display }}</h4>
+    <h3>{{ meta[prev_team.id].display }}</h3>
   </a>
   <a href="{{ root }}escuderias/{{ next_team.slug }}.html">
     <span class="eyebrow dim">Siguiente</span>
-    <h4>{{ meta[next_team.id].display }}</h4>
+    <h3>{{ meta[next_team.id].display }}</h3>
   </a>
 </div>
 {% endblock %}

@@ -16,7 +16,8 @@
 
 <section class="sec" style="padding-top:0">
   <div class="wrap">
-    <div class="teams-hub">
+    <h2 class="sr-only">Las escuderías, por estilo</h2>
+      <div class="teams-hub">
       {% for layout in ['clasico', 'tecnico', 'moderno', 'rebelde'] %}
       {% set ids = [] %}
       {% for tid, m in meta.items() %}{% if m.layout == layout %}{% set _ = ids.append(tid) %}{% endif %}{% endfor %}

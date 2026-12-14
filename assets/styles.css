@@ -224,7 +224,8 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; margin: 0; 
 /* ------------------------------------------------------------- footer */
 .foot { border-top: 1px solid var(--line); padding-block: 44px 34px; background: var(--deep); }
 .foot-in { display: flex; justify-content: space-between; gap: 30px; flex-wrap: wrap; align-items: flex-start; }
-.foot h4 { font-size: 1.5rem; text-transform: uppercase; letter-spacing: .1em; }
+.foot h4, .foot .foot-brand { font-size: 1.5rem; text-transform: uppercase; letter-spacing: .1em; }
+.foot .foot-brand { margin: 0 0 4px; font-family: var(--font-display); font-weight: 800; }
 .foot p { color: var(--dim-2); font-size: .78rem; max-width: 46ch; margin: 10px 0 0; }
 .foot-links { display: flex; gap: 34px; flex-wrap: wrap; }
 .foot-links div { display: grid; gap: 6px; }
@@ -275,7 +276,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; margin: 0; 
 .hist-item::before { content: ""; position: absolute; left: -5px; top: 8px; width: 9px; height: 9px; border-radius: 50%;
                      background: var(--brand); box-shadow: 0 0 0 4px color-mix(in srgb, var(--brand) 18%, transparent); }
 .hist-year { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .14em; color: var(--brand); }
-.hist-item h4 { font-size: 1.24rem; text-transform: uppercase; margin: 4px 0 6px; }
+.hist-item h4, .hist-item h3 { font-size: 1.24rem; text-transform: uppercase; margin: 4px 0 6px; }
 .hist-item p { margin: 0; color: var(--dim); font-size: .88rem; max-width: 60ch; }
 
 .split { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(26px, 5vw, 70px); align-items: start; }
@@ -283,14 +284,14 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 800; margin: 0; 
 .quote-block p { font-family: var(--font-display); font-size: clamp(1.35rem, 2.4vw, 1.9rem); line-height: 1.18; margin: 0; text-transform: uppercase; }
 
 .heritage { border: 1px solid var(--line); border-radius: 6px; padding: 22px; background: var(--panel); }
-.heritage h4 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 10px; }
+.heritage h4, .heritage h3 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 10px; }
 .heritage p { margin: 0; color: var(--dim); font-size: .9rem; }
 
 .next-team { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
 .next-team a { padding: 28px var(--pad); display: flex; flex-direction: column; gap: 6px; transition: background .2s; }
 .next-team a:hover { background: var(--panel); }
 .next-team a:last-child { text-align: right; align-items: flex-end; border-left: 1px solid var(--line); }
-.next-team h4 { font-size: 1.5rem; text-transform: uppercase; }
+.next-team h4, .next-team h3 { font-size: 1.5rem; text-transform: uppercase; }
 
 /* ---------------------------------------------------- variante: CLÁSICO */
 .t-clasico { background: var(--bg); }
@@ -1168,8 +1169,11 @@ table tbody tr:hover { background: rgba(255,255,255,.03); }
 
 .sess-grid { padding: 0 20px 16px; display: grid; gap: 1px; }
 .sess-row {
-  display: grid; grid-template-columns: 62px minmax(120px, 1fr) 78px 118px 92px;
-  align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--hover);
+  /* el marcado tiene cuatro columnas (código, nombre, día, hora); la quinta
+     de la rejilla estaba vacía y estiraba la fila hasta salirse de la tarjeta
+     en pantallas medianas */
+  display: grid; grid-template-columns: 52px minmax(0, 1fr) 62px 96px;
+  align-items: center; gap: 8px; padding: 9px 0; border-top: 1px solid var(--hover);
 }
 .sess-code {
   font-family: var(--font-mono); font-size: .58rem; letter-spacing: .12em; text-align: center;
@@ -1324,7 +1328,7 @@ table tbody tr:hover { background: rgba(255,255,255,.03); }
   /* --- menos aire entre bloques --- */
   hr.rule { margin: 0; }
   .next-team a { padding: 20px var(--pad); }
-  .next-team h4 { font-size: 1.2rem; }
+  .next-team h4, .next-team h3 { font-size: 1.2rem; }
 }
 
 /* calendario: fila limpia en móvil */
@@ -3067,3 +3071,32 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
    «P1 Apellido» queda en una pieza y la fila entera salta de línea si hace falta */
 .podium-mini { flex-wrap: wrap; gap: 2px 10px; }
 .podium-mini span { white-space: nowrap; }
+
+/* encabezado solo para lectores de pantalla: mantiene el orden h1→h2→h3
+   sin añadir ruido visual */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* contraste en tema claro: el naranja de marca (#ff5a1f) da 2,8:1 sobre el
+   papel y no llega al mínimo AA (4,5:1) para texto pequeño. Se usa un naranja
+   más oscuro solo para texto (rótulos y enlace de salto); los rellenos de
+   botón se quedan con el color de marca. */
+html[data-theme="light"] .eyebrow:not(.dim),
+html[data-theme="light"] .skip,
+html[data-theme="light"] .year-constr,
+html[data-theme="light"] .sec-num,
+html[data-theme="light"] .res-round { color: #b8431a; }
+
+/* tablet (761–1240 px): el menú iba en un carril de una sola línea y solo se
+   veían cinco o seis enlaces, con un degradado al final; Comparador e Histórico
+   quedaban escondidos detrás de un scroll que casi nadie descubre. Pasa a dos
+   filas: logo e iconos arriba, los ocho enlaces debajo, y se reparten solos. */
+@media (min-width: 761px) and (max-width: 1240px) {
+  .nav-in { flex-wrap: wrap; height: auto; padding-block: 9px; row-gap: 2px; }
+  .nav-links {
+    order: 3; flex: 1 0 100%; width: 100%; margin-left: 0;
+    overflow-x: visible; flex-wrap: wrap; justify-content: flex-start; gap: 2px 6px;
+  }
+  .nav-links.is-scrollable { mask-image: none; }
+  .nav-round { display: none; }
+}

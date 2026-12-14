@@ -17,6 +17,7 @@
 {% if site.champions %}
 <section class="sec" style="padding-top:0">
   <div class="wrap">
+    <h2 class="sr-only">Campeones de la temporada</h2>
     <div class="champs">
       {{ m.champion_card('drivers', site.champions.drivers, meta, root, site.season) }}
       {{ m.champion_card('constructors', site.champions.constructors, meta, root, site.season) }}
@@ -32,6 +33,9 @@
       <span class="src-note">{{ site.teams[0].points }} pts lidera {{ meta[site.teams[0].id].display }}</span>
     </div>
     {{ m.bars(site.teams, meta, root) }}
+    <p class="src-note" style="margin-top:16px">Los puntos de los pilotos que dejaron el equipo a mitad de
+       temporada siguen contando para la escudería, así que la suma de la tabla de pilotos en activo puede
+       ser algo menor que el total del equipo.</p>
   </div>
 </section>
 

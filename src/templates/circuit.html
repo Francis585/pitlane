@@ -57,7 +57,7 @@
       <aside>
         {% if schedule %}
         <div class="heritage" style="margin-top:14px">
-          <h4>Horarios del gran premio</h4>
+          <h3>Horarios del gran premio</h3>
           <div class="sess-grid" style="margin-top:10px">
             {% for ses in schedule %}
             <div class="sess-row {% if ses.code == 'RACE' %}sess-race{% endif %}">
@@ -72,7 +72,7 @@
         </div>
         {% endif %}
         <div class="heritage">
-          <h4>Datos del gran premio</h4>
+          <h3>Datos del gran premio</h3>
           <div class="mono" style="display:grid;gap:10px;color:var(--dim-2);margin-top:12px">
             <div style="display:flex;justify-content:space-between;gap:12px"><span>Gran premio</span><span style="color:var(--fg);text-align:right">{{ c.gp }}</span></div>
             <div style="display:flex;justify-content:space-between;gap:12px"><span>Circuito</span><span style="color:var(--fg);text-align:right">{{ c.name }}</span></div>
@@ -83,7 +83,7 @@
         </div>
         {% if site.next_race and site.next_race.round == c.round %}
         <div class="heritage" style="margin-top:14px;border-color:color-mix(in srgb, var(--brand) 50%, transparent)">
-          <h4>Cuenta atrás</h4>
+          <h3>Cuenta atrás</h3>
           <div class="countdown" id="countdown" data-date="{{ c.date }}" style="margin:12px 0 0">
             <div><b data-cd="d">--</b><span>días</span></div>
             <div><b data-cd="h">--</b><span>horas</span></div>

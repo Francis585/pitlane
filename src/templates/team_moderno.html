@@ -70,7 +70,7 @@ html:root{
       </div>
       <aside>
         <div class="heritage">
-          <h4>Lo que hay que saber</h4>
+          <h3>Lo que hay que saber</h3>
           <p>{{ tm.blurb }}</p>
           <hr class="rule" style="margin:18px 0">
           <div class="mono" style="display:grid;gap:9px;color:var(--dim-2)">
@@ -124,7 +124,7 @@ html:root{
 </section>
 
 <div class="next-team">
-  <a href="{{ root }}escuderias/{{ prev_team.slug }}.html"><span class="eyebrow dim">Anterior</span><h4>{{ meta[prev_team.id].display }}</h4></a>
-  <a href="{{ root }}escuderias/{{ next_team.slug }}.html"><span class="eyebrow dim">Siguiente</span><h4>{{ meta[next_team.id].display }}</h4></a>
+  <a href="{{ root }}escuderias/{{ prev_team.slug }}.html"><span class="eyebrow dim">Anterior</span><h3>{{ meta[prev_team.id].display }}</h3></a>
+  <a href="{{ root }}escuderias/{{ next_team.slug }}.html"><span class="eyebrow dim">Siguiente</span><h3>{{ meta[next_team.id].display }}</h3></a>
 </div>
 {% endblock %}
