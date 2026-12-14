@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es" data-autor="Francisco Hernández Martín" data-demo="Pitlane">
+<!-- Pitlane · demo original de Francisco Hernández Martín (Salamanca) · © 2026
+     Código, textos y diseño propios. Copia o réplica no autorizada.
+     Huella de esta página: 2004ccd1d315 -->
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos y método | Pitlane</title>
+<meta name="description" content="De dónde salen los datos de Pitlane: API pública de resultados, fotografías de Wikimedia Commons y titulares de medios especializados.">
+<meta name="theme-color" content="#07080a">
+<meta name="author" content="Francisco Hernández Martín">
+<meta name="copyright" content="© 2026 Francisco Hernández Martín. Demo propia; no autorizada su copia.">
+<link rel="author" href="https://github.com/Francis585">
+<meta property="og:title" content="Pitlane — Fórmula 1">
+<meta property="og:description" content="Datos, historia y actualidad de la Fórmula 1.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pitlane">
+<meta property="og:image" content="https://pitlane-ruddy.vercel.app/assets/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://pitlane-ruddy.vercel.app/metodologia">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Pitlane — titulares" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://flagcdn.com" crossorigin>
+<link rel="dns-prefetch" href="https://flagcdn.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<script src="assets/theme.js?v=e64e4414ee"></script>
+<link rel="stylesheet" href="assets/styles.css?v=e64e4414ee">
+<style>
+:root { --gp: #ff5a1f; --gp-2: #e8e8e8; }
+:root{--brand:#ff5a1f;}</style>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Pitlane","alternateName":"Pitlane F1",
+ "url":"https://pitlane-ruddy.vercel.app/","inLanguage":"es",
+ "description":"Datos, historia y actualidad de la F\u00f3rmula 1.",
+ "publisher":{"@type":"Organization","name":"Pitlane","url":"https://pitlane-ruddy.vercel.app/"}}
+</script>
+</head>
+<a class="skip" href="#main">Saltar al contenido</a>
+<body class=""
+      data-gp-start="" data-gp-end="">
+
+<nav class="nav" aria-label="Navegación principal">
+  <div class="wrap nav-in">
+    <a class="logo" href="/">
+      <svg class="logo-mark" width="26" height="18" viewBox="0 0 26 18" aria-hidden="true">
+        <g fill="currentColor">
+          <rect x="2" y="0" width="22" height="3.4" transform="skewX(-24)"/>
+          <rect x="2" y="7.3" width="15" height="3.4" transform="skewX(-24)"/>
+          <rect x="2" y="14.6" width="8" height="3.4" transform="skewX(-24)"/>
+        </g>
+      </svg>
+      Pit<b>lane</b>
+    </a>
+    <div class="nav-links">
+      <a data-i="01" href="escuderias/">Escuderías</a>
+      <a data-i="02" href="pilotos/">Pilotos</a>
+      <a data-i="03" href="circuitos/">Circuitos</a>
+      <a data-i="04" href="calendario">Calendario</a>
+      <a data-i="05" href="resultados/">Resultados</a>
+      <a data-i="06" href="clasificacion">Clasificación</a>
+      <a data-i="07" href="comparador">Comparador</a>
+      <a data-i="08" href="historico">Histórico</a>
+    </div>
+    <a class="icon-btn" href="buscador" aria-label="Buscar en el sitio" title="Buscar">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </a>
+    <button class="theme-toggle" type="button" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema">
+      <svg class="ic-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <svg class="ic-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <div class="nav-round">2026 · R23/23</div>
+  </div>
+</nav>
+
+
+<main id="main">
+<section class="sec">
+  <div class="wrap">
+    <div class="eyebrow">Transparencia</div>
+    <h1 style="font-size:clamp(2.4rem,6vw,4.4rem);text-transform:uppercase;margin:12px 0 14px">Datos y método</h1>
+    <p class="dim" style="max-width:64ch">Este sitio no es oficial. Es un proyecto independiente que ordena
+       información pública y la publica sin intermediarios. Todo lo que ves se genera automáticamente
+       desde estas fuentes.</p>
+
+    <h2 class="sr-only">Fuentes y proceso</h2>
+      <div class="split" style="margin-top:44px">
+      <div>
+        <div class="heritage" style="margin-bottom:14px">
+          <h3>Resultados y clasificaciones</h3>
+          <p>Calendario, clasificación de pilotos y constructores, resultados y podios llegan de la
+             <a href="https://api.jolpi.ca/ergast/" style="color:var(--brand)">Jolpica F1 API</a>, la
+             sucesora mantenida de la histórica API Ergast. Se descargan en cada compilación y se sirven
+             como datos estáticos, sin consultas en el navegador.</p>
+        </div>
+        <div class="heritage" style="margin-bottom:14px">
+          <h3>Fotografías</h3>
+          <p>Los retratos de los pilotos proceden de Wikimedia Commons a través de la API pública de
+             Wikipedia, con licencias libres y atribución en la ficha de cada piloto.</p>
+        </div>
+        <div class="heritage">
+          <h3>Titulares</h3>
+          <p>Las noticias se recogen de los canales RSS de The Race, Motorsport.com, Autosport,
+             Crash.net, ESPN F1, RaceFans y Motorsport Week. Solo se muestra titular, medio, fecha y
+             enlace: el texto siempre vive en la web del medio.</p>
+        </div>
+      </div>
+      <aside>
+        <div class="heritage">
+          <h3>Cómo se genera</h3>
+          <p>Cada despliegue ejecuta un pipeline en tres pasos: descarga de datos, generación de páginas
+             estáticas a partir de plantillas y publicación. No hay base de datos ni panel de
+             administración: si un dato está mal en la fuente, se corrige en la siguiente pasada.</p>
+          <hr class="rule" style="margin:16px 0">
+          <div class="mono" style="display:grid;gap:9px;color:var(--dim-2)">
+            <div style="display:flex;justify-content:space-between"><span>Páginas generadas</span><span style="color:var(--fg)">93</span></div>
+            <div style="display:flex;justify-content:space-between"><span>Temporada</span><span style="color:var(--fg)">2026</span></div>
+            <div style="display:flex;justify-content:space-between"><span>Última actualización</span><span style="color:var(--fg)">12 de diciembre de 2026</span></div>
+          </div>
+        </div>
+        <div class="heritage" style="margin-top:14px">
+          <h3>Aviso legal</h3>
+          <p>Pitlane no está afiliado a la FIA, a la Formula One Group ni a ninguna escudería. Las marcas
+             y denominaciones citadas pertenecen a sus titulares y se usan con finalidad informativa.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <p class="foot-brand">Pitlane</p>
+        <p>Proyecto independiente de datos y divulgación sobre la Fórmula 1. Sin relación con la FIA,
+           la FOM, ninguno de los equipos ni sus patrocinadores.</p>
+      </div>
+      <div class="foot-links">
+        <div>
+          <a href="escuderias/">Escuderías</a>
+          <a href="pilotos/">Pilotos</a>
+          <a href="calendario">Calendario</a>
+          <a href="clasificacion">Clasificación</a>
+          <a href="estadisticas">Estadísticas</a>
+        </div>
+        <div>
+          <a href="historico">Histórico</a>
+          <a href="noticias">Noticias</a>
+          <a href="metodologia">Datos y método</a>
+          <a href="sitemap.xml">Mapa del sitio</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>Temporada 2026 · datos actualizados el 12 de diciembre de 2026</span>
+      <span>Datos: Jolpica F1 API · Fotos: Wikimedia Commons · Titulares: Autosport · Crash.net · Motorsport.com · Motorsport.com ES · Mundo Deportivo</span>
+    </div>
+    <div class="foot-social">
+      <a class="foot-soc" href="https://www.linkedin.com/in/francisco-hern%C3%A1ndez-mart%C3%ADn"
+         target="_blank" rel="me noopener noreferrer" aria-label="Perfil de LinkedIn de Francisco Hernández">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H17.6v-5.35c0-1.28-.02-2.92-1.78-2.92-1.78 0-2.05 1.39-2.05 2.83V21H9z"/></svg>
+        LinkedIn
+      </a>
+      <a class="foot-soc" href="https://github.com/Francis585"
+         target="_blank" rel="me noopener noreferrer" aria-label="Perfil de GitHub de Francisco Hernández">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.2-3.2 4.4 4.4 0 0 1 .1-3.2s1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2a4.4 4.4 0 0 1 .1 3.2 4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+        GitHub
+      </a>
+    </div>
+    <div class="foot-legal">
+      © 2026 Francisco Hernández Martín · Demo propia. El código, los textos y el diseño son de su autor:
+      se permite enlazar y citar con atribución, no copiar ni presentar como propio.
+      <a href="licencia.txt">Licencia</a>
+    </div>
+<details class="attr">
+  <summary>Atribución de las imágenes (36)</summary>
+  <ul>
+        <li><span>Alexander Albon</span> · Yu Chu Chin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8626)_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Fernando Alonso</span> · United Autosports · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Alonso-68_(24710447098).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Andrea Kimi Antonelli</span> · Steffen Prößdorf · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026-08-23_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2026_STP_3010_(cropped2).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Arvid Lindblad</span> · Yu Chu Chin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Arvid_Lindblad_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk,_Melbourne_(028A7869)_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Oliver Bearman</span> · Liauzh · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Gabriel Bortoleto</span> · Yu Chu Chin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8581)_cropped.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Valtteri Bottas</span> · Yu Chu Chin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Valtteri_Bottas_at_the_2026_Adelaide_Motorsport_Festival_(028A7556).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Franco Colapinto</span> · Yu Chu Chin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8698)_cropped.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Pierre Gasly</span> · Morio · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Pierre_Gasly_2017_Malaysia.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Isack Hadjar</span> · Yu Chu Chin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_(028A8753)_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Lewis Hamilton</span> · Picture by Lauren Hurley / No 10 Downing Street · <a href="https://creativecommons.org/" target="_blank" rel="noopener license">OGL 3</a> · <a href="https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Nico Hülkenberg</span> · Marc Alvarado · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener license">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2019_Formula_One_tests_Barcelona,_Hulkenberg_(40287128313).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Liam Lawson</span> · Yu Chu Chin · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk,_Melbourne_(028A7795).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Charles Leclerc</span> · Gabriel Hutchinson · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Charles_Leclerc_at_the_2026_Cannes_Film_Festival_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Max Verstappen</span> · Steffen Prößdorf · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Lando Norris</span> · Original:  Steffen Prößdorf; Derivative work:  Mb2437 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_(cropped2).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Sergio Pérez</span> · XaviYuahanda · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Sergio_P%C3%A9rez_2019_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Oscar Piastri</span> · Liauzh · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Oscar_Piastri_(cropped)_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Rafael Camara</span> · KVYTICAL · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Rafael_C%C3%A2mara_in_2022.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>George Russell</span> · Raph_PH · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener license">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:KingsLeonSilverstne040724_(28_of_112)_(53838006028)_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Carlos Sainz</span> · LucaFazPhoto · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Carlos_Sainz_at_the_83rd_Venice_FILM_festival-9_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>Lance Stroll</span> · Liauzh · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_(cropped).jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Chinese GP - Mercedes - George Russell - Qualifying</span> · Liauzh · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_George_Russell_-_Qualifying.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Chinese GP - Racing Bulls - Arvid Lindblad - Qualifying</span> · Liauzh · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Racing_Bulls_-_Arvid_Lindblad_-_Qualifying.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Chinese GP - Williams - Alex Albon - Qualifying</span> · Liauzh · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Williams_-_Alex_Albon_-_Qualifying.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Chinese GP - Alpine - Pierre Gasly - Qualifying</span> · Liauzh · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Alpine_-_Pierre_Gasly_-_Qualifying.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Chinese GP - Audi - Nico Hulkenberg - Qualifying</span> · Liauzh · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Audi_-_Nico_Hulkenberg_-_Qualifying.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Chinese GP - Cadillac - Sergio Perez - FP1</span> · Liauzh · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Cadillac_-_Sergio_Perez_-_FP1.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Bahrain GP - Ferrari - Lewis Hamilton - Qualifying</span> · Liauzh · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Bahrain_GP_-_Ferrari_-_Lewis_Hamilton_-_Qualifying.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Bahrain GP - Haas - Esteban Ocon - Race</span> · Liauzh · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Bahrain_GP_-_Haas_-_Esteban_Ocon_-_Race.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Bahrain GP - Red Bull - Isack Hadjar - Race</span> · Liauzh · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Bahrain_GP_-_Red_Bull_-_Isack_Hadjar_-_Race.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Bahrain GP - McLaren - Oscar Piastri - FP1</span> · Liauzh · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Bahrain_GP_-_McLaren_-_Oscar_Piastri_-_FP1.jpg" target="_blank" rel="noopener">Commons</a></li>
+        <li><span>2026 Bahrain GP - Aston Martin - Fernando Alonso - FP2</span> · Liauzh · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:2026_Bahrain_GP_-_Aston_Martin_-_Fernando_Alonso_-_FP2.jpg" target="_blank" rel="noopener">Commons</a></li>
+  </ul>
+  <p class="attr-note">Fotografías de pilotos y coches: Wikimedia Commons, con su licencia original y enlace a la ficha de cada archivo. Los trazados y fotos de circuito proceden igualmente de Wikimedia Commons a través de las fichas de cada circuito en Wikipedia. Textos, datos, diseño y código son propios.</p>
+</details>  </div>
+</footer>
+
+<div class="fh-mark" role="note" aria-label="Contenido original de Francisco Hernández">
+  <span class="fh-mark-dot" aria-hidden="true"></span>
+  <b>© 2026 <span class="fh-long">Francisco Hernández</span><span class="fh-short">FH</span></b><i>Pitlane · demo</i>
+</div>
+
+<script src="assets/app.js?v=32be7b0486" defer></script>
+</body>
+</html>

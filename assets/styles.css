@@ -3082,7 +3082,6 @@ html[data-theme="light"] .foot-soc:hover { color: #111318; border-color: var(--b
    más oscuro solo para texto (rótulos y enlace de salto); los rellenos de
    botón se quedan con el color de marca. */
 html[data-theme="light"] .eyebrow:not(.dim),
-html[data-theme="light"] .skip,
 html[data-theme="light"] .year-constr,
 html[data-theme="light"] .sec-num,
 html[data-theme="light"] .res-round { color: #b8431a; }
@@ -3100,3 +3099,8 @@ html[data-theme="light"] .res-round { color: #b8431a; }
   .nav-links.is-scrollable { mask-image: none; }
   .nav-round { display: none; }
 }
+
+/* enlace de salto: fondo de marca con tinta casi negra (5,5:1) en los dos temas;
+   antes heredaba colores del tema y quedaba ilegible */
+.skip { background: #ff5a1f; color: #12140f; }
+.skip:focus { color: #12140f; }

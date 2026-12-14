@@ -139,7 +139,7 @@
 
 {% macro champion_card(kind, info, meta, root, season) %}
 {% set team = meta.get(info.team) if info.team else None %}
-<a class="champ" href="{{ root }}{% if kind == 'drivers' %}pilotos/{{ info.id }}.html{% else %}escuderias/{{ info.id }}.html{% endif %}"
+<a class="champ" href="{{ root }}{% if kind == 'drivers' %}pilotos/{{ info.id }}.html{% else %}escuderias/{{ info.slug or info.id }}.html{% endif %}"
    style="--c:{{ team.brand if team else 'var(--gp)' }}">
   <div class="champ-top">
     <span class="champ-kind">{% if kind == 'drivers' %}Mundial de pilotos{% else %}Mundial de constructores{% endif %}</span>

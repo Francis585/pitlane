@@ -707,7 +707,7 @@ def render_all(site: dict, asset_versions: dict, complete_meta: dict) -> int:
     for t in site["teams"]:
         tm = complete_meta.get(t["id"]) or {}
         search_rows.append({"t": tm.get("display", t["name"]), "s": tm.get("full", t["name"]) + " · escudería",
-                            "u": f"/escuderias/{t['id']}", "k": "escudería"})
+                            "u": f"/escuderias/{t.get('slug') or t['id']}", "k": "escudería"})
     for c in site["circuits"]:
         search_rows.append({"t": c["name"], "s": c.get("locality", "") + " · circuito",
                             "u": f"/circuitos/{c['id']}", "k": "circuito"})
@@ -1036,6 +1036,11 @@ def _main() -> None:
     # al quitar a los que no corren quedaban huecos (…15, 16, 18, 19, 22…).
     # Se renumera 1..N en orden de campeonato: la clasificación y las P de las
     # tarjetas de pilotos tienen que cuadrar y leerse seguidas.
+    _slug_of = {t["id"]: (t.get("slug") or t["id"]) for t in site["teams"]}
+    for _k in ("drivers", "constructors"):
+        _c = (site.get("champions") or {}).get(_k)
+        if _c:
+            _c["slug"] = _slug_of.get(_c.get("id") or _c.get("team") or "", _c.get("id") or "")
     site["drivers"].sort(key=lambda d: d["pos"])
     for _i, _d in enumerate(site["drivers"], 1):
         _d["pos"] = _i

@@ -3,12 +3,17 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  // Marca el enlace activo del menú por ruta.
-  const path = location.pathname.replace(/index\.html$/, "");
+  // Marca el enlace activo del menú según la ruta abierta.
+  const normPath = (u) => {
+    let t = u.replace('index.html', '').replace('.html', '');
+    while (t.length > 1 && t.endsWith('/')) t = t.slice(0, -1);
+    return t || '/';
+  };
+  const path = normPath(location.pathname);
   $$('.nav-links a').forEach((a) => {
-    const href = a.getAttribute('href').replace(/index\.html$/, "");
-    if (href !== "/" && path.startsWith(href)) a.setAttribute('aria-current', 'page');
-    else if (href === "/" && (path === "/" || path === "")) a.setAttribute('aria-current', 'page');
+    const href = normPath(new URL(a.getAttribute('href') || '/', location.href).pathname);
+    if (href === path) a.setAttribute('aria-current', 'page');
+    else if (path.startsWith(href) && href !== '/') a.setAttribute('aria-current', 'page');
   });
 
   // Cuenta atrás del próximo GP.
@@ -67,6 +72,8 @@
       document.documentElement.style.setProperty('--gp-2', '#e8e8e8');
     }
   }
+
+
 
   // El menú pasa de transparente a sólido al bajar.
   const nav = document.querySelector('.nav');
@@ -220,12 +227,19 @@
   // tema claro / oscuro
   const toggle = document.querySelector('.theme-toggle');
   if (toggle) {
+    // aria-pressed refleja si está en claro; se usa `toggle`, no `this`
+    // (dentro de una función flecha `this` no es el botón y lanzaba TypeError
+    // justo antes de guardar la preferencia en localStorage)
+    const syncPressed = () => toggle.setAttribute('aria-pressed',
+      document.documentElement.getAttribute('data-theme') === 'light' ? 'true' : 'false');
     toggle.addEventListener('click', () => {
       const root = document.documentElement;
       const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
       root.setAttribute('data-theme', next);
       try { localStorage.setItem('pitlane-theme', next); } catch (e) {}
+      syncPressed();
     });
+    syncPressed();
   }
   // ------- comparador de pilotos -------
   const cmpData = document.getElementById('cmp-data');
