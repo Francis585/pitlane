@@ -1,0 +1,534 @@
+[
+ {
+  "year": 1950,
+  "champion": "Nino Farina",
+  "last": "Farina",
+  "team": "Alfa Romeo",
+  "short": "Farina"
+ },
+ {
+  "year": 1951,
+  "champion": "Juan Fangio",
+  "last": "Fangio",
+  "team": "Alfa Romeo",
+  "short": "J. Fangio"
+ },
+ {
+  "year": 1952,
+  "champion": "Alberto Ascari",
+  "last": "Ascari",
+  "team": "Ferrari",
+  "short": "A. Ascari"
+ },
+ {
+  "year": 1953,
+  "champion": "Alberto Ascari",
+  "last": "Ascari",
+  "team": "Ferrari",
+  "short": "A. Ascari"
+ },
+ {
+  "year": 1954,
+  "champion": "Juan Fangio",
+  "last": "Fangio",
+  "team": "Maserati",
+  "short": "J. Fangio"
+ },
+ {
+  "year": 1955,
+  "champion": "Juan Fangio",
+  "last": "Fangio",
+  "team": "Mercedes",
+  "short": "J. Fangio"
+ },
+ {
+  "year": 1956,
+  "champion": "Juan Fangio",
+  "last": "Fangio",
+  "team": "Ferrari",
+  "short": "J. Fangio"
+ },
+ {
+  "year": 1957,
+  "champion": "Juan Fangio",
+  "last": "Fangio",
+  "team": "Maserati",
+  "short": "J. Fangio"
+ },
+ {
+  "year": 1958,
+  "champion": "Mike Hawthorn",
+  "last": "Hawthorn",
+  "team": "Ferrari",
+  "short": "Hawthorn"
+ },
+ {
+  "year": 1959,
+  "champion": "Jack Brabham",
+  "last": "Brabham",
+  "team": "Cooper-Climax",
+  "short": "J. Brabham"
+ },
+ {
+  "year": 1960,
+  "champion": "Jack Brabham",
+  "last": "Brabham",
+  "team": "Cooper-Climax",
+  "short": "J. Brabham"
+ },
+ {
+  "year": 1961,
+  "champion": "Phil Hill",
+  "last": "Hill",
+  "team": "Ferrari",
+  "short": "P. Hill"
+ },
+ {
+  "year": 1962,
+  "champion": "Graham Hill",
+  "last": "Hill",
+  "team": "BRM",
+  "short": "G. Hill"
+ },
+ {
+  "year": 1963,
+  "champion": "Jim Clark",
+  "last": "Clark",
+  "team": "Lotus-Climax",
+  "short": "J. Clark"
+ },
+ {
+  "year": 1964,
+  "champion": "John Surtees",
+  "last": "Surtees",
+  "team": "Ferrari",
+  "short": "Surtees"
+ },
+ {
+  "year": 1965,
+  "champion": "Jim Clark",
+  "last": "Clark",
+  "team": "Lotus-Climax",
+  "short": "J. Clark"
+ },
+ {
+  "year": 1966,
+  "champion": "Jack Brabham",
+  "last": "Brabham",
+  "team": "Brabham-Repco",
+  "short": "J. Brabham"
+ },
+ {
+  "year": 1967,
+  "champion": "Denny Hulme",
+  "last": "Hulme",
+  "team": "Brabham-Repco",
+  "short": "Hulme"
+ },
+ {
+  "year": 1968,
+  "champion": "Graham Hill",
+  "last": "Hill",
+  "team": "Lotus-Ford",
+  "short": "G. Hill"
+ },
+ {
+  "year": 1969,
+  "champion": "Jackie Stewart",
+  "last": "Stewart",
+  "team": "Matra-Ford",
+  "short": "J. Stewart"
+ },
+ {
+  "year": 1970,
+  "champion": "Jochen Rindt",
+  "last": "Rindt",
+  "team": "Team Lotus",
+  "short": "Rindt"
+ },
+ {
+  "year": 1971,
+  "champion": "Jackie Stewart",
+  "last": "Stewart",
+  "team": "Tyrrell",
+  "short": "J. Stewart"
+ },
+ {
+  "year": 1972,
+  "champion": "Emerson Fittipaldi",
+  "last": "Fittipaldi",
+  "team": "Team Lotus",
+  "short": "E. Fittipaldi"
+ },
+ {
+  "year": 1973,
+  "champion": "Jackie Stewart",
+  "last": "Stewart",
+  "team": "Tyrrell",
+  "short": "J. Stewart"
+ },
+ {
+  "year": 1974,
+  "champion": "Emerson Fittipaldi",
+  "last": "Fittipaldi",
+  "team": "McLaren",
+  "short": "E. Fittipaldi"
+ },
+ {
+  "year": 1975,
+  "champion": "Niki Lauda",
+  "last": "Lauda",
+  "team": "Ferrari",
+  "short": "N. Lauda"
+ },
+ {
+  "year": 1976,
+  "champion": "James Hunt",
+  "last": "Hunt",
+  "team": "McLaren",
+  "short": "Hunt"
+ },
+ {
+  "year": 1977,
+  "champion": "Niki Lauda",
+  "last": "Lauda",
+  "team": "Ferrari",
+  "short": "N. Lauda"
+ },
+ {
+  "year": 1978,
+  "champion": "Mario Andretti",
+  "last": "Andretti",
+  "team": "Team Lotus",
+  "short": "Andretti"
+ },
+ {
+  "year": 1979,
+  "champion": "Jody Scheckter",
+  "last": "Scheckter",
+  "team": "Ferrari",
+  "short": "Scheckter"
+ },
+ {
+  "year": 1980,
+  "champion": "Alan Jones",
+  "last": "Jones",
+  "team": "Williams",
+  "short": "Jones"
+ },
+ {
+  "year": 1981,
+  "champion": "Nelson Piquet",
+  "last": "Piquet",
+  "team": "Brabham",
+  "short": "N. Piquet"
+ },
+ {
+  "year": 1982,
+  "champion": "Keke Rosberg",
+  "last": "Rosberg",
+  "team": "Williams",
+  "short": "K. Rosberg"
+ },
+ {
+  "year": 1983,
+  "champion": "Nelson Piquet",
+  "last": "Piquet",
+  "team": "Brabham",
+  "short": "N. Piquet"
+ },
+ {
+  "year": 1984,
+  "champion": "Niki Lauda",
+  "last": "Lauda",
+  "team": "McLaren",
+  "short": "N. Lauda"
+ },
+ {
+  "year": 1985,
+  "champion": "Alain Prost",
+  "last": "Prost",
+  "team": "McLaren",
+  "short": "A. Prost"
+ },
+ {
+  "year": 1986,
+  "champion": "Alain Prost",
+  "last": "Prost",
+  "team": "McLaren",
+  "short": "A. Prost"
+ },
+ {
+  "year": 1987,
+  "champion": "Nelson Piquet",
+  "last": "Piquet",
+  "team": "Williams",
+  "short": "N. Piquet"
+ },
+ {
+  "year": 1988,
+  "champion": "Ayrton Senna",
+  "last": "Senna",
+  "team": "McLaren",
+  "short": "A. Senna"
+ },
+ {
+  "year": 1989,
+  "champion": "Alain Prost",
+  "last": "Prost",
+  "team": "McLaren",
+  "short": "A. Prost"
+ },
+ {
+  "year": 1990,
+  "champion": "Ayrton Senna",
+  "last": "Senna",
+  "team": "McLaren",
+  "short": "A. Senna"
+ },
+ {
+  "year": 1991,
+  "champion": "Ayrton Senna",
+  "last": "Senna",
+  "team": "McLaren",
+  "short": "A. Senna"
+ },
+ {
+  "year": 1992,
+  "champion": "Nigel Mansell",
+  "last": "Mansell",
+  "team": "Williams",
+  "short": "Mansell"
+ },
+ {
+  "year": 1993,
+  "champion": "Alain Prost",
+  "last": "Prost",
+  "team": "Williams",
+  "short": "A. Prost"
+ },
+ {
+  "year": 1994,
+  "champion": "Michael Schumacher",
+  "last": "Schumacher",
+  "team": "Benetton",
+  "short": "M. Schumacher"
+ },
+ {
+  "year": 1995,
+  "champion": "Michael Schumacher",
+  "last": "Schumacher",
+  "team": "Benetton",
+  "short": "M. Schumacher"
+ },
+ {
+  "year": 1996,
+  "champion": "Damon Hill",
+  "last": "Hill",
+  "team": "Williams",
+  "short": "D. Hill"
+ },
+ {
+  "year": 1997,
+  "champion": "Jacques Villeneuve",
+  "last": "Villeneuve",
+  "team": "Williams",
+  "short": "Villeneuve"
+ },
+ {
+  "year": 1998,
+  "champion": "Mika Häkkinen",
+  "last": "Häkkinen",
+  "team": "McLaren",
+  "short": "M. Häkkinen"
+ },
+ {
+  "year": 1999,
+  "champion": "Mika Häkkinen",
+  "last": "Häkkinen",
+  "team": "McLaren",
+  "short": "M. Häkkinen"
+ },
+ {
+  "year": 2000,
+  "champion": "Michael Schumacher",
+  "last": "Schumacher",
+  "team": "Ferrari",
+  "short": "M. Schumacher"
+ },
+ {
+  "year": 2001,
+  "champion": "Michael Schumacher",
+  "last": "Schumacher",
+  "team": "Ferrari",
+  "short": "M. Schumacher"
+ },
+ {
+  "year": 2002,
+  "champion": "Michael Schumacher",
+  "last": "Schumacher",
+  "team": "Ferrari",
+  "short": "M. Schumacher"
+ },
+ {
+  "year": 2003,
+  "champion": "Michael Schumacher",
+  "last": "Schumacher",
+  "team": "Ferrari",
+  "short": "M. Schumacher"
+ },
+ {
+  "year": 2004,
+  "champion": "Michael Schumacher",
+  "last": "Schumacher",
+  "team": "Ferrari",
+  "short": "M. Schumacher"
+ },
+ {
+  "year": 2005,
+  "champion": "Fernando Alonso",
+  "last": "Alonso",
+  "team": "Renault",
+  "short": "F. Alonso"
+ },
+ {
+  "year": 2006,
+  "champion": "Fernando Alonso",
+  "last": "Alonso",
+  "team": "Renault",
+  "short": "F. Alonso"
+ },
+ {
+  "year": 2007,
+  "champion": "Kimi Räikkönen",
+  "last": "Räikkönen",
+  "team": "Ferrari",
+  "short": "Räikkönen"
+ },
+ {
+  "year": 2008,
+  "champion": "Lewis Hamilton",
+  "last": "Hamilton",
+  "team": "McLaren",
+  "short": "L. Hamilton"
+ },
+ {
+  "year": 2009,
+  "champion": "Jenson Button",
+  "last": "Button",
+  "team": "Brawn",
+  "short": "Button"
+ },
+ {
+  "year": 2010,
+  "champion": "Sebastian Vettel",
+  "last": "Vettel",
+  "team": "Red Bull",
+  "short": "S. Vettel"
+ },
+ {
+  "year": 2011,
+  "champion": "Sebastian Vettel",
+  "last": "Vettel",
+  "team": "Red Bull",
+  "short": "S. Vettel"
+ },
+ {
+  "year": 2012,
+  "champion": "Sebastian Vettel",
+  "last": "Vettel",
+  "team": "Red Bull",
+  "short": "S. Vettel"
+ },
+ {
+  "year": 2013,
+  "champion": "Sebastian Vettel",
+  "last": "Vettel",
+  "team": "Red Bull",
+  "short": "S. Vettel"
+ },
+ {
+  "year": 2014,
+  "champion": "Lewis Hamilton",
+  "last": "Hamilton",
+  "team": "Mercedes",
+  "short": "L. Hamilton"
+ },
+ {
+  "year": 2015,
+  "champion": "Lewis Hamilton",
+  "last": "Hamilton",
+  "team": "Mercedes",
+  "short": "L. Hamilton"
+ },
+ {
+  "year": 2016,
+  "champion": "Nico Rosberg",
+  "last": "Rosberg",
+  "team": "Mercedes",
+  "short": "N. Rosberg"
+ },
+ {
+  "year": 2017,
+  "champion": "Lewis Hamilton",
+  "last": "Hamilton",
+  "team": "Mercedes",
+  "short": "L. Hamilton"
+ },
+ {
+  "year": 2018,
+  "champion": "Lewis Hamilton",
+  "last": "Hamilton",
+  "team": "Mercedes",
+  "short": "L. Hamilton"
+ },
+ {
+  "year": 2019,
+  "champion": "Lewis Hamilton",
+  "last": "Hamilton",
+  "team": "Mercedes",
+  "short": "L. Hamilton"
+ },
+ {
+  "year": 2020,
+  "champion": "Lewis Hamilton",
+  "last": "Hamilton",
+  "team": "Mercedes",
+  "short": "L. Hamilton"
+ },
+ {
+  "year": 2021,
+  "champion": "Max Verstappen",
+  "last": "Verstappen",
+  "team": "Red Bull",
+  "short": "M. Verstappen"
+ },
+ {
+  "year": 2022,
+  "champion": "Max Verstappen",
+  "last": "Verstappen",
+  "team": "Red Bull",
+  "short": "M. Verstappen"
+ },
+ {
+  "year": 2023,
+  "champion": "Max Verstappen",
+  "last": "Verstappen",
+  "team": "Red Bull",
+  "short": "M. Verstappen"
+ },
+ {
+  "year": 2024,
+  "champion": "Max Verstappen",
+  "last": "Verstappen",
+  "team": "Red Bull",
+  "short": "M. Verstappen"
+ },
+ {
+  "year": 2025,
+  "champion": "Lando Norris",
+  "last": "Norris",
+  "team": "McLaren",
+  "short": "Norris"
+ }
+]

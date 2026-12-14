@@ -341,7 +341,13 @@ def flag_tag(code: str, cls: str = "flag-img", w: int = 20, h: int = 15) -> str:
 
 
 def load_site() -> dict:
-    return json.loads((SRC / "data" / "site.json").read_text(encoding="utf-8"))
+    site = json.loads((SRC / "data" / "site.json").read_text(encoding="utf-8"))
+    # palmarés histórico 1950-2025 (fichero fijo: los campeones del pasado no cambian;
+    # el del año en curso sale de site["history"])
+    pal = SRC / "data" / "palmares.json"
+    if pal.exists():
+        site["palmares"] = json.loads(pal.read_text(encoding="utf-8"))
+    return site
 
 
 def _xml(text: str) -> str:
