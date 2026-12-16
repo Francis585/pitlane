@@ -2225,7 +2225,7 @@
    "country_es": "Singapur",
    "flag": "🇸🇬",
    "wiki": "Marina_Bay_Street_Circuit",
-   "photo": null,
+   "photo": "assets/circuits/marina_bay.jpg",
    "about": "Marina Bay Street Circuit, en Marina Bay (Singapur). Ha acogido 17 ediciones del mundial desde 2008, con 9 ganadores distintos. El equipo más laureado es Red Bull, con 5 victorias. El piloto con más triunfos es Sebastian Vettel (5). El trazado mide 4.940 km y la carrera se disputa a 62 vueltas.",
    "round": 17,
    "gp": "GP de Singapur",
@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2026-12-16T01:05:27+00:00",
+ "generated": "2026-12-16T08:21:19+00:00",
  "round": 23,
  "total_races": 23,
  "rounds_done": 23,
@@ -21044,7 +21044,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/03/09/69aec06ba009c.r_d.1252-998-0.jpeg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 4 h",
+     "age": "hace 11 h",
      "ts": 1797366325.0,
      "teams": [
       "ferrari",
@@ -21061,7 +21061,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 9 h",
+     "age": "hace 16 h",
      "ts": 1797348279.0,
      "teams": [
       "ferrari",
@@ -21078,7 +21078,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 10 h",
+     "age": "hace 18 h",
      "ts": 1797344106.0,
      "teams": [
       "mercedes"
@@ -21094,7 +21094,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6n7AVOR0/s6/frederic-vasseur-ferrari-lewis.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 12 h",
+     "age": "hace 19 h",
      "ts": 1797338498.0,
      "teams": [
       "ferrari",
@@ -21111,7 +21111,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 14 h",
+     "age": "hace 21 h",
      "ts": 1797332201.0,
      "teams": [
       "mercedes"
@@ -21191,7 +21191,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/03/09/69aec06ba009c.r_d.1252-998-0.jpeg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 4 h",
+     "age": "hace 11 h",
      "ts": 1797366325.0,
      "teams": [
       "ferrari",
@@ -21208,7 +21208,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 5 h",
+     "age": "hace 12 h",
      "ts": 1797364586.0,
      "teams": [
       "ferrari",
@@ -21225,7 +21225,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 9 h",
+     "age": "hace 16 h",
      "ts": 1797348279.0,
      "teams": [
       "ferrari",
@@ -21242,7 +21242,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6n7AVOR0/s6/frederic-vasseur-ferrari-lewis.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 12 h",
+     "age": "hace 19 h",
      "ts": 1797338498.0,
      "teams": [
       "ferrari",
@@ -21259,7 +21259,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/15/6b20f2416de57.jpeg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 15 h",
+     "age": "hace 22 h",
      "ts": 1797326899.0,
      "teams": [
       "ferrari"
@@ -21339,7 +21339,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/04/09/69d75e319a768.jpeg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 6 h",
+     "age": "hace 14 h",
      "ts": 1797357535.0,
      "teams": [
       "red_bull",
@@ -21356,7 +21356,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0qgK4EOY/s6/gianpiero-lambiase.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 8 h",
+     "age": "hace 15 h",
      "ts": 1797352159.0,
      "teams": [
       "red_bull",
@@ -21373,7 +21373,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/G0o4qv72/s6/red-bull-teamchef-lambiase-waere-ohnehin-nicht-renningenieur-geblieben-26121409.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 15 h",
+     "age": "hace 23 h",
      "ts": 1797325565.0,
      "teams": [
       "red_bull",
@@ -21390,7 +21390,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2jX3EWp6/s6/podium-third-place-niki-lauda-.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 16 h",
+     "age": "hace 1 d",
      "ts": 1797321512.0,
      "teams": [
       "red_bull"
@@ -21422,7 +21422,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjdAKY/s6/max-verstappen-red-bull-racing-3.jpg",
      "date": "2026-12-14",
      "date_human": "14 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797235487.0,
      "teams": [
       "red_bull"
@@ -21485,7 +21485,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8wJ46/s6/oscar-piastri-mclaren-andrea-s-3.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 5 h",
+     "age": "hace 12 h",
      "ts": 1797362992.0,
      "teams": [
       "mclaren"
@@ -21501,7 +21501,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/04/09/69d75e319a768.jpeg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 6 h",
+     "age": "hace 14 h",
      "ts": 1797357535.0,
      "teams": [
       "red_bull",
@@ -21518,7 +21518,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0qgK4EOY/s6/gianpiero-lambiase.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 8 h",
+     "age": "hace 15 h",
      "ts": 1797352159.0,
      "teams": [
       "red_bull",
@@ -21535,7 +21535,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mxV6/s6/lando-norris-mclaren-2.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 8 h",
+     "age": "hace 16 h",
      "ts": 1797351036.0,
      "teams": [
       "mclaren"
@@ -21551,7 +21551,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/G0o4qv72/s6/red-bull-teamchef-lambiase-waere-ohnehin-nicht-renningenieur-geblieben-26121409.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 15 h",
+     "age": "hace 23 h",
      "ts": 1797325565.0,
      "teams": [
       "red_bull",
@@ -21568,7 +21568,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6zQBdMkY/s6/formula-1-jerez-december-testi-2.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 17 h",
+     "age": "hace 1 d",
      "ts": 1797319084.0,
      "teams": [
       "mclaren",
@@ -21665,7 +21665,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/09/6b19bda9667b0.jpeg",
      "date": "2026-12-10",
      "date_human": "10 dic",
-     "age": "hace 5 d",
+     "age": "hace 6 d",
      "ts": 1796886000.0,
      "teams": [
       "red_bull",
@@ -21799,7 +21799,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 9 h",
+     "age": "hace 16 h",
      "ts": 1797348279.0,
      "teams": [
       "ferrari",
@@ -21816,7 +21816,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 10 h",
+     "age": "hace 18 h",
      "ts": 1797344106.0,
      "teams": [
       "mercedes"
@@ -21983,7 +21983,7 @@
      "image": null,
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 13 h",
+     "age": "hace 20 h",
      "ts": 1797335438.0,
      "teams": [
       "mercedes",
@@ -22097,7 +22097,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YMXbjN32/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 7 h",
+     "age": "hace 14 h",
      "ts": 1797356607.0,
      "teams": [
       "williams"
@@ -22237,6 +22237,22 @@
    ],
    "news": [
     {
+     "title": "Alonso: \"Para mí, eso es lo fascinante. No te puedes acostumbrar nunca a nada\"",
+     "url": "https://www.mundodeportivo.com/motor/rally-dakar/20261216/1004263556/fernando-alonso-mi-fascinante-ritmo-tienes-llevar-tantas-horas-cambiante-no-te-puedes-acostumbrar-nunca-tienes-adaptabilidad-diferente-acostumbrado-me-fascina.html",
+     "desc": "El enorme reto al que se enfrenta Fernando Alonso el próximo enero en su regreso al Dakar es enorme. Siete años más tarde, vuelve a la carrera más dura del mundo, a una disciplina completamente distinta a la F1 y a las carreras en",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6afefdabd9a84.r_d.929-166-0.jpeg",
+     "date": "2026-12-16",
+     "date_human": "16 dic",
+     "age": "hace 1 h",
+     "ts": 1797403800.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "Fotos: el primer test de Alonso con McLaren F1, en Jerez",
      "url": "https://es.motorsport.com/f1/news/primer-test-alonso-mclaren-f1/4313905/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Galería del primer test de Alonso con McLaren en 2006 (Si no puedes ver las imágenes, pulsa en 'Versión completa' al final del artículo) Fernando Alonso logró sus dos mundiales con Renault, pero es indudable su vínculo con McLaren",
@@ -22245,7 +22261,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6zQBdMkY/s6/formula-1-jerez-december-testi-2.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 17 h",
+     "age": "hace 1 d",
      "ts": 1797319084.0,
      "teams": [
       "mclaren",
@@ -22278,7 +22294,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/14/6b1f8ea8a8c69.jpeg",
      "date": "2026-12-14",
      "date_human": "14 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797234975.0,
      "teams": [
       "aston_martin"
@@ -22294,7 +22310,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b1589815415b.r_d.1500-1000-0.jpeg",
      "date": "2026-12-14",
      "date_human": "14 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797231600.0,
      "teams": [
       "ferrari",
@@ -22314,23 +22330,6 @@
      "age": "hace 2 d",
      "ts": 1797188988.0,
      "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Cómo Verstappen y Alonso en Daytona y el Dakar recuperan una antigua tradición de la F1",
-     "url": "https://es.motorsport.com/f1/news/verstappen-alonso-daytona-dakar-atigua-tradicion/10882587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Personalmente, solo he visitado una vez el Daytona International Speedway. Fue una tarde de lunes especialmente calurosa de mayo, hace cuatro años. Como era de esperar, no había mucha actividad, pero simplemente quería ver ese lug",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2y7Qan96/s6/max-verstappen-verstappen-raci.jpg",
-     "date": "2026-12-13",
-     "date_human": "13 dic",
-     "age": "hace 2 d",
-     "ts": 1797180232.0,
-     "teams": [
-      "red_bull",
       "aston_martin"
      ],
      "own": true
@@ -22380,10 +22379,27 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 5 h",
+     "age": "hace 12 h",
      "ts": 1797364586.0,
      "teams": [
       "ferrari",
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Cadillac F1 overhaul continues as  Hynes and Symonds leave",
+     "url": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "desc": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business ",
+     "source": "Autosport",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
+     "date": "2026-12-16",
+     "date_human": "16 dic",
+     "age": "hace 1 h",
+     "ts": 1797408790.0,
+     "teams": [
+      "mercedes",
       "cadillac"
      ],
      "own": true
@@ -22397,7 +22413,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 5 h",
+     "age": "hace 12 h",
      "ts": 1797363971.0,
      "teams": [
       "mercedes",
@@ -22449,23 +22465,6 @@
      "age": "hace 5 d",
      "ts": 1796907602.0,
      "teams": [
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
-     "url": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "TWG Global's rumoured stale of a stake in the Cadillac F1 Team is continuing to ruffle feathers in the paddock. One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a stance whi",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/24QeoZXY/s6/lando-norris-mclaren-valtteri--2.jpg",
-     "date": "2026-12-06",
-     "date_human": "6 dic",
-     "age": "hace 9 d",
-     "ts": 1796547488.0,
-     "teams": [
-      "mercedes",
       "cadillac"
      ],
      "own": true
@@ -23127,6 +23126,21 @@
  ],
  "news": [
   {
+   "title": "Alonso: \"Para mí, eso es lo fascinante. No te puedes acostumbrar nunca a nada\"",
+   "url": "https://www.mundodeportivo.com/motor/rally-dakar/20261216/1004263556/fernando-alonso-mi-fascinante-ritmo-tienes-llevar-tantas-horas-cambiante-no-te-puedes-acostumbrar-nunca-tienes-adaptabilidad-diferente-acostumbrado-me-fascina.html",
+   "desc": "El enorme reto al que se enfrenta Fernando Alonso el próximo enero en su regreso al Dakar es enorme. Siete años más tarde, vuelve a la carrera más dura del mundo, a una disciplina completamente distinta a la F1 y a las carreras en",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6afefdabd9a84.r_d.929-166-0.jpeg",
+   "date": "2026-12-16",
+   "date_human": "16 dic",
+   "age": "hace 1 h",
+   "ts": 1797403800.0,
+   "teams": [
+    "aston_martin"
+   ]
+  },
+  {
    "title": "Mensaje de Hamilton y Leclerc tras la dimisión de Vasseur en Ferrari: \"Siempre has creído en mí y has sido un mentor para mí\"",
    "url": "https://www.mundodeportivo.com/motor/f1/20261215/1004263538/mensaje-hamilton-leclerc-dimision-vasseur-ferrari-siempre-has-creido-mi-has-sido-mentor-mi.html",
    "desc": "Lewis Hamilton , y horas después, Charles Leclerc , le dedicaron unas palabras a Frédéric Vasseur en sus redes sociales un día después del anuncio de Ferrari de la dimisión del que ha sido su Team Principal desde enero de 2023 has",
@@ -23135,7 +23149,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/03/09/69aec06ba009c.r_d.1252-998-0.jpeg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 4 h",
+   "age": "hace 11 h",
    "ts": 1797366325.0,
    "teams": [
     "ferrari",
@@ -23151,7 +23165,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 5 h",
+   "age": "hace 12 h",
    "ts": 1797364586.0,
    "teams": [
     "ferrari",
@@ -23167,7 +23181,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8wJ46/s6/oscar-piastri-mclaren-andrea-s-3.jpg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 5 h",
+   "age": "hace 12 h",
    "ts": 1797362992.0,
    "teams": [
     "mclaren"
@@ -23182,7 +23196,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/04/09/69d75e319a768.jpeg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 6 h",
+   "age": "hace 14 h",
    "ts": 1797357535.0,
    "teams": [
     "red_bull",
@@ -23198,7 +23212,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/YMXbjN32/s6/carlos-sainz-williams.jpg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 7 h",
+   "age": "hace 14 h",
    "ts": 1797356607.0,
    "teams": [
     "williams"
@@ -23213,7 +23227,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/05/08/69fd957b2a4e4.r_d.1289-910-0.jpeg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 8 h",
+   "age": "hace 15 h",
    "ts": 1797352214.0,
    "teams": []
   },
@@ -23226,7 +23240,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0qgK4EOY/s6/gianpiero-lambiase.jpg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 8 h",
+   "age": "hace 15 h",
    "ts": 1797352159.0,
    "teams": [
     "red_bull",
@@ -23242,7 +23256,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0Zq8mxV6/s6/lando-norris-mclaren-2.jpg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 8 h",
+   "age": "hace 16 h",
    "ts": 1797351036.0,
    "teams": [
     "mclaren"
@@ -23257,25 +23271,41 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/15/6b20f2416de57.jpeg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 15 h",
+   "age": "hace 22 h",
    "ts": 1797326899.0,
    "teams": [
     "ferrari"
    ]
   },
   {
-   "title": "Sainz y el enemigo en casa: \"Prefiero que nos enfrentemos con las mismas armas\"",
-   "url": "https://www.mundodeportivo.com/motor/rally-dakar/20261214/1004263060/carlos-sainz-enemigo-casa-prefiero-enfrentemos-armas-conozco-no-unicos.html",
-   "desc": "Carlos Sainz tendrá, como se suele decir de forma coloquial, al 'enemigo' en casa. Y es que su eterno rival, con el que ha mantenido múltiples luchas durante tantos años en el Dakar, volverá a compartir equipo con el madrileño. Ha",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fdb8cf23e1.r_d.1765-456-0.jpeg",
-   "date": "2026-12-14",
-   "date_human": "14 dic",
-   "age": "hace 1 d",
-   "ts": 1797272483.0,
+   "title": "Cadillac F1 overhaul continues as  Hynes and Symonds leave",
+   "url": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business ",
+   "source": "Autosport",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
+   "date": "2026-12-16",
+   "date_human": "16 dic",
+   "age": "hace 1 h",
+   "ts": 1797408790.0,
    "teams": [
-    "williams"
+    "mercedes",
+    "cadillac"
+   ]
+  },
+  {
+   "title": "Piastri takes a step backwards as Norris is McLaren’s only race-winner in 2026 | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/",
+   "desc": "Oscar Piastri pushed Lando Norris harder and harder over their first three seasons as team mates but his progress reversed as he struggled with McLaren's 2026 car.",
+   "source": "RaceFans",
+   "lang": "en",
+   "image": null,
+   "date": "2026-12-16",
+   "date_human": "16 dic",
+   "age": "hace 1 h",
+   "ts": 1797405343.0,
+   "teams": [
+    "mclaren"
    ]
   },
   {
@@ -23287,7 +23317,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg",
    "date": "2026-12-16",
    "date_human": "16 dic",
-   "age": "hace 1 h",
+   "age": "hace 7 h",
    "ts": 1797381618.0,
    "teams": [
     "ferrari",
@@ -23303,7 +23333,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg",
    "date": "2026-12-16",
    "date_human": "16 dic",
-   "age": "hace 1 h",
+   "age": "hace 7 h",
    "ts": 1797381016.0,
    "teams": [
     "ferrari",
@@ -23319,7 +23349,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/27NojvR0/s6/charles-leclerc-ferrari-lewis--2.jpg",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 7 h",
+   "age": "hace 15 h",
    "ts": 1797353968.0,
    "teams": [
     "ferrari",
@@ -23335,42 +23365,10 @@
    "image": "https://www.crash.net/sites/default/files/2026-09/xpb_1428728_hires.jpg?width=1200",
    "date": "2026-12-15",
    "date_human": "15 dic",
-   "age": "hace 8 h",
+   "age": "hace 15 h",
    "ts": 1797353838.0,
    "teams": [
     "ferrari"
-   ]
-  },
-  {
-   "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
-   "url": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi fina",
-   "source": "Autosport",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-   "date": "2026-12-15",
-   "date_human": "15 dic",
-   "age": "hace 8 h",
-   "ts": 1797352939.0,
-   "teams": [
-    "red_bull",
-    "mclaren"
-   ]
-  },
-  {
-   "title": "McLaren reveals start date for Gianpiero Lambiase as Red Bull reshapes racing structure",
-   "url": "https://www.crash.net/f1/news/1112406/1/mclaren-reveals-start-date-gianpiero-lambiase-red-bull-reshapes-racing-structure",
-   "desc": "McLaren has revealed when Gianpiero Lambiase will join the team, as Red Bull reshapes its racing structure.",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1431348_hires.jpg?width=1200",
-   "date": "2026-12-15",
-   "date_human": "15 dic",
-   "age": "hace 8 h",
-   "ts": 1797351798.0,
-   "teams": [
-    "red_bull",
-    "mclaren"
    ]
   }
  ],
