@@ -739,19 +739,71 @@ def render_all(site: dict, asset_versions: dict, complete_meta: dict) -> int:
 
 
 def make_og_cards(site: dict, meta: dict) -> dict:
-    """Genera una imagen de compartir por escudería (y una general) al vuelo."""
+    """Genera la imagen de compartir: portada con foto de temporada y ficha por escudería."""
     from PIL import Image, ImageDraw, ImageFont
+    import textwrap
     out = OUT / "assets" / "og"
     out.mkdir(parents=True, exist_ok=True)
     try:
+        huge = ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 92)
         bold = ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 96)
         small = ImageFont.truetype("C:/Windows/Fonts/arial.ttf", 34)
+        text32 = ImageFont.truetype("C:/Windows/Fonts/arial.ttf", 32)
         tiny = ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 24)
     except Exception:
-        bold = small = tiny = ImageFont.load_default()
+        huge = bold = small = text32 = tiny = ImageFont.load_default()
+
+    W, H = 1200, 630
+
+    def home_card(path, headline, year, subtitle, colour, footer):
+        """Portada: foto de un coche de la temporada, oscurecida con un velo a la izquierda."""
+        photo = None
+        for cand in [out.parent / "teams" / f"{t['id']}-car.webp"
+                     for t in sorted(site["teams"], key=lambda x: x["pos"])]:
+            if cand.exists():
+                photo = cand
+                break
+        if photo is None:
+            photo = next(iter(sorted((out.parent / "teams").glob("*-car.webp"))), None)
+        img = None
+        if photo is not None and photo.exists():
+            try:
+                base = Image.open(photo).convert("RGB")
+                r = max(W / base.width, H / base.height)
+                base = base.resize((round(base.width * r), round(base.height * r)), Image.LANCZOS)
+                x, y = (base.width - W) // 2, (base.height - H) // 2
+                img = base.crop((x, y, x + W, y + H))
+                img = Image.blend(img, Image.new("RGB", (W, H), (7, 8, 10)), 0.28)
+                veil = Image.new("L", (W, H), 0)
+                dv = ImageDraw.Draw(veil)
+                for i in range(W):  # degradado del borde izquierdo al centro
+                    t = min(1.0, i / (W * 0.70))
+                    dv.line([(i, 0), (i, H)], fill=int(245 * (1 - t) ** 1.25))
+                img = Image.composite(Image.new("RGB", (W, H), (7, 8, 10)), img, veil)
+            except Exception:
+                img = None
+        if img is None:  # sin foto: la tarjeta de siempre
+            img = Image.new("RGB", (W, H), (7, 8, 10))
+            d0 = ImageDraw.Draw(img)
+            for i in range(H):
+                d0.line([(0, i), (W, i)], fill=(int(9 + 18 * (1 - i / H)), int(10 + 14 * (1 - i / H)),
+                                              int(12 + 26 * (1 - i / H))))
+            for x in range(-300, W + 300, 54):
+                d0.line([(x, 0), (x - 220, H)], fill=(19, 21, 28), width=3)
+        d = ImageDraw.Draw(img)
+        d.rectangle([0, 0, 12, H], fill=colour)
+        d.rectangle([0, H - 9, W, H], fill=colour)
+        d.text((72, 66), "PITLANE", font=tiny, fill=(255, 255, 255))
+        d.text((70, 196), headline, font=huge, fill=(244, 246, 249))
+        d.text((70, 288), str(year), font=huge, fill=colour)
+        y = 392
+        for line in textwrap.wrap(subtitle, 42)[:2]:
+            d.text((72, y), line, font=text32, fill=(214, 220, 227))
+            y += 42
+        d.text((72, H - 68), footer, font=tiny, fill=(170, 176, 186))
+        img.save(out / path, "PNG", optimize=True)
 
     def card(path, title, subtitle, colour, extra=""):
-        W, H = 1200, 630
         img = Image.new("RGB", (W, H), (7, 8, 10))
         d = ImageDraw.Draw(img)
         for i in range(H):  # degradado vertical
@@ -761,7 +813,6 @@ def make_og_cards(site: dict, meta: dict) -> dict:
             d.line([(x, 0), (x - 220, H)], fill=(19, 21, 28), width=3)
         d.rectangle([0, 0, 10, H], fill=colour)
         d.rectangle([0, H - 8, W, H], fill=colour)
-        import textwrap
         d.text((64, 150), title.upper()[:18], font=bold, fill=(244, 246, 249))
         y = 300
         for line in textwrap.wrap(subtitle, 46)[:2]:
@@ -775,8 +826,9 @@ def make_og_cards(site: dict, meta: dict) -> dict:
         img.save(out / path, "PNG", optimize=True)
 
     cards = {}
-    card("home.png", "Pitlane", f"F1 {site['season']}: once escuderías, pilotos y circuitos",
-         (255, 90, 31), f"Ronda {site['round']} de {site['total_races']}")
+    home_card("home.png", "FÓRMULA 1", site["season"],
+              "Escuderías, pilotos, circuitos, resultados y clasificación",
+              (255, 90, 31), "pitlane-ruddy.vercel.app")
     cards["home"] = "/assets/og/home.png"
     for t in site["teams"]:
         m = meta[t["id"]]
