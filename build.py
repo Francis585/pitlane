@@ -586,7 +586,9 @@ def render_all(site: dict, asset_versions: dict, complete_meta: dict) -> int:
             hero_slides=hero_slides, gallery=gallery,
             next_circuit=next_circuit, upcoming_circuits=upcoming_circuits,
             site_title="Pitlane — Fórmula 1",
-            site_desc="Datos, historia y actualidad de la Fórmula 1.",
+            site_desc=(f"Datos, historia y actualidad de la Fórmula 1 {site['season']}: "
+                       f"las {len(site['teams'])} escuderías, {len(site['drivers'])} pilotos, "
+                       "el calendario completo y la clasificación actualizada."),
             current="/" + rel.replace("index.html", "").replace(".html", ""),
             generated_human=generated, news_sources=sources,
             fingerprint=__import__("hashlib").sha1(
@@ -826,10 +828,13 @@ def make_og_cards(site: dict, meta: dict) -> dict:
         img.save(out / path, "PNG", optimize=True)
 
     cards = {}
-    home_card("home.png", "FÓRMULA 1", site["season"],
+    # El nombre lleva versión a propósito: LinkedIn guarda en su CDN (media.licdn.com)
+    # los bytes de la imagen por URL, así que cambiar el contenido de home.png no
+    # actualizaba la vista previa. Al cambiar el diseño de la tarjeta, sube el número.
+    home_card("home-v2.png", "FÓRMULA 1", site["season"],
               "Escuderías, pilotos, circuitos, resultados y clasificación",
               (255, 90, 31), "pitlane-ruddy.vercel.app")
-    cards["home"] = "/assets/og/home.png"
+    cards["home"] = "/assets/og/home-v2.png"
     for t in site["teams"]:
         m = meta[t["id"]]
         hexc = m["brand"].lstrip("#")
