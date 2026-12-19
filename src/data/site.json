@@ -2225,7 +2225,7 @@
    "country_es": "Singapur",
    "flag": "🇸🇬",
    "wiki": "Marina_Bay_Street_Circuit",
-   "photo": "assets/circuits/marina_bay.jpg",
+   "photo": null,
    "about": "Marina Bay Street Circuit, en Marina Bay (Singapur). Ha acogido 17 ediciones del mundial desde 2008, con 9 ganadores distintos. El equipo más laureado es Red Bull, con 5 victorias. El piloto con más triunfos es Sebastian Vettel (5). El trazado mide 4.940 km y la carrera se disputa a 62 vueltas.",
    "round": 17,
    "gp": "GP de Singapur",
@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2026-12-18T21:31:21+00:00",
+ "generated": "2026-12-19T10:39:23+00:00",
  "round": 23,
  "total_races": 23,
  "rounds_done": 23,
@@ -21044,7 +21044,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/16/6afb0fce49d22.jpeg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 5 h",
+     "age": "hace 18 h",
      "ts": 1797609208.0,
      "teams": [
       "mercedes"
@@ -21060,7 +21060,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/25dL5XD0/s6/andrea-kimi-antonelli-mercedes.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 9 h",
+     "age": "hace 22 h",
      "ts": 1797593776.0,
      "teams": [
       "mercedes"
@@ -21076,7 +21076,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 14 h",
+     "age": "hace 1 d",
      "ts": 1797578064.0,
      "teams": [
       "mercedes"
@@ -21135,7 +21135,7 @@
    ],
    "photo": "assets/drivers/antonelli.jpg",
    "photo_of": "Andrea Kimi Antonelli",
-   "car": "assets/teams/mercedes-car.jpg"
+   "car": null
   },
   {
    "id": "ferrari",
@@ -21180,6 +21180,22 @@
    ],
    "news": [
     {
+     "title": "Parón invernal de la F1: qué pueden hacer los equipos y qué está prohibido",
+     "url": "https://es.motorsport.com/f1/news/paron-invernal-formula1-permitido-prohibido/10882732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "También en el parón invernal de la Fórmula 1, entre una temporada y la siguiente, suele haber mucha actividad en las fábricas de los equipos: las escuderías trabajan en sus nuevos coches y los fabricantes de unidades de potencia, ",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/901Dkr56/s6/formel-1-winterpause-was-die-teams-duerfen-und-was-verboten-ist-26121304.jpg",
+     "date": "2026-12-19",
+     "date_human": "19 dic",
+     "age": "hace 1 h",
+     "ts": 1797672042.0,
+     "teams": [
+      "ferrari"
+     ],
+     "own": true
+    },
+    {
      "title": "Horner, Rivola, Stella: Ferrari debe hacerse una pregunta antes de elegir a su nuevo jefe",
      "url": "https://es.motorsport.com/f1/news/pregunta-debe-hacerse-ferrari-elegir-jefe-equipo/10883557/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "En los días posteriores a conocerse la noticia de que Fred Vasseur había decidido abandonar su cargo como director del equipo Ferrari por \"motivos personales\", algo sobre lo que el CEO Benedetto Vigna tampoco quiso profundizar por",
@@ -21188,7 +21204,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0arE44M2/s6/almuerzo-de-navidad-de-ferrari-2.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 2 h",
+     "age": "hace 16 h",
      "ts": 1797618455.0,
      "teams": [
       "ferrari"
@@ -21204,7 +21220,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/01/6ae7a0964efd5.jpeg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 4 h",
+     "age": "hace 17 h",
      "ts": 1797611694.0,
      "teams": [
       "ferrari"
@@ -21220,7 +21236,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YpN1R8X0/s6/matteo-togninalli-diego-iovern.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 12 h",
+     "age": "hace 1 d",
      "ts": 1797585165.0,
      "teams": [
       "ferrari"
@@ -21254,22 +21270,6 @@
      "date_human": "17 dic",
      "age": "hace 1 d",
      "ts": 1797523683.0,
-     "teams": [
-      "ferrari"
-     ],
-     "own": true
-    },
-    {
-     "title": "La intrigante comida de Navidad de Ferrari sin jefe de equipo de F1, desde dentro",
-     "url": "https://es.motorsport.com/f1/news/comida-navidad-ferrari-asi-fue/10883455/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Hasta el lunes por la mañana, la comida anual de Navidad de Ferrari en Maranello se perfilaba como una oportunidad para ponerse al día con su jefe de equipo Frederic Vasseury someterle a preguntas sobre los logros y fracasos del e",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YP74kXG2/s6/scuderia-ferrari-lunch.jpg",
-     "date": "2026-12-17",
-     "date_human": "17 dic",
-     "age": "hace 1 d",
-     "ts": 1797511315.0,
      "teams": [
       "ferrari"
      ],
@@ -21331,7 +21331,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 2 h",
+     "age": "hace 15 h",
      "ts": 1797621300.0,
      "teams": [
       "red_bull"
@@ -21347,7 +21347,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6grQ47bY/s6/hadjar-pepe-marti-ekstrom-y-ka-3.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 6 h",
+     "age": "hace 19 h",
      "ts": 1797606433.0,
      "teams": [
       "red_bull",
@@ -21468,6 +21468,23 @@
    ],
    "news": [
     {
+     "title": "21 años del fichaje de Fernando Alonso por McLaren F1",
+     "url": "https://es.motorsport.com/f1/news/alonso-mclaren-dia-fichaje-2007-formula1/6912514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Fernando Alonso se había proclamado campeón del mundo por primera vez en el Gran Premio de Brasil de 2005, y solo unos meses después, tras conquistar también el primer mundial de constructores para Renault, reveló su fichaje por M",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0rGywbJ2/s6/formula-1-bahrain-gp-2007-fern-2.jpg",
+     "date": "2026-12-19",
+     "date_human": "19 dic",
+     "age": "hace 2 h",
+     "ts": 1797668293.0,
+     "teams": [
+      "mclaren",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "Lando Norris avisa: Mercedes seguirá siendo el equipo a batir en la F1 2027",
      "url": "https://es.motorsport.com/f1/news/lando-norris-avisa-mercedes-seguira-siendo-el-equipo-a-batir-en-la-f1-2027/10883114/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Lando Norris cree que Mercedes está preparada para mantener la próxima temporada su nivel de equipo campeón, pero tiene \"mucha confianza\" en que McLaren pueda pelear de tú a tú con el equipo oficial. Tras un inicio dominante, Merc",
@@ -21511,7 +21528,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YEQxpwMY/s6/tom-mccullough-director-de-ren.jpg",
      "date": "2026-12-16",
      "date_human": "16 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1797411534.0,
      "teams": [
       "ferrari",
@@ -21547,23 +21564,6 @@
      "date_human": "15 dic",
      "age": "hace 3 d",
      "ts": 1797357535.0,
-     "teams": [
-      "red_bull",
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "McLaren adelanta la llegada de Lambiase y pone fecha a su incorporación en la F1 2027",
-     "url": "https://es.motorsport.com/f1/news/mclaren-adelanta-llegada-lambiase-pone-fecha-incorporacion-2027/10883018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "La voz que durante más de una década acompañó a Max Verstappen al otro lado de la radio tendrá que empezar a pensar en cómo ganarle mucho antes de lo previsto. McLaren ya ha puesto fecha a la incorporación de Gianpiero Lambiase, u",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0qgK4EOY/s6/gianpiero-lambiase.jpg",
-     "date": "2026-12-15",
-     "date_human": "15 dic",
-     "age": "hace 3 d",
-     "ts": 1797352159.0,
      "teams": [
       "red_bull",
       "mclaren"
@@ -21626,7 +21626,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6grQ47bY/s6/hadjar-pepe-marti-ekstrom-y-ka-3.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 6 h",
+     "age": "hace 19 h",
      "ts": 1797606433.0,
      "teams": [
       "red_bull",
@@ -21660,7 +21660,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/09/6b19bda9667b0.jpeg",
      "date": "2026-12-10",
      "date_human": "10 dic",
-     "age": "hace 8 d",
+     "age": "hace 9 d",
      "ts": 1796886000.0,
      "teams": [
       "red_bull",
@@ -21809,7 +21809,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797495551.0,
      "teams": [
       "alpine"
@@ -21888,7 +21888,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797495612.0,
      "teams": [
       "haas"
@@ -21913,18 +21913,18 @@
      "own": true
     },
     {
-     "title": "Sale de Ferrari también el responsable de ingeniería de pista, un ingeniero clave",
-     "url": "https://es.motorsport.com/f1/news/salida-responsable-ingenieria-pista-ferrari/10883640/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Tiempos de cambios en Ferrari. Después de la noticia bomba de la dimisión de Frederic Vasseur como jefe de equipo a principios de semana, este viernes, pocos días después, ha llegado el anuncio de que Matteo Togninalli también dej",
+     "title": "Así utiliza Aston Martin la inteligencia artificial para escuchar a sus rivales en la F1",
+     "url": "https://es.motorsport.com/f1/news/asi-utiliza-aston-martin-inteligencia-artificial-escuchar-rivales/10883783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "En una competición en la que cada milésima cuenta, no todas las batallas se libran sobre el asfalto. Aston Martin ha encontrado en la inteligencia artificial una herramienta para desarrollar sus monoplazas, pero también para saber",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YpN1R8X0/s6/matteo-togninalli-diego-iovern.jpg",
+     "image": "https://cdn-1.motorsport.com/images/amp/2wlK4xMY/s6/aston-martin.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 12 h",
-     "ts": 1797585165.0,
+     "age": "hace 16 h",
+     "ts": 1797616005.0,
      "teams": [
-      "ferrari"
+      "aston_martin"
      ],
      "own": false
     }
@@ -21990,7 +21990,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YpbAV7A0/s6/oscar-piastri-mclaren-2.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797495456.0,
      "teams": [
       "audi"
@@ -22006,7 +22006,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/16/6b225291a2c81.jpeg",
      "date": "2026-12-16",
      "date_human": "16 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1797416621.0,
      "teams": [
       "audi"
@@ -22039,7 +22039,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797496227.0,
      "teams": [
       "audi"
@@ -22055,7 +22055,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797496052.0,
      "teams": [
       "audi"
@@ -22258,6 +22258,23 @@
    ],
    "news": [
     {
+     "title": "21 años del fichaje de Fernando Alonso por McLaren F1",
+     "url": "https://es.motorsport.com/f1/news/alonso-mclaren-dia-fichaje-2007-formula1/6912514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Fernando Alonso se había proclamado campeón del mundo por primera vez en el Gran Premio de Brasil de 2005, y solo unos meses después, tras conquistar también el primer mundial de constructores para Renault, reveló su fichaje por M",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0rGywbJ2/s6/formula-1-bahrain-gp-2007-fern-2.jpg",
+     "date": "2026-12-19",
+     "date_human": "19 dic",
+     "age": "hace 2 h",
+     "ts": 1797668293.0,
+     "teams": [
+      "mclaren",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "Así utiliza Aston Martin la inteligencia artificial para escuchar a sus rivales en la F1",
      "url": "https://es.motorsport.com/f1/news/asi-utiliza-aston-martin-inteligencia-artificial-escuchar-rivales/10883783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "En una competición en la que cada milésima cuenta, no todas las batallas se libran sobre el asfalto. Aston Martin ha encontrado en la inteligencia artificial una herramienta para desarrollar sus monoplazas, pero también para saber",
@@ -22266,7 +22283,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2wlK4xMY/s6/aston-martin.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 3 h",
+     "age": "hace 16 h",
      "ts": 1797616005.0,
      "teams": [
       "aston_martin"
@@ -22282,7 +22299,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23040393951.r_d.404-511-0.jpeg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797490800.0,
      "teams": [
       "ferrari",
@@ -22316,7 +22333,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/19/6afefdabd9a84.r_d.929-166-0.jpeg",
      "date": "2026-12-16",
      "date_human": "16 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1797403800.0,
      "teams": [
       "aston_martin"
@@ -22332,26 +22349,10 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6zQBdMkY/s6/formula-1-jerez-december-testi-2.jpg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1797319084.0,
      "teams": [
       "mclaren",
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Adrian Newey explica el fichaje de su reemplazo como jefazo de Fernando Alonso: \"Weathley sabe cómo dirigir el equipo e integrarlo con la fábrica\"",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261214/1004262760/adrian-newey-explica-fichaje-remplazo-jefazo-fernando-alonso-weathley-dirigir-equipo-e-integrarlo-fabrica.html",
-     "desc": "Aston Martin necesita cambios para la próxima temporada. Los de Silverstone tenían muchas esperanzas puestas en el cambio de reglamento y el duro golpe contra la realidad hizo mucho daño a la fábrica británica. Fernando Alonso est",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/14/6b1f8ea8a8c69.jpeg",
-     "date": "2026-12-14",
-     "date_human": "14 dic",
-     "age": "hace 4 d",
-     "ts": 1797234975.0,
-     "teams": [
       "aston_martin"
      ],
      "own": true
@@ -22393,6 +22394,22 @@
    "prev": [],
    "news": [
     {
+     "title": "Cadillac inaugura una fábrica para crear sus motores V8 de cara a la F1 2030",
+     "url": "https://es.motorsport.com/f1/news/cadillac-inaugura-fabrica-motores-v8-2030/10883877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "General Motors ha presentado GM Performance Power Units, una empresa conjunta entre el fabricante y el accionista mayoritario de su equipo de Fórmula 1, TWG, que fabricará los motores oficiales de Cadillac para el reglamento de 20",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
+     "date": "2026-12-19",
+     "date_human": "19 dic",
+     "age": "hace 1 h",
+     "ts": 1797669610.0,
+     "teams": [
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
      "title": "Cadillac pierde a otros dos pesos pesados en plena reestructuración de su equipo de F1",
      "url": "https://es.motorsport.com/f1/news/cadillac-pierde-dos-pesos-pesados-reestructuracion/10883055/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Los directivos de Cadillac de Fórmula 1 Marc Hynes y Pat Symonds han abandonado la escudería estadounidense, mientras el jefe del equipo, Marcin Budkowski, continúa con su reestructuración. Hynes, antiguo hombre de confianza de Le",
@@ -22411,14 +22428,30 @@
     },
     {
      "title": "Cadillac opens factory for F1 2030 V8 engines",
+     "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "desc": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in Concord, N",
+     "source": "Autosport",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
+     "date": "2026-12-19",
+     "date_human": "19 dic",
+     "age": "hace 2 h",
+     "ts": 1797668287.0,
+     "teams": [
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Cadillac opens factory for F1 2030 V8 engines",
      "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "desc": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in Concord, North Ca",
+     "desc": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in Concord, N",
      "source": "Motorsport.com",
      "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow.jpg",
+     "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
      "date": "2026-12-18",
      "date_human": "18 dic",
-     "age": "hace 1 h",
+     "age": "hace 14 h",
      "ts": 1797623930.0,
      "teams": [
       "cadillac"
@@ -22452,38 +22485,6 @@
      "date_human": "16 dic",
      "age": "hace 2 d",
      "ts": 1797440038.0,
-     "teams": [
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-     "url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court f",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg",
-     "date": "2026-12-16",
-     "date_human": "16 dic",
-     "age": "hace 2 d",
-     "ts": 1797439741.0,
-     "teams": [
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "Cadillac loses two senior figures as major F1 restructure continues",
-     "url": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
-     "desc": "Two of Cadillac's key appointments ahead of their Formula 1 debut have departed the team as Marcin Budkowski continues to reshape the American outfit ahead of 2027",
-     "source": "Crash.net",
-     "lang": "en",
-     "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1459790_hires.jpg?width=1200",
-     "date": "2026-12-16",
-     "date_human": "16 dic",
-     "age": "hace 2 d",
-     "ts": 1797414300.0,
      "teams": [
       "cadillac"
      ],
@@ -23146,6 +23147,52 @@
  ],
  "news": [
   {
+   "title": "Parón invernal de la F1: qué pueden hacer los equipos y qué está prohibido",
+   "url": "https://es.motorsport.com/f1/news/paron-invernal-formula1-permitido-prohibido/10882732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "También en el parón invernal de la Fórmula 1, entre una temporada y la siguiente, suele haber mucha actividad en las fábricas de los equipos: las escuderías trabajan en sus nuevos coches y los fabricantes de unidades de potencia, ",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/901Dkr56/s6/formel-1-winterpause-was-die-teams-duerfen-und-was-verboten-ist-26121304.jpg",
+   "date": "2026-12-19",
+   "date_human": "19 dic",
+   "age": "hace 1 h",
+   "ts": 1797672042.0,
+   "teams": [
+    "ferrari"
+   ]
+  },
+  {
+   "title": "Cadillac inaugura una fábrica para crear sus motores V8 de cara a la F1 2030",
+   "url": "https://es.motorsport.com/f1/news/cadillac-inaugura-fabrica-motores-v8-2030/10883877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "General Motors ha presentado GM Performance Power Units, una empresa conjunta entre el fabricante y el accionista mayoritario de su equipo de Fórmula 1, TWG, que fabricará los motores oficiales de Cadillac para el reglamento de 20",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
+   "date": "2026-12-19",
+   "date_human": "19 dic",
+   "age": "hace 1 h",
+   "ts": 1797669610.0,
+   "teams": [
+    "cadillac"
+   ]
+  },
+  {
+   "title": "21 años del fichaje de Fernando Alonso por McLaren F1",
+   "url": "https://es.motorsport.com/f1/news/alonso-mclaren-dia-fichaje-2007-formula1/6912514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Fernando Alonso se había proclamado campeón del mundo por primera vez en el Gran Premio de Brasil de 2005, y solo unos meses después, tras conquistar también el primer mundial de constructores para Renault, reveló su fichaje por M",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/0rGywbJ2/s6/formula-1-bahrain-gp-2007-fern-2.jpg",
+   "date": "2026-12-19",
+   "date_human": "19 dic",
+   "age": "hace 2 h",
+   "ts": 1797668293.0,
+   "teams": [
+    "mclaren",
+    "aston_martin"
+   ]
+  },
+  {
    "title": "Cómo la actitud de Vettel con Renault inspiró a Ricciardo: \"No les menospreciaba\"",
    "url": "https://es.motorsport.com/f1/news/como-actitud-vettel-inspriro-ricciardo/10883540/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
    "desc": "Cuando Daniel Ricciardo ascendió a Red Bull para la temporada 2014, el equipo que acababa de conquistar cuatro títulos consecutivos de pilotos y constructores atravesaba dificultades en la nueva era de la Fórmula 1. La F1 dio el s",
@@ -23154,7 +23201,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg",
    "date": "2026-12-18",
    "date_human": "18 dic",
-   "age": "hace 2 h",
+   "age": "hace 15 h",
    "ts": 1797621300.0,
    "teams": [
     "red_bull"
@@ -23169,25 +23216,10 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0arE44M2/s6/almuerzo-de-navidad-de-ferrari-2.jpg",
    "date": "2026-12-18",
    "date_human": "18 dic",
-   "age": "hace 2 h",
+   "age": "hace 16 h",
    "ts": 1797618455.0,
    "teams": [
     "ferrari"
-   ]
-  },
-  {
-   "title": "Así utiliza Aston Martin la inteligencia artificial para escuchar a sus rivales en la F1",
-   "url": "https://es.motorsport.com/f1/news/asi-utiliza-aston-martin-inteligencia-artificial-escuchar-rivales/10883783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "En una competición en la que cada milésima cuenta, no todas las batallas se libran sobre el asfalto. Aston Martin ha encontrado en la inteligencia artificial una herramienta para desarrollar sus monoplazas, pero también para saber",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wlK4xMY/s6/aston-martin.jpg",
-   "date": "2026-12-18",
-   "date_human": "18 dic",
-   "age": "hace 3 h",
-   "ts": 1797616005.0,
-   "teams": [
-    "aston_martin"
    ]
   },
   {
@@ -23199,7 +23231,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/01/6ae7a0964efd5.jpeg",
    "date": "2026-12-18",
    "date_human": "18 dic",
-   "age": "hace 4 h",
+   "age": "hace 17 h",
    "ts": 1797611694.0,
    "teams": [
     "ferrari"
@@ -23214,39 +23246,8 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/16/6afb0fce49d22.jpeg",
    "date": "2026-12-18",
    "date_human": "18 dic",
-   "age": "hace 5 h",
+   "age": "hace 18 h",
    "ts": 1797609208.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Hadjar y Pepe Martí se enfrentan a dos estrellas del WRC y el Dakar en un reto de Red Bull (vídeo)",
-   "url": "https://es.motorsport.com/f1/news/hadjar-pepe-marti-reto-red-bull-coches-off-road/10883757/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "El piloto de Fórmula 1 Isack Hadjar se enfrentó a otros pilotos de Red Bull en un desafío off-road: Takamoto Katsuta, piloto de Toyota en el Mundial de Rallies, Mattias Ekström, piloto del Rally Dakar, y Pepe Martí, piloto de Fórm",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/6grQ47bY/s6/hadjar-pepe-marti-ekstrom-y-ka-3.jpg",
-   "date": "2026-12-18",
-   "date_human": "18 dic",
-   "age": "hace 6 h",
-   "ts": 1797606433.0,
-   "teams": [
-    "red_bull",
-    "rb"
-   ]
-  },
-  {
-   "title": "F1 | Toto Wolff defiende a Antonelli: \"Su vídeo no era ni de derechas ni de izquierdas\"",
-   "url": "https://es.motorsport.com/f1/news/f1-toto-wolff-protege-a-antonelli-el-video-de-kimi-no-era-ni-de-derechas-ni-de-izquierdas/10883691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Toto Wolff habló del nuevo campeón del mundo de F1, Andrea Kimi Antonelli, en una larga entrevista concedida a Giulia Toninelli en la Gazzetta dello Sport. El jefe de equipo de Mercedes abordó con claridad las polémicas que han ac",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dL5XD0/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "date": "2026-12-18",
-   "date_human": "18 dic",
-   "age": "hace 9 h",
-   "ts": 1797593776.0,
    "teams": [
     "mercedes"
    ]
@@ -23275,7 +23276,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23040393951.r_d.404-511-0.jpeg",
    "date": "2026-12-17",
    "date_human": "17 dic",
-   "age": "hace 1 d",
+   "age": "hace 2 d",
    "ts": 1797490800.0,
    "teams": [
     "ferrari",
@@ -23298,6 +23299,66 @@
    ]
   },
   {
+   "title": "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored",
+   "url": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "Finishing second in the constructors' championship is only one way of reading Ferrari's 2026 Formula 1 season. The Scuderia showed real potential during the middle part of the campaign, which however ended below expectations. Ferr",
+   "source": "Motorsport.com",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
+   "date": "2026-12-19",
+   "date_human": "19 dic",
+   "age": "hace 1 h",
+   "ts": 1797671549.0,
+   "teams": [
+    "ferrari"
+   ]
+  },
+  {
+   "title": "George Russell faces make-or-break winter after F1 title humiliation",
+   "url": "https://www.crash.net/f1/feature/1112251/1/george-russell-faces-make-or-break-winter-after-f1-title-humiliation",
+   "desc": "George Russell badly needs a winter reset ahead of a crucial 2027 F1 season.",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460151_hires.jpg?width=1200",
+   "date": "2026-12-19",
+   "date_human": "19 dic",
+   "age": "hace 1 h",
+   "ts": 1797670800.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
+   "title": "Cadillac opens factory for F1 2030 V8 engines",
+   "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in Concord, N",
+   "source": "Autosport",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
+   "date": "2026-12-19",
+   "date_human": "19 dic",
+   "age": "hace 2 h",
+   "ts": 1797668287.0,
+   "teams": [
+    "cadillac"
+   ]
+  },
+  {
+   "title": "Only one F1 team would have dithered over re-signing Lawson after a season like that | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/19/only-one-f1-team-would-have-dithered-over-re-signing-lawson-after-a-season-like-that/",
+   "desc": "Liam Lawson almost single-handedly ensured Racing Bulls scored their best championship finish but they made him wait for his new contract.",
+   "source": "RaceFans",
+   "lang": "en",
+   "image": null,
+   "date": "2026-12-19",
+   "date_human": "19 dic",
+   "age": "hace 2 h",
+   "ts": 1797668122.0,
+   "teams": [
+    "rb"
+   ]
+  },
+  {
    "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
    "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "desc": "Former Formula 1 driver and Sky Sports pundit Martin Brundle says F1’s London Marathon project carries a personal “twist of fate”, because the man behind one of its two charities stopped doctors amputating his foot 42 years ago. A",
@@ -23306,24 +23367,9 @@
    "image": "https://cdn-1.motorsport.com/images/amp/2y3eBVp6/s6/martin-brundle-a10883809-b708-2.jpg",
    "date": "2026-12-18",
    "date_human": "18 dic",
-   "age": "hace 1 h",
+   "age": "hace 14 h",
    "ts": 1797624002.0,
    "teams": []
-  },
-  {
-   "title": "Cadillac opens factory for F1 2030 V8 engines",
-   "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its F1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in Concord, North Ca",
-   "source": "Motorsport.com",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow.jpg",
-   "date": "2026-12-18",
-   "date_human": "18 dic",
-   "age": "hace 1 h",
-   "ts": 1797623930.0,
-   "teams": [
-    "cadillac"
-   ]
   },
   {
    "title": "Featured Comment: Domenicali’s vision for F1 is causing fans to switch off | Brief",
@@ -23334,58 +23380,12 @@
    "image": null,
    "date": "2026-12-18",
    "date_human": "18 dic",
-   "age": "hace 4 h",
+   "age": "hace 17 h",
    "ts": 1797614362.0,
    "teams": []
-  },
-  {
-   "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
-   "url": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns",
-   "desc": "Ferrari is reportedly open to evaluating Christian Horner as a potential replacement for Fred Vasseur, but his relationship with Lewis Hamilton could prove problematic",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1228162_hires.jpg?width=1200",
-   "date": "2026-12-18",
-   "date_human": "18 dic",
-   "age": "hace 4 h",
-   "ts": 1797612600.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Max Verstappen’s private ‘telling off’ marked turning point in Gianpiero Lambiase relationship",
-   "url": "https://www.crash.net/f1/news/1112440/1/max-verstappens-private-telling-marked-turning-point-gianpiero-lambiase",
-   "desc": "Gianpiero Lambiase has revealed how a private conversation at Suzuka over Max Verstappen's team radio behaviour helped strengthen their relationship during the early years of their Red Bull partnership",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_876042_hires.jpg?width=1200",
-   "date": "2026-12-18",
-   "date_human": "18 dic",
-   "age": "hace 5 h",
-   "ts": 1797607500.0,
-   "teams": [
-    "red_bull"
-   ]
-  },
-  {
-   "title": "Alonso’s points-scoring is the only upside to Aston Martin’s horrible season | 2026 F1 team mates head-to-head",
-   "url": "https://www.racefans.net/2026/12/18/alonsos-points-scoring-is-the-only-upside-to-aston-martins-horrible-season/",
-   "desc": "Fernando Alonso has now out-qualified Lance Stroll 80-10 over their four years as team mates. But both were equally disappointed with Aston Martin's dire 2026 season.",
-   "source": "RaceFans",
-   "lang": "en",
-   "image": null,
-   "date": "2026-12-18",
-   "date_human": "18 dic",
-   "age": "hace 9 h",
-   "ts": 1797594614.0,
-   "teams": [
-    "aston_martin"
-   ]
   }
  ],
- "news_pool": 289,
+ "news_pool": 288,
  "history": [
   {
    "year": 2025,
