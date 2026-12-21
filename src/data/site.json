@@ -2225,7 +2225,7 @@
    "country_es": "Singapur",
    "flag": "🇸🇬",
    "wiki": "Marina_Bay_Street_Circuit",
-   "photo": null,
+   "photo": "assets/circuits/marina_bay.jpg",
    "about": "Marina Bay Street Circuit, en Marina Bay (Singapur). Ha acogido 17 ediciones del mundial desde 2008, con 9 ganadores distintos. El equipo más laureado es Red Bull, con 5 victorias. El piloto con más triunfos es Sebastian Vettel (5). El trazado mide 4.940 km y la carrera se disputa a 62 vueltas.",
    "round": 17,
    "gp": "GP de Singapur",
@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2026-12-20T20:54:20+00:00",
+ "generated": "2026-12-21T12:45:31+00:00",
  "round": 23,
  "total_races": 23,
  "rounds_done": 23,
@@ -21044,7 +21044,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0rVPPn70/s6/andrea-kimi-antonelli-mercedes.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 7 h",
+     "age": "hace 22 h",
      "ts": 1797774124.0,
      "teams": [
       "mercedes"
@@ -21060,7 +21060,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/27NoXBX0/s6/george-russell-mercedes.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 10 h",
+     "age": "hace 1 d",
      "ts": 1797762175.0,
      "teams": [
       "mercedes"
@@ -21076,7 +21076,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26e872a13ae.r_d.1326-719-0.jpeg",
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 23 h",
+     "age": "hace 1 d",
      "ts": 1797716737.0,
      "teams": [
       "mercedes"
@@ -21135,7 +21135,7 @@
    ],
    "photo": "assets/drivers/antonelli.jpg",
    "photo_of": "Andrea Kimi Antonelli",
-   "car": null
+   "car": "assets/teams/mercedes-car.jpg"
   },
   {
    "id": "ferrari",
@@ -21180,6 +21180,38 @@
    ],
    "news": [
     {
+     "title": "Steiner explica por qué Horner y Ferrari chocarían: \"No puedes imponer tus condiciones\"",
+     "url": "https://es.motorsport.com/f1/news/steines-explica-por-que-ferrari-horner-chocar/10883825/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Casi inmediatamente después de que Frederic Vasseur dimitiera como director del equipo Ferrari el pasado 14 de diciembre, Christian Horner se situó al frente de las encuestas entre los aficionados como el gran candidato disponible",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/24vwxBz6/s6/christian-horner-red-bull-raci-3.jpg",
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 4 h",
+     "ts": 1797839867.0,
+     "teams": [
+      "ferrari"
+     ],
+     "own": true
+    },
+    {
+     "title": "La sala de los secretos de Ferrari en F1: el 'remote garage', desde dentro",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261221/1004265398/sala-secretos-ferrari-f1-remote-garage.html",
+     "desc": "Las fábricas de los equipos de F1 son auténticos fortines. Edificios cuyo acceso está limitado al máximo y donde se guardan secretos que valen millones. Y eso se multiplica en el caso de Ferrari. No obstante, cada año, la Scuderia",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2838aee0303.r_d.1418-344-0.jpeg",
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 5 h",
+     "ts": 1797835800.0,
+     "teams": [
+      "ferrari"
+     ],
+     "own": true
+    },
+    {
      "title": "Ferrari hace autocrítica tras su bajón en 2026: \"Debemos recuperar la armonía del equipo\"",
      "url": "https://es.motorsport.com/f1/news/ferrari-autocritica-bajon-2026/10884027/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "El segundo puesto en el Mundial de Constructores es solo una de las claves para interpretar la temporada 2026 de Ferrari. La Scuderia mostró un potencial importante durante los meses centrales del campeonato, pero acabó cerrando e",
@@ -21188,7 +21220,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 6 h",
+     "age": "hace 22 h",
      "ts": 1797776532.0,
      "teams": [
       "ferrari"
@@ -21204,7 +21236,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2wlKGzbY/s6/salida-del-gran-premio-de-hung.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 8 h",
+     "age": "hace 23 h",
      "ts": 1797770700.0,
      "teams": [
       "ferrari",
@@ -21221,7 +21253,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2y7AbGp6/s6/antonello-coletta-head-of-ferr.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 10 h",
+     "age": "hace 1 d",
      "ts": 1797760154.0,
      "teams": [
       "ferrari",
@@ -21238,40 +21270,8 @@
      "image": "https://cdn-1.motorsport.com/images/amp/68yNgjl0/s6/eddie-irvine-ferrari-gana-su-p.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 11 h",
+     "age": "hace 1 d",
      "ts": 1797758510.0,
-     "teams": [
-      "ferrari"
-     ],
-     "own": true
-    },
-    {
-     "title": "El CEO de Ferrari bromea: \"No entiendo que en la F1 no haya tiempo para la exclusividad técnica\"",
-     "url": "https://es.motorsport.com/f1/news/vigna-bromea-formula1-no-tiempo-exclusividad-tecnica/10883888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "La temporada 2026 de Ferrari se dio por finalizada con el segundo puesto en el Mundial de Constructores, fruto de una campaña en la que se lograron dos victorias (en Barcelona y Silverstone) y numerosos resultados destacados con a",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0R7BO5A2/s6/dettaglio-tecnico-ferrari-sf-2.jpg",
-     "date": "2026-12-19",
-     "date_human": "19 dic",
-     "age": "hace 1 d",
-     "ts": 1797703084.0,
-     "teams": [
-      "ferrari"
-     ],
-     "own": true
-    },
-    {
-     "title": "El interesante desafío de Ferrari entre la lógica empresarial y la deportiva",
-     "url": "https://es.motorsport.com/f1/news/desafio-ferrari-logica-empresarial-deportiva/10883620/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Benedetto Vigna ha definido a Ferrari como \"una startup de ochenta años\". Una imagen eficaz, utilizada ayer en el tradicional encuentro prenavideño con la prensa en Maranello para subrayar cómo, pese a su larga historia, Ferrari h",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6grQ44nY/s6/almuerzo-de-navidad-de-ferrari-3.jpg",
-     "date": "2026-12-19",
-     "date_human": "19 dic",
-     "age": "hace 1 d",
-     "ts": 1797694234.0,
      "teams": [
       "ferrari"
      ],
@@ -21333,7 +21333,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2eZg3ppY/s6/3-mercedes-amg-team-verstappen.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 4 h",
+     "age": "hace 20 h",
      "ts": 1797784624.0,
      "teams": [
       "red_bull"
@@ -21349,7 +21349,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/Y9lNqPZ2/s6/michael-schumacher-ferrari-3.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 5 h",
+     "age": "hace 20 h",
      "ts": 1797781557.0,
      "teams": [
       "red_bull"
@@ -21365,7 +21365,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6VyKBAVY/s6/max-verstappen-red-bull-racing-3.jpg",
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797680718.0,
      "teams": [
       "red_bull"
@@ -21469,6 +21469,23 @@
    ],
    "news": [
     {
+     "title": "Un exjefe de Honda teme que Aston repita la pesadilla de McLaren: \"Lo siento mucho por Alonso\"",
+     "url": "https://es.motorsport.com/f1/news/exjefe-honda-teme-aston-repita-pesadilla-mclaren-siento-mucho-alonso/10884091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Hay historias que Fernando Alonso no querría volver a vivir. Y, precisamente, uno de los hombres que ayudó a Honda a salir de su particular infierno en la Fórmula 1 teme que la marca japonesa esté a punto de repetir algunos de los",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YXRxPj70/s6/yasuaki-asaki-honda-racing.jpg",
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 5 h",
+     "ts": 1797836913.0,
+     "teams": [
+      "mclaren",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "Ferrari mueve ficha tras la salida de Vasseur: Coletta, descartado y Rivola, favorito",
      "url": "https://es.motorsport.com/f1/news/ferrari-mueve-ficha-tras-salida-vassuer-coletta-descartado-rivola-favorito/10884013/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "¿También adoptará Ferrari una estructura bicéfala tras la dimisión de Fred Vasseur? La pregunta es pertinente, especialmente si se observa cómo funcionan sus principales rivales: McLaren combina la figura de su CEO, Zak Brown, con",
@@ -21477,7 +21494,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2y7AbGp6/s6/antonello-coletta-head-of-ferr.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 10 h",
+     "age": "hace 1 d",
      "ts": 1797760154.0,
      "teams": [
       "ferrari",
@@ -21494,46 +21511,11 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0rGywbJ2/s6/formula-1-bahrain-gp-2007-fern-2.jpg",
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797668293.0,
      "teams": [
       "mclaren",
       "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Lando Norris avisa: Mercedes seguirá siendo el equipo a batir en la F1 2027",
-     "url": "https://es.motorsport.com/f1/news/lando-norris-avisa-mercedes-seguira-siendo-el-equipo-a-batir-en-la-f1-2027/10883114/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Lando Norris cree que Mercedes está preparada para mantener la próxima temporada su nivel de equipo campeón, pero tiene \"mucha confianza\" en que McLaren pueda pelear de tú a tú con el equipo oficial. Tras un inicio dominante, Merc",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg",
-     "date": "2026-12-16",
-     "date_human": "16 dic",
-     "age": "hace 4 d",
-     "ts": 1797430764.0,
-     "teams": [
-      "mercedes",
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Por qué el déficit de Ferrari en F1 no es solo cuestión de potencia",
-     "url": "https://es.motorsport.com/f1/news/deficit-ferrari-no-solo-potencia/10883201/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Según Lewis Hamilton, Ferrari podría haber terminado la temporada 2026 de Fórmula 1 con un campeonato del mundo si su motor hubiera sido mejor, una opinión que comparten varios de sus rivales. El verano pasado, Lando Norris llegó ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
-     "date": "2026-12-16",
-     "date_human": "16 dic",
-     "age": "hace 4 d",
-     "ts": 1797422603.0,
-     "teams": [
-      "ferrari",
-      "mercedes",
-      "mclaren"
      ],
      "own": true
     },
@@ -21565,6 +21547,22 @@
      "date_human": "12 dic",
      "age": "hace 8 d",
      "ts": 1797095248.0,
+     "teams": [
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
+     "title": "Dos talentos españoles para el futuro de McLaren: así es Bosco Arias \"Boscohete\", la nueva joya de futuro en busca de la F1",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261209/1004260929/dos-talentos-espanoles-futuro-mclaren-asi-bosco-arias-nueva-joya-futuro-busca-f1.html",
+     "desc": "Son grandes momentos para el futuro del automovilismo español . Bosco Arias Chavarri , piloto nacido en Madrid hace 15 años, se unirá a la Academia de McLaren &nbsp; F1 a partir del año 2027, cuando competirá con Drivex &nbsp;(equ",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/09/6b195c25a52bd.png",
+     "date": "2026-12-09",
+     "date_human": "9 dic",
+     "age": "hace 11 d",
+     "ts": 1796830534.0,
      "teams": [
       "mclaren"
      ],
@@ -21643,7 +21641,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6O7zvvX6/s6/max-verstappen-y-gianpiero-lam-2.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1797503649.0,
      "teams": [
       "red_bull",
@@ -21660,7 +21658,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/09/6b19bda9667b0.jpeg",
      "date": "2026-12-10",
      "date_human": "10 dic",
-     "age": "hace 10 d",
+     "age": "hace 11 d",
      "ts": 1796886000.0,
      "teams": [
       "red_bull",
@@ -21712,7 +21710,7 @@
      "image": null,
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797668122.0,
      "teams": [
       "rb"
@@ -21767,16 +21765,16 @@
    ],
    "news": [
     {
-     "title": "Colapinto homenajea a su 'Imperio romano' Punch en la sede de Alpine",
-     "url": "https://es.motorsport.com/f1/news/colapinto-visita-fabrica-alpine-mono-punch/10883175/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Franco Colapinto ha despedido 2026 de una forma muy particular. El piloto argentino acudió a la sede de Alpine en Enstone para su último compromiso del año antes de viajar a Argentina para las vacaciones, pero hubo un detalle que ",
+     "title": "Vídeos: Colapinto disfrutó junto a leyendas del fútbol en el homenaje a Tevez, ¡y pudo marcar!",
+     "url": "https://es.motorsport.com/f1/news/colapinto-homenaje-tevez-resultado-participacion/10884135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Fue un partido para la historia y Franco Colapinto formó parte de él. Carlos Tevez reunió a un increíble elenco de estrellas del pasado y presente del fútbol en la cancha de Boca Juniors para su merecido homenaje, y este domingo 2",
      "source": "Motorsport.com ES",
      "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6b8Z4yv2/s6/franco-colapinto-y-punch.jpg",
-     "date": "2026-12-16",
-     "date_human": "16 dic",
-     "age": "hace 4 d",
-     "ts": 1797418852.0,
+     "image": "https://cdn-1.motorsport.com/images/amp/6grQ4PjY/s6/messi-tevez-y-colapinto.jpg",
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 4 h",
+     "ts": 1797842135.0,
      "teams": [
       "alpine"
      ],
@@ -21791,7 +21789,7 @@
      "image": null,
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1797508727.0,
      "teams": [
       "alpine"
@@ -21807,7 +21805,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1797495551.0,
      "teams": [
       "alpine"
@@ -21878,6 +21876,22 @@
    ],
    "news": [
     {
+     "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
+     "url": "https://www.racefans.net/2026/12/21/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
+     "desc": "Esteban Ocon got a rough deal when he lost his F1 seat eight years ago, but made a comeback. This time around looks rather different.",
+     "source": "RaceFans",
+     "lang": "en",
+     "image": null,
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 5 h",
+     "ts": 1797837393.0,
+     "teams": [
+      "haas"
+     ],
+     "own": true
+    },
+    {
      "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
      "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
      "desc": "With Ferrari searching for a permanent leader after Fred Vasseur’s 14 December resignation, McLaren team principal Andrea Stella quickly emerged as an obvious Italian dream target. Former Haas boss Guenther Steiner, however, poure",
@@ -21886,7 +21900,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-a10883816-b704-2.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 5 h",
+     "age": "hace 21 h",
      "ts": 1797778804.0,
      "teams": [
       "ferrari",
@@ -21904,7 +21918,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6x7ZkA1Y/s6/lewis-hamilton-ferrari-a10883864-b704-2.jpg",
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797678002.0,
      "teams": [
       "ferrari",
@@ -21922,7 +21936,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1797495612.0,
      "teams": [
       "haas"
@@ -21983,6 +21997,38 @@
    "prev": [],
    "news": [
     {
+     "title": "La F1 cierra una temporada 2026 histórica con récords de asistencia y audiencia digital",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261221/1004265558/formula-1-cierra-temporada-2026-historica-records-asistencia-audiencia-digital-expansion-comercial.html",
+     "desc": "La Fórmula 1 ha publicado el balance oficial de la temporada 2026, confirmando otro año de cifras récord tanto dentro como fuera de la pista.",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/19/6b26ec04a7aca.jpeg",
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 1 h",
+     "ts": 1797854293.0,
+     "teams": [
+      "audi"
+     ],
+     "own": true
+    },
+    {
+     "title": "La F1 saca pecho de un 2026 'de récord': más fans, más espectadores y más negocio",
+     "url": "https://es.motorsport.com/f1/news/formula1-cifras-record-2026-asistencia-redes/10884178/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "La Fórmula 1 asegura haber cerrado 2026 con nuevos récords de asistencia, crecimiento de audiencia y expansión comercial. El campeonato presume de haber firmado la temporada más multitudinaria de su historia pese a las críticas de",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6n7broe0/s6/andrea-kimi-antonelli-mercedes.jpg",
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 1 h",
+     "ts": 1797853996.0,
+     "teams": [
+      "audi"
+     ],
+     "own": true
+    },
+    {
      "title": "Juicio a un ex piloto de F1 por estafa millonaria: entre los afectados, el tenista Alexander Zverev y el piloto Nico Hülkenberg",
      "url": "https://www.mundodeportivo.com/motor/f1/20261220/1004265119/juicio-ex-piloto-f1-estafa-millonaria-afectados-tenista-alexander-zverev-piloto-nico-huelkenberg.html",
      "desc": "Desde el mes de noviembre de 2025, hace ya más de un año, el ex piloto alemán de F1 Adrian Sutil , permanece en prisión por supuestamente se autor de una estafa millonaria que alcanzaría un valor de unos 48 millones de euros . Y r",
@@ -21991,7 +22037,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b097d57cf4c5.r_d.1175-1315-0.jpeg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 13 h",
+     "age": "hace 1 d",
      "ts": 1797749400.0,
      "teams": [
       "audi"
@@ -22024,7 +22070,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YpbAV7A0/s6/oscar-piastri-mclaren-2.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1797495456.0,
      "teams": [
       "audi"
@@ -22040,41 +22086,8 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/16/6b225291a2c81.jpeg",
      "date": "2026-12-16",
      "date_human": "16 dic",
-     "age": "hace 4 d",
+     "age": "hace 5 d",
      "ts": 1797416621.0,
-     "teams": [
-      "audi"
-     ],
-     "own": true
-    },
-    {
-     "title": "Will Audi’s 2027 F1 season actually be a write-off?",
-     "url": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "desc": "The 2026 Formula 1 season marked the first time an engine manufacturer made its world championship debut in 24 years – and there were actually two of them at once: Red Bull Ford and Audi. It hasn’t been easy for the German constru",
-     "source": "Motorsport.com",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
-     "date": "2026-12-17",
-     "date_human": "17 dic",
-     "age": "hace 3 d",
-     "ts": 1797508064.0,
-     "teams": [
-      "red_bull",
-      "audi"
-     ],
-     "own": true
-    },
-    {
-     "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
-     "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by iffy reliabil",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
-     "date": "2026-12-17",
-     "date_human": "17 dic",
-     "age": "hace 3 d",
-     "ts": 1797496227.0,
      "teams": [
       "audi"
      ],
@@ -22136,7 +22149,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0JXRyDMY/s6/rafael-camara-haas-f1-team.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 2 h",
+     "age": "hace 18 h",
      "ts": 1797791186.0,
      "teams": [
       "aston_martin",
@@ -22214,16 +22227,16 @@
      "own": true
     },
     {
-     "title": "Social Media: Williams to hold “season launch” before F1’s official event | Brief",
-     "url": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
-     "desc": "Williams to hold its 2027 launch before F1's official event",
+     "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
+     "url": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+     "desc": "Carlos Sainz Jnr made it clear who is the team leader in his second year at Williams but the team badly lost its way in 2026.",
      "source": "RaceFans",
      "lang": "en",
      "image": null,
-     "date": "2026-12-15",
-     "date_human": "15 dic",
-     "age": "hace 5 d",
-     "ts": 1797349314.0,
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 1 h",
+     "ts": 1797853552.0,
      "teams": [
       "williams"
      ],
@@ -22277,6 +22290,23 @@
    ],
    "news": [
     {
+     "title": "Un exjefe de Honda teme que Aston repita la pesadilla de McLaren: \"Lo siento mucho por Alonso\"",
+     "url": "https://es.motorsport.com/f1/news/exjefe-honda-teme-aston-repita-pesadilla-mclaren-siento-mucho-alonso/10884091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Hay historias que Fernando Alonso no querría volver a vivir. Y, precisamente, uno de los hombres que ayudó a Honda a salir de su particular infierno en la Fórmula 1 teme que la marca japonesa esté a punto de repetir algunos de los",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YXRxPj70/s6/yasuaki-asaki-honda-racing.jpg",
+     "date": "2026-12-21",
+     "date_human": "21 dic",
+     "age": "hace 5 h",
+     "ts": 1797836913.0,
+     "teams": [
+      "mclaren",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "El doble adelantamiento a Alonso y Albon que los fans han elegido como el mejor de la F1 2026",
      "url": "https://es.motorsport.com/f1/news/doble-adelantamiento-alonso-albon-fans-elegido-mejor-2026/10884039/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Cuatro grandes premios, cero puntos y el premio al mejor adelantamiento del año. Así de curioso ha sido el primer contacto de Rafael Cámara con la Fórmula 1, que ha tenido que esperar hasta la última vuelta de la última carrera de",
@@ -22285,7 +22315,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0JXRyDMY/s6/rafael-camara-haas-f1-team.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 2 h",
+     "age": "hace 18 h",
      "ts": 1797791186.0,
      "teams": [
       "aston_martin",
@@ -22302,7 +22332,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2wlKGzbY/s6/salida-del-gran-premio-de-hung.jpg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 8 h",
+     "age": "hace 23 h",
      "ts": 1797770700.0,
      "teams": [
       "ferrari",
@@ -22335,7 +22365,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0rGywbJ2/s6/formula-1-bahrain-gp-2007-fern-2.jpg",
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797668293.0,
      "teams": [
       "mclaren",
@@ -22355,23 +22385,6 @@
      "age": "hace 2 d",
      "ts": 1797616005.0,
      "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Alonso y Ferrari, juntos otra vez en pista: Fernando volvió hoy a pilotar el coche con el que rozó el título en 2012",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261217/1004263995/alonso-ferrari-vez-pista-fernando-volvio-hoy-pilotar-coche-rozo-titulo-2012.html",
-     "desc": "14 años después de bajarse por última vez del Ferrari F2012 , Fernando Alonso volvió a pilotarlo durante una prueba en el Circuit de Barcelona-Catalunya . “El Nano” se volvió hoy a subir al monoplaza de Fórmula 1 con el que logró ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b23040393951.r_d.404-511-0.jpeg",
-     "date": "2026-12-17",
-     "date_human": "17 dic",
-     "age": "hace 3 d",
-     "ts": 1797490800.0,
-     "teams": [
-      "ferrari",
       "aston_martin"
      ],
      "own": true
@@ -22421,7 +22434,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797669610.0,
      "teams": [
       "cadillac"
@@ -22453,7 +22466,7 @@
      "image": null,
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797681029.0,
      "teams": [
       "cadillac"
@@ -22469,7 +22482,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1797668287.0,
      "teams": [
       "cadillac"
@@ -22501,7 +22514,7 @@
      "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1444982_hires.jpg?width=1200",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1797505200.0,
      "teams": [
       "cadillac"
@@ -22617,7 +22630,7 @@
    "last_team": null,
    "bio": "Lando Norris (británico, 27 años) pilota para McLaren en la temporada 2026. Es cuarto del mundial con 284 puntos y suma 3 victorias.",
    "photo": "assets/drivers/norris.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/2wlKygBY/s6/lando-norris-mclaren-a10884191-b706-2.jpg"
   },
   {
    "id": "hamilton",
@@ -22669,7 +22682,7 @@
    "last_team": null,
    "bio": "Charles Leclerc (monegasco, 29 años) pilota para Ferrari en la temporada 2026. Es 6º del mundial con 262 puntos y ha logrado una victoria.",
    "photo": "assets/drivers/leclerc.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/0Zq81zL6/s6/charles-leclerc-ferrari-freder.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg"
   },
   {
    "id": "piastri",
@@ -22825,7 +22838,7 @@
    "last_team": null,
    "bio": "Franco Colapinto (argentino, 23 años) pilota para Alpine F1 Team en la temporada 2026. Es 12º del mundial con 35 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/colapinto.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/6b8Z4yv2/s6/franco-colapinto-y-punch.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/6grQ4PjY/s6/messi-tevez-y-colapinto.jpg"
   },
   {
    "id": "bearman",
@@ -23165,6 +23178,97 @@
  ],
  "news": [
   {
+   "title": "La F1 cierra una temporada 2026 histórica con récords de asistencia y audiencia digital",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261221/1004265558/formula-1-cierra-temporada-2026-historica-records-asistencia-audiencia-digital-expansion-comercial.html",
+   "desc": "La Fórmula 1 ha publicado el balance oficial de la temporada 2026, confirmando otro año de cifras récord tanto dentro como fuera de la pista.",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/19/6b26ec04a7aca.jpeg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 1 h",
+   "ts": 1797854293.0,
+   "teams": [
+    "audi"
+   ]
+  },
+  {
+   "title": "La F1 saca pecho de un 2026 'de récord': más fans, más espectadores y más negocio",
+   "url": "https://es.motorsport.com/f1/news/formula1-cifras-record-2026-asistencia-redes/10884178/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "La Fórmula 1 asegura haber cerrado 2026 con nuevos récords de asistencia, crecimiento de audiencia y expansión comercial. El campeonato presume de haber firmado la temporada más multitudinaria de su historia pese a las críticas de",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/6n7broe0/s6/andrea-kimi-antonelli-mercedes.jpg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 1 h",
+   "ts": 1797853996.0,
+   "teams": [
+    "audi"
+   ]
+  },
+  {
+   "title": "Vídeos: Colapinto disfrutó junto a leyendas del fútbol en el homenaje a Tevez, ¡y pudo marcar!",
+   "url": "https://es.motorsport.com/f1/news/colapinto-homenaje-tevez-resultado-participacion/10884135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Fue un partido para la historia y Franco Colapinto formó parte de él. Carlos Tevez reunió a un increíble elenco de estrellas del pasado y presente del fútbol en la cancha de Boca Juniors para su merecido homenaje, y este domingo 2",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/6grQ4PjY/s6/messi-tevez-y-colapinto.jpg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 4 h",
+   "ts": 1797842135.0,
+   "teams": [
+    "alpine"
+   ]
+  },
+  {
+   "title": "Steiner explica por qué Horner y Ferrari chocarían: \"No puedes imponer tus condiciones\"",
+   "url": "https://es.motorsport.com/f1/news/steines-explica-por-que-ferrari-horner-chocar/10883825/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Casi inmediatamente después de que Frederic Vasseur dimitiera como director del equipo Ferrari el pasado 14 de diciembre, Christian Horner se situó al frente de las encuestas entre los aficionados como el gran candidato disponible",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/24vwxBz6/s6/christian-horner-red-bull-raci-3.jpg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 4 h",
+   "ts": 1797839867.0,
+   "teams": [
+    "ferrari"
+   ]
+  },
+  {
+   "title": "Un exjefe de Honda teme que Aston repita la pesadilla de McLaren: \"Lo siento mucho por Alonso\"",
+   "url": "https://es.motorsport.com/f1/news/exjefe-honda-teme-aston-repita-pesadilla-mclaren-siento-mucho-alonso/10884091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Hay historias que Fernando Alonso no querría volver a vivir. Y, precisamente, uno de los hombres que ayudó a Honda a salir de su particular infierno en la Fórmula 1 teme que la marca japonesa esté a punto de repetir algunos de los",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/YXRxPj70/s6/yasuaki-asaki-honda-racing.jpg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 5 h",
+   "ts": 1797836913.0,
+   "teams": [
+    "mclaren",
+    "aston_martin"
+   ]
+  },
+  {
+   "title": "La sala de los secretos de Ferrari en F1: el 'remote garage', desde dentro",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261221/1004265398/sala-secretos-ferrari-f1-remote-garage.html",
+   "desc": "Las fábricas de los equipos de F1 son auténticos fortines. Edificios cuyo acceso está limitado al máximo y donde se guardan secretos que valen millones. Y eso se multiplica en el caso de Ferrari. No obstante, cada año, la Scuderia",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2838aee0303.r_d.1418-344-0.jpeg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 5 h",
+   "ts": 1797835800.0,
+   "teams": [
+    "ferrari"
+   ]
+  },
+  {
    "title": "El doble adelantamiento a Alonso y Albon que los fans han elegido como el mejor de la F1 2026",
    "url": "https://es.motorsport.com/f1/news/doble-adelantamiento-alonso-albon-fans-elegido-mejor-2026/10884039/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
    "desc": "Cuatro grandes premios, cero puntos y el premio al mejor adelantamiento del año. Así de curioso ha sido el primer contacto de Rafael Cámara con la Fórmula 1, que ha tenido que esperar hasta la última vuelta de la última carrera de",
@@ -23173,71 +23277,11 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0JXRyDMY/s6/rafael-camara-haas-f1-team.jpg",
    "date": "2026-12-20",
    "date_human": "20 dic",
-   "age": "hace 2 h",
+   "age": "hace 18 h",
    "ts": 1797791186.0,
    "teams": [
     "aston_martin",
     "williams"
-   ]
-  },
-  {
-   "title": "Juncadella retrata al Verstappen más humilde y desvela lo que aún debe aprender en resistencia",
-   "url": "https://es.motorsport.com/f1/news/juncadella-desvela-verstappen-todavia-aprender-lejos-formula-1/10884051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Hay pocas cosas que se le puedan enseñar a Max Verstappen sobre cómo conducir un coche de carreras. Pero, por suerte para él y para quienes disfrutan viéndole competir más allá de la Fórmula 1, todavía quedan muchas otras que apre",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/2eZg3ppY/s6/3-mercedes-amg-team-verstappen.jpg",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 4 h",
-   "ts": 1797784624.0,
-   "teams": [
-    "red_bull"
-   ]
-  },
-  {
-   "title": "Irvine solo ve a un piloto en la F1 actual capaz de marcar las diferencias como Schumacher",
-   "url": "https://es.motorsport.com/f1/news/irvine-solo-un-piloto-altura-schumacher/10884034/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "El expiloto de Fórmula 1 Eddie Irvine considera que el tetracampeón del mundo Max Verstappen está un escalón por encima del resto de la parrilla actual, pese a que el piloto de Red Bull ha terminado como subcampeón por segunda tem",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/Y9lNqPZ2/s6/michael-schumacher-ferrari-3.jpg",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 5 h",
-   "ts": 1797781557.0,
-   "teams": [
-    "red_bull"
-   ]
-  },
-  {
-   "title": "Ferrari hace autocrítica tras su bajón en 2026: \"Debemos recuperar la armonía del equipo\"",
-   "url": "https://es.motorsport.com/f1/news/ferrari-autocritica-bajon-2026/10884027/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "El segundo puesto en el Mundial de Constructores es solo una de las claves para interpretar la temporada 2026 de Ferrari. La Scuderia mostró un potencial importante durante los meses centrales del campeonato, pero acabó cerrando e",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 6 h",
-   "ts": 1797776532.0,
-   "teams": [
-    "ferrari"
-   ]
-  },
-  {
-   "title": "La curiosa comparación de Wolff con la IA para explicar el éxito de Antonelli",
-   "url": "https://es.motorsport.com/f1/news/curiosa-comparacion-wolff-ia-explicar-exito-antonelli/10883796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Mercedes llevaba casi una década preparando a Andrea Kimi Antonelli para conquistar la Fórmula 1. Lo que ni siquiera en Brackley imaginaban era que lo haría tan pronto. Y eso que, si alguien conocía realmente el potencial del ital",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/0rVPPn70/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 7 h",
-   "ts": 1797774124.0,
-   "teams": [
-    "mercedes"
    ]
   },
   {
@@ -23249,7 +23293,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b097d57cf4c5.r_d.1175-1315-0.jpeg",
    "date": "2026-12-20",
    "date_human": "20 dic",
-   "age": "hace 13 h",
+   "age": "hace 1 d",
    "ts": 1797749400.0,
    "teams": [
     "audi"
@@ -23264,7 +23308,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b26e872a13ae.r_d.1326-719-0.jpeg",
    "date": "2026-12-19",
    "date_human": "19 dic",
-   "age": "hace 23 h",
+   "age": "hace 1 d",
    "ts": 1797716737.0,
    "teams": [
     "mercedes"
@@ -23286,126 +23330,97 @@
    ]
   },
   {
-   "title": "Toto Wolff sale al rescate de Kimi Antonelli tras las fuertes críticas recibidas",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261218/1004264660/toto-wolff-sale-rescate-kimi-antonelli-fuertes-criticas-recibidas.html",
-   "desc": "El director ejecutivo de Mercedes, Toto Wolff, ha salido al rescate de su joven campeón, Kimi Antonelli, tras el 'hate' recibido a raíz de un video que envió desde la Gala de la FIA en Shanghai, donde recibió su título de campeón ",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/16/6afb0fce49d22.jpeg",
-   "date": "2026-12-18",
-   "date_human": "18 dic",
-   "age": "hace 2 d",
-   "ts": 1797609208.0,
-   "teams": [
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Verstappen y Lambiase se abren en canal: los secretos de 11 años de gloria, tensión y lealtad en Red Bull",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261217/1004264198/verstappen-lambiase-abren-canal-secretos-11-anos-gloria-tension-lealtad-red-bull.html",
-   "desc": "La era de una de las sociedades más icónicas de la Fórmula 1 moderna ha llegado a su fin. Coincidiendo con el anuncio oficial de Red Bull que confirma el ascenso de Tom Hart como nuevo ingeniero de pista de Max Verstappen para 202",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/04/09/69d7586c711e6.jpeg",
-   "date": "2026-12-17",
-   "date_human": "17 dic",
-   "age": "hace 3 d",
-   "ts": 1797513048.0,
-   "teams": [
-    "red_bull"
-   ]
-  },
-  {
-   "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
-   "url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Even amid Formula 1’s most lopsided campaign, one wild statistic still slips past most fans. Reflecting on a decade together during their farewell episode of Red Bull Racing’s Talking Bull podcast, outgoing race engineer Gianpiero",
+   "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
+   "url": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "Sky Sports Formula 1 lead commentator David Croft has argued that McLaren's Lando Norris drove better in 2026 than he did during his title-winning campaign in 2025. Norris finished fourth in the championship on 284 points in 2026,",
    "source": "Motorsport.com",
    "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883589-b707-2.jpg",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 4 h",
-   "ts": 1797782404.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/2wlKygBY/s6/lando-norris-mclaren-a10884191-b706-2.jpg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 1 h",
+   "ts": 1797856088.0,
    "teams": [
-    "red_bull"
+    "mclaren"
    ]
   },
   {
-   "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
-   "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "With Ferrari searching for a permanent leader after Fred Vasseur’s 14 December resignation, McLaren team principal Andrea Stella quickly emerged as an obvious Italian dream target. Former Haas boss Guenther Steiner, however, poure",
-   "source": "Motorsport.com",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-a10883816-b704-2.jpg",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 5 h",
-   "ts": 1797778804.0,
-   "teams": [
-    "ferrari",
-    "mclaren",
-    "haas"
-   ]
-  },
-  {
-   "title": "F1 2027 pre-season testing: All dates, details and key information",
-   "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited testing time",
-   "source": "Autosport",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 7 h",
-   "ts": 1797771603.0,
-   "teams": []
-  },
-  {
-   "title": "David Coulthard issues ‘be careful what you wish for’ Ferrari warning",
-   "url": "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
-   "desc": "David Coulthard weighs in on Ferrari's sparring drivers.",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/21-bra-gp-2026-sat_84e7ef89-263a-4fac-ba66-d7283b2289b5.jpg?width=1200",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 9 h",
-   "ts": 1797764400.0,
-   "teams": [
-    "ferrari"
-   ]
-  },
-  {
-   "title": "Lewis Hamilton pinpoints main area Ferrari must improve for F1 2027",
-   "url": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
-   "desc": "Lewis Hamilton highlights key area of Ferrari improvement for F1 2027.",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1457879_hires.jpg?width=1200",
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 11 h",
-   "ts": 1797757200.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Which team produced the best (and worst) special livery design of 2026? | Debates and Polls",
-   "url": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
-   "desc": "Dozens of different liveries appeared on almost every Formula 1 car during the 2026 season. Which did you enjoy the most - and least? Join in this week's poll.",
+   "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
+   "url": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+   "desc": "Carlos Sainz Jnr made it clear who is the team leader in his second year at Williams but the team badly lost its way in 2026.",
    "source": "RaceFans",
    "lang": "en",
    "image": null,
-   "date": "2026-12-20",
-   "date_human": "20 dic",
-   "age": "hace 12 h",
-   "ts": 1797754531.0,
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 1 h",
+   "ts": 1797853552.0,
+   "teams": [
+    "williams"
+   ]
+  },
+  {
+   "title": "Lewis Hamilton comes under fire from Jeremy Clarkson over ‘weird view of the world’",
+   "url": "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world",
+   "desc": "Jeremy Clarkson has questioned the influence of social media on Lewis Hamilton's opinions and criticised the seven-time F1 world champion's recent comments on global wealth inequality",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-10/xpb_1446858_hires.jpg?width=1200",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 1 h",
+   "ts": 1797852300.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
+   "title": "Former F1 driver could face prison sentence over alleged luxury car fraud",
+   "url": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
+   "desc": "Adrian Sutil has gone on trial in Germany over fraud and embezzlement charges, with prosecutors alleging financial losses of at least €48 million in connection with his luxury car business",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_725385_hires.jpg?width=1200",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 2 h",
+   "ts": 1797848700.0,
    "teams": []
+  },
+  {
+   "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
+   "url": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton Keynes-bas",
+   "source": "Motorsport.com",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 3 h",
+   "ts": 1797845092.0,
+   "teams": [
+    "red_bull",
+    "mclaren"
+   ]
+  },
+  {
+   "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+   "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton Keynes-bas",
+   "source": "Autosport",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg",
+   "date": "2026-12-21",
+   "date_human": "21 dic",
+   "age": "hace 3 h",
+   "ts": 1797845057.0,
+   "teams": [
+    "red_bull",
+    "mclaren"
+   ]
   }
  ],
- "news_pool": 286,
+ "news_pool": 287,
  "history": [
   {
    "year": 2025,
