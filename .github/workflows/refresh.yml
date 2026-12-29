@@ -32,14 +32,13 @@ jobs:
           echo "páginas: $(find public -name '*.html' | wc -l)"
           echo "fotos:   $(ls public/assets/drivers | wc -l)"
 
-      - name: Vincular al proyecto existente
-        env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-        run: npx --yes vercel@latest link --yes --project pitlane --token "$VERCEL_TOKEN"
-
+      # Sin `vercel link`: las CLI nuevas fallan con «No teams available» en cuentas
+      # personales. Con el org/proyecto en el entorno, el deploy no pregunta nada.
       - name: Publicar en Vercel
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: team_UVdEiH9lHhjUmriT5H379HZj
+          VERCEL_PROJECT_ID: prj_A8zARcLLSwlANNc4VhCujxvGDT3V
         run: npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN"
 
       # El despliegue ya ha ocurrido: guardar los datos en el repo es un extra,
