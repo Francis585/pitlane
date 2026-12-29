@@ -2225,7 +2225,7 @@
    "country_es": "Singapur",
    "flag": "🇸🇬",
    "wiki": "Marina_Bay_Street_Circuit",
-   "photo": null,
+   "photo": "assets/circuits/marina_bay.jpg",
    "about": "Marina Bay Street Circuit, en Marina Bay (Singapur). Ha acogido 17 ediciones del mundial desde 2008, con 9 ganadores distintos. El equipo más laureado es Red Bull, con 5 victorias. El piloto con más triunfos es Sebastian Vettel (5). El trazado mide 4.940 km y la carrera se disputa a 62 vueltas.",
    "round": 17,
    "gp": "GP de Singapur",
@@ -2370,7 +2370,7 @@
    "country_es": "Estados Unidos",
    "flag": "🇺🇸",
    "wiki": "Circuit_of_the_Americas",
-   "photo": null,
+   "photo": "assets/circuits/americas.jpg",
    "about": "Circuit of the Americas, en Austin (Estados Unidos). Ha acogido 14 ediciones del mundial desde 2012, con 7 ganadores distintos. El equipo más laureado es Mercedes, con 6 victorias. El piloto con más triunfos es Lewis Hamilton (5). El trazado mide 5.513 km y la carrera se disputa a 56 vueltas.",
    "round": 18,
    "gp": "GP de Estados Unidos",
@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2026-12-29T15:44:31+00:00",
+ "generated": "2026-12-29T23:03:09+00:00",
  "round": 23,
  "total_races": 23,
  "rounds_done": 23,
@@ -21036,6 +21036,23 @@
    ],
    "news": [
     {
+     "title": "Los directores de F1 eligen al mejor piloto de 2026 y no es Antonelli: subidón para Alonso",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261229/1004268045/directores-f1-eligen-mejor-piloto-2026-no-campeon-antonelli-subidon-alonso.html",
+     "desc": "Con sólo 20 años, 2 meses y 7 días, Kimi Antonelli (Mercedes) pulverizó este año el récord de campeón mundial más joven de la historia de la F1 al batir por más de tres años la anterior plusmarca que poseía el alemán Sebastian Vet",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/02/6ae7d7a41081d.r_d.849-1200-0.jpeg",
+     "date": "2026-12-29",
+     "date_human": "29 dic",
+     "age": "hace 2 h",
+     "ts": 1798576327.0,
+     "teams": [
+      "mercedes",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "El día que Antonelli convirtió un reto de iRacing en una victoria en la Fórmula 1",
      "url": "https://es.motorsport.com/f1/news/dia-antonelli-convirtio-reto-iracing-victoria-formula-1/10885189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Lo que para muchos habría sido un domingo de daños limitados, para Andrea Kimi Antonelli acabó siendo algo parecido a una de sus tardes jugando a iRacing. Con la pequeña diferencia de que esta vez estaba en Monza, ante miles de co",
@@ -21076,7 +21093,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-25",
      "date_human": "25 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1798229036.0,
      "teams": [
       "ferrari",
@@ -21094,7 +21111,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2wlEb8BY/s6/kimi-antonelli-peter-bonningto.jpg",
      "date": "2026-12-25",
      "date_human": "25 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1798226494.0,
      "teams": [
       "mercedes"
@@ -21110,26 +21127,10 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6lmA3v10/s6/lewis-hamilton-ferrari-4.jpg",
      "date": "2026-12-25",
      "date_human": "25 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1798216303.0,
      "teams": [
       "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Oficial: Kimi Antonelli renuncia a su derecho exclusivo de llevar el nº1 y sigue fiel a Ayrton Senna",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261223/1004266448/oficial-kimi-antonelli-renuncia-derecho-exclusivo-llevar-no1-sigue-fiel-ayrton-senna.html",
-     "desc": "La FIA ha publicado este miércoles los números que portarán los pilotos de la parrilla 2027 del Mundial de F1 y se ha confirmado que el vigente campeón, el italiano Andrea Kimi Antonelli&nbsp;ha renunciado al derecho exclusivo de ",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/19/6b26ec04a7aca.jpeg",
-     "date": "2026-12-23",
-     "date_human": "23 dic",
-     "age": "hace 5 d",
-     "ts": 1798053861.0,
-     "teams": [
       "mercedes"
      ],
      "own": true
@@ -21137,7 +21138,7 @@
    ],
    "photo": "assets/drivers/antonelli.jpg",
    "photo_of": "Andrea Kimi Antonelli",
-   "car": null
+   "car": "assets/teams/mercedes-car.jpg"
   },
   {
    "id": "ferrari",
@@ -21190,7 +21191,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 2 h",
+     "age": "hace 9 h",
      "ts": 1798548984.0,
      "teams": [
       "ferrari",
@@ -21207,7 +21208,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 3 h",
+     "age": "hace 10 h",
      "ts": 1798546785.0,
      "teams": [
       "ferrari",
@@ -21224,7 +21225,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/725jKDlY/s6/christian-horner-zu-ferrari-darum-zweifeln-ex-formel-1-teamchefs-26122804.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 4 h",
+     "age": "hace 11 h",
      "ts": 1798542281.0,
      "teams": [
       "ferrari"
@@ -21240,7 +21241,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 21 h",
+     "age": "hace 1 d",
      "ts": 1798481599.0,
      "teams": [
       "ferrari",
@@ -21257,7 +21258,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2eZxJV1Y/s6/charles-leclerc-ferrari-3.jpg",
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 21 h",
+     "age": "hace 1 d",
      "ts": 1798479816.0,
      "teams": [
       "ferrari"
@@ -21329,6 +21330,22 @@
    ],
    "news": [
     {
+     "title": "\"Soy como el Pogacar de la F1\", bromea Verstappen al hablar de las reglas de 2026",
+     "url": "https://es.motorsport.com/f1/news/pogacar-verstappen-reglas-formula1-2026/10885414/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Aunque Max Verstappen no es precisamente un entusiasta del reglamento actual de la Fórmula 1, el holandés demostró tanto en Las Vegas como en Abu Dhabi que ya ha conseguido dominar a la perfección el arte de la gestión energética.",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-29",
+     "date_human": "29 dic",
+     "age": "hace 5 h",
+     "ts": 1798566575.0,
+     "teams": [
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
      "title": "El top 10 de la F1 2026 según los jefes de equipo: Alonso, 7º",
      "url": "https://es.motorsport.com/f1/news/top10-pilotos-jefes-equipo-2026/10885443/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Aunque se le escapó por poco el título, no así el aprecio del paddock. Max Verstappen ha sido elegido piloto del año 2026 por los jefes de equipo, tras la encuesta anual organizada en exclusiva por la página web oficial de la Fórm",
@@ -21337,7 +21354,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjE8BY/s6/fernando-alonso-aston-martin-l-2.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 2 h",
+     "age": "hace 9 h",
      "ts": 1798550432.0,
      "teams": [
       "red_bull",
@@ -21354,7 +21371,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 7 h",
+     "age": "hace 15 h",
      "ts": 1798530348.0,
      "teams": [
       "red_bull"
@@ -21403,30 +21420,12 @@
      "image": "https://cdn-1.motorsport.com/images/amp/G0o4q8j2/s6/max-und-red-bull-warum-guenther-steiner-auf-verstappen-fuer-2027-setzt-26122602.jpg",
      "date": "2026-12-26",
      "date_human": "26 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1798312063.0,
      "teams": [
       "ferrari",
       "red_bull",
       "haas"
-     ],
-     "own": true
-    },
-    {
-     "title": "Por qué Mekies nunca se arrepentirá de la apuesta de Red Bull con Verstappen en 2025",
-     "url": "https://es.motorsport.com/f1/news/mekies-apuesta-red-bull-verstappen-2025/10884611/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Una de las grandes historias de la temporada 2026 fue el extraordinario debut de Red Bull como fabricante de motores. Fue capaz de plantar cara a Mercedes desde el primer día y de fabricar un motor más potente que los de Ferrari y",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-25",
-     "date_human": "25 dic",
-     "age": "hace 3 d",
-     "ts": 1798229036.0,
-     "teams": [
-      "ferrari",
-      "mercedes",
-      "red_bull"
      ],
      "own": true
     }
@@ -21519,7 +21518,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
      "date": "2026-12-25",
      "date_human": "25 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1798221868.0,
      "teams": [
       "mclaren"
@@ -21551,7 +21550,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2023/11/16/6555caedeaaed.r_d.3009-2299-0.jpeg",
      "date": "2026-12-23",
      "date_human": "23 dic",
-     "age": "hace 5 d",
+     "age": "hace 6 d",
      "ts": 1798056767.0,
      "teams": [
       "mclaren",
@@ -21568,7 +21567,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/04/09/69d75e319a768.jpeg",
      "date": "2026-12-15",
      "date_human": "15 dic",
-     "age": "hace 13 d",
+     "age": "hace 14 d",
      "ts": 1797357535.0,
      "teams": [
       "red_bull",
@@ -21640,24 +21639,6 @@
      "own": true
     },
     {
-     "title": "Pérez lanza un dardo a Red Bull y asegura estar en el mejor momento de su carrera",
-     "url": "https://es.motorsport.com/f1/news/perez-dardo-red-bull-reivindica-ano-sin-puntos/10884675/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Para recuperar parte de su reputación como piloto de Fórmula 1, que había quedado considerablemente dañada en sus últimos años, Sergio Pérez ni siquiera tuvo que competir en la categoría en 2025. En cierto modo, Liam Lawson y Yuki",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6x7Lak1Y/s6/sergio-perez-cadillac-racing.jpg",
-     "date": "2026-12-24",
-     "date_human": "24 dic",
-     "age": "hace 4 d",
-     "ts": 1798134162.0,
-     "teams": [
-      "red_bull",
-      "rb",
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
      "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
      "url": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
      "desc": "Red Bull Formula 1 driver Isack Hadjar was left delighted after his team-mate and four-time champion Max Verstappen remembered the lap time that earned him his first F1 pole position. In a video posted by Red Bull, the pair looked",
@@ -21666,7 +21647,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10885330-b707-2.jpg",
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 22 h",
+     "age": "hace 1 d",
      "ts": 1798477205.0,
      "teams": [
       "red_bull",
@@ -21718,6 +21699,23 @@
      "date_human": "17 dic",
      "age": "hace 12 d",
      "ts": 1797495488.0,
+     "teams": [
+      "red_bull",
+      "rb"
+     ],
+     "own": true
+    },
+    {
+     "title": "Autosport Top 50 of 2026: #11 Liam Lawson",
+     "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "desc": "This has been a true career renaissance. Seemingly down and out after being bumped out of Red Bull last year just two races in, Lawson dug deep to become one of 2026’s top performers. Frequently the gatekeeper between the frontrun",
+     "source": "Autosport",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/YMXbkj12/s6/top-50-2026-dotcom11.jpg",
+     "date": "2026-12-17",
+     "date_human": "17 dic",
+     "age": "hace 12 d",
+     "ts": 1797495352.0,
      "teams": [
       "red_bull",
       "rb"
@@ -21780,7 +21778,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 2 h",
+     "age": "hace 9 h",
      "ts": 1798548984.0,
      "teams": [
       "ferrari",
@@ -21805,17 +21803,35 @@
      "own": true
     },
     {
-     "title": "Sin dormir hasta Brooklyn: cuando Gasly debutó en la Fórmula E a última hora",
-     "url": "https://es.motorsport.com/f1/news/historia-cuando-gasly-debuto-formulae/10884678/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Cuando la actual generación de monoplazas de Fórmula 1 se presentó por primera vez al público y empezó a competir, el protagonismo de los niveles de carga de las baterías hizo que se mencionara con frecuencia el nombre de otro cam",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Zq8kJN6/s6/formula-e-new-york-eprix-2017-.jpg",
-     "date": "2026-12-25",
-     "date_human": "25 dic",
-     "age": "hace 4 d",
-     "ts": 1798194946.0,
+     "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+     "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "desc": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the night race on ",
+     "source": "Autosport",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-29",
+     "date_human": "29 dic",
+     "age": "hace 7 h",
+     "ts": 1798558460.0,
      "teams": [
+      "red_bull",
+      "alpine"
+     ],
+     "own": true
+    },
+    {
+     "title": "\"Then I'm like the Pogacar of F1\" – Max Verstappen jokes about yo-yo racing in 2026",
+     "url": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "desc": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the night race on ",
+     "source": "Motorsport.com",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+     "date": "2026-12-29",
+     "date_human": "29 dic",
+     "age": "hace 7 h",
+     "ts": 1798558361.0,
+     "teams": [
+      "red_bull",
       "alpine"
      ],
      "own": true
@@ -21829,7 +21845,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 6 h",
+     "age": "hace 13 h",
      "ts": 1798535055.0,
      "teams": [
       "alpine"
@@ -21847,22 +21863,6 @@
      "date_human": "28 dic",
      "age": "hace 1 d",
      "ts": 1798453802.0,
-     "teams": [
-      "alpine"
-     ],
-     "own": true
-    },
-    {
-     "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
-     "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The team is expected to depart from its usual blue hue as",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg",
-     "date": "2026-12-22",
-     "date_human": "22 dic",
-     "age": "hace 7 d",
-     "ts": 1797952728.0,
      "teams": [
       "alpine"
      ],
@@ -21924,7 +21924,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 21 h",
+     "age": "hace 1 d",
      "ts": 1798481599.0,
      "teams": [
       "ferrari",
@@ -21958,7 +21958,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/G0o4q8j2/s6/max-und-red-bull-warum-guenther-steiner-auf-verstappen-fuer-2027-setzt-26122602.jpg",
      "date": "2026-12-26",
      "date_human": "26 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1798312063.0,
      "teams": [
       "ferrari",
@@ -21976,7 +21976,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 21 h",
+     "age": "hace 1 d",
      "ts": 1798480504.0,
      "teams": [
       "haas"
@@ -22060,7 +22060,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg",
      "date": "2026-12-27",
      "date_human": "27 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798389069.0,
      "teams": [
       "audi"
@@ -22092,7 +22092,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/20/6b28057a84121.jpeg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 8 d",
+     "age": "hace 9 d",
      "ts": 1797789084.0,
      "teams": [
       "audi"
@@ -22203,7 +22203,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 3 h",
+     "age": "hace 10 h",
      "ts": 1798546785.0,
      "teams": [
       "ferrari",
@@ -22269,7 +22269,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b1fdb8cf23e1.r_d.1765-456-0.jpeg",
      "date": "2026-12-14",
      "date_human": "14 dic",
-     "age": "hace 14 d",
+     "age": "hace 15 d",
      "ts": 1797272483.0,
      "teams": [
       "williams"
@@ -22285,7 +22285,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 3 h",
+     "age": "hace 11 h",
      "ts": 1798545355.0,
      "teams": [
       "williams"
@@ -22340,6 +22340,39 @@
    ],
    "news": [
     {
+     "title": "Los directores de F1 eligen al mejor piloto de 2026 y no es Antonelli: subidón para Alonso",
+     "url": "https://www.mundodeportivo.com/motor/f1/20261229/1004268045/directores-f1-eligen-mejor-piloto-2026-no-campeon-antonelli-subidon-alonso.html",
+     "desc": "Con sólo 20 años, 2 meses y 7 días, Kimi Antonelli (Mercedes) pulverizó este año el récord de campeón mundial más joven de la historia de la F1 al batir por más de tres años la anterior plusmarca que poseía el alemán Sebastian Vet",
+     "source": "Mundo Deportivo",
+     "lang": "es",
+     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/02/6ae7d7a41081d.r_d.849-1200-0.jpeg",
+     "date": "2026-12-29",
+     "date_human": "29 dic",
+     "age": "hace 2 h",
+     "ts": 1798576327.0,
+     "teams": [
+      "mercedes",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
+     "title": "¿Es el Aston Martin de 2026 el peor F1 de la historia de Newey? Lo que dicen los datos",
+     "url": "https://es.motorsport.com/f1/news/analisis-aston-martin-2026-peor-coche-historia-newey-datos/10885469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "En 2023, uno de los coches de Adrian Newey ganó 21 de los 22 grandes premios de una temporada de Fórmula 1. Tres años después, otro de sus monoplazas, lastrado en gran medida por los problemas de fiabilidad y rendimiento del motor",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0mXyzLG6/s6/adrian-newey-aston-martin-raci.jpg",
+     "date": "2026-12-29",
+     "date_human": "29 dic",
+     "age": "hace 5 h",
+     "ts": 1798564006.0,
+     "teams": [
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "El top 10 de la F1 2026 según los jefes de equipo: Alonso, 7º",
      "url": "https://es.motorsport.com/f1/news/top10-pilotos-jefes-equipo-2026/10885443/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Aunque se le escapó por poco el título, no así el aprecio del paddock. Max Verstappen ha sido elegido piloto del año 2026 por los jefes de equipo, tras la encuesta anual organizada en exclusiva por la página web oficial de la Fórm",
@@ -22348,7 +22381,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjE8BY/s6/fernando-alonso-aston-martin-l-2.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 2 h",
+     "age": "hace 9 h",
      "ts": 1798550432.0,
      "teams": [
       "red_bull",
@@ -22365,7 +22398,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0rVP4Xd0/s6/daniel-ricciardo-fernando-alon.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 6 h",
+     "age": "hace 14 h",
      "ts": 1798533918.0,
      "teams": [
       "aston_martin"
@@ -22381,7 +22414,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2QedkVP2/s6/koji-watanabe-honda-racing.jpg",
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 23 h",
+     "age": "hace 1 d",
      "ts": 1798475014.0,
      "teams": [
       "aston_martin"
@@ -22397,41 +22430,8 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2y7Qapn6/s6/fernando-alonso-aston-martin-r.jpg",
      "date": "2026-12-27",
      "date_human": "27 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798391478.0,
-     "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Honda detalla por qué su \"tecnología exclusiva\" no funciona con el nuevo reglamento de F1",
-     "url": "https://es.motorsport.com/f1/news/honda-por-que-tecnologia-exclusiva-no-funciona-nuevo-reglamento/10884983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El primer año de la colaboración de Honda con Aston Martin en la Fórmula 1 ha resultado ser un gran reto. El equipo con sede en Silverstone solo superó a Cadillac en el campeonato de constructores y sufrió un total de 23 abandonos",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0kZXBxV6/s6/fernando-alonso-aston-martin-r.jpg",
-     "date": "2026-12-26",
-     "date_human": "26 dic",
-     "age": "hace 3 d",
-     "ts": 1798277761.0,
-     "teams": [
-      "aston_martin",
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "Repaso de la F1 2026: Aston Martin vive una pesadilla con Honda",
-     "url": "https://es.motorsport.com/f1/news/repaso-formula1-2026-aston-martin-pesadilla-honda/10884947/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Cuando Adrian Newey se presentó ante los medios de comunicación en la primera carrera de la temporada 2026 de la Fórmula 1 para admitir que a Aston Martin le esperaba un año difícil, probablemente pocos creyeron que acabaría siend",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2Qe8xBN2/s6/fernando-alonso-aston-martin-r.jpg",
-     "date": "2026-12-25",
-     "date_human": "25 dic",
-     "age": "hace 3 d",
-     "ts": 1798216774.0,
      "teams": [
       "aston_martin"
      ],
@@ -22482,7 +22482,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0ZR7WMR0/s6/zak-brown-ceo-mclaren-racing-w.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 5 h",
+     "age": "hace 12 h",
      "ts": 1798540430.0,
      "teams": [
       "cadillac"
@@ -22530,7 +22530,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6x7L4R5Y/s6/perez-en-emily-in-paris.jpg",
      "date": "2026-12-26",
      "date_human": "26 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1798300826.0,
      "teams": [
       "cadillac"
@@ -22627,7 +22627,7 @@
    "last_team": null,
    "bio": "Max Verstappen (neerlandés, 29 años) pilota para Red Bull en la temporada 2026. Es segundo del mundial con 341 puntos y suma 5 victorias.",
    "photo": "assets/drivers/max_verstappen.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg"
   },
   {
    "id": "russell",
@@ -22679,7 +22679,7 @@
    "last_team": null,
    "bio": "Lando Norris (británico, 27 años) pilota para McLaren en la temporada 2026. Es cuarto del mundial con 284 puntos y suma 3 victorias.",
    "photo": "assets/drivers/norris.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/2y7QgaK6/s6/lando-norris-mclaren-a10884690-b708-2.jpg"
+   "press_photo": null
   },
   {
    "id": "hamilton",
@@ -23227,6 +23227,78 @@
  ],
  "news": [
   {
+   "title": "Los directores de F1 eligen al mejor piloto de 2026 y no es Antonelli: subidón para Alonso",
+   "url": "https://www.mundodeportivo.com/motor/f1/20261229/1004268045/directores-f1-eligen-mejor-piloto-2026-no-campeon-antonelli-subidon-alonso.html",
+   "desc": "Con sólo 20 años, 2 meses y 7 días, Kimi Antonelli (Mercedes) pulverizó este año el récord de campeón mundial más joven de la historia de la F1 al batir por más de tres años la anterior plusmarca que poseía el alemán Sebastian Vet",
+   "source": "Mundo Deportivo",
+   "lang": "es",
+   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/02/6ae7d7a41081d.r_d.849-1200-0.jpeg",
+   "date": "2026-12-29",
+   "date_human": "29 dic",
+   "age": "hace 2 h",
+   "ts": 1798576327.0,
+   "teams": [
+    "mercedes",
+    "aston_martin"
+   ]
+  },
+  {
+   "title": "Ben Sulayem admite que amenazó a los pilotos con la superlicencia si no corrían en Qatar y Abu Dhabi",
+   "url": "https://es.motorsport.com/f1/news/ben-sulayem-admite-amenazo-pilotos-superlicencia-si-no-corrian-qatar-abu-dhabi/10885504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "La Fórmula 1 acabó la temporada 2026 en Qatar y Abu Dhabi con aparente normalidad. Sin embargo, lo que sucedió en los despachos durante los meses previos a aquellas dos citas fue bastante más turbulento de lo que se pudo apreciar ",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/24vxaKX6/s6/george-russell-y-mohammed-ben-.jpg",
+   "date": "2026-12-29",
+   "date_human": "29 dic",
+   "age": "hace 3 h",
+   "ts": 1798570807.0,
+   "teams": []
+  },
+  {
+   "title": "\"Soy como el Pogacar de la F1\", bromea Verstappen al hablar de las reglas de 2026",
+   "url": "https://es.motorsport.com/f1/news/pogacar-verstappen-reglas-formula1-2026/10885414/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Aunque Max Verstappen no es precisamente un entusiasta del reglamento actual de la Fórmula 1, el holandés demostró tanto en Las Vegas como en Abu Dhabi que ya ha conseguido dominar a la perfección el arte de la gestión energética.",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+   "date": "2026-12-29",
+   "date_human": "29 dic",
+   "age": "hace 5 h",
+   "ts": 1798566575.0,
+   "teams": [
+    "red_bull"
+   ]
+  },
+  {
+   "title": "¿Es el Aston Martin de 2026 el peor F1 de la historia de Newey? Lo que dicen los datos",
+   "url": "https://es.motorsport.com/f1/news/analisis-aston-martin-2026-peor-coche-historia-newey-datos/10885469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "En 2023, uno de los coches de Adrian Newey ganó 21 de los 22 grandes premios de una temporada de Fórmula 1. Tres años después, otro de sus monoplazas, lastrado en gran medida por los problemas de fiabilidad y rendimiento del motor",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/0mXyzLG6/s6/adrian-newey-aston-martin-raci.jpg",
+   "date": "2026-12-29",
+   "date_human": "29 dic",
+   "age": "hace 5 h",
+   "ts": 1798564006.0,
+   "teams": [
+    "aston_martin"
+   ]
+  },
+  {
+   "title": "\"No hay ninguna razón\" por la que una mujer no pueda ser campeona de F1",
+   "url": "https://es.motorsport.com/f1/news/bruno-senna-no-ve-motivos-por-que-mujer-no-pueda-ganar-mundial/10885476/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "El expiloto de Fórmula 1 Bruno Senna ha hablado sobre la posibilidad de que una mujer se proclame campeona del mundo de F1 en el futuro. Ninguna mujer ha disputado un gran premio desde que Lella Lombardi lo hiciera en 1976. La dir",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/2wBXQoB0/s6/bruno-senna-y-emerson-fittipal-3.jpg",
+   "date": "2026-12-29",
+   "date_human": "29 dic",
+   "age": "hace 7 h",
+   "ts": 1798559682.0,
+   "teams": []
+  },
+  {
    "title": "Sepang niega contactos con la F1 para acoger el inicio de la temporada 2027",
    "url": "https://es.motorsport.com/f1/news/sepang-niega-conversaciones-inagugurar-temporada-sustituto-bahrein-2027/10885446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
    "desc": "El Circuito Internacional de Sepang ha negado estar en conversaciones para albergar la primera cita de la temporada 2027 de Fórmula 1 o para acoger los test de pretemporada en lugar de Bahrein. Varios medios europeos habían apunta",
@@ -23235,72 +23307,9 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0kZXpLD6/s6/isack-hadjar-red-bull-racing-3.jpg",
    "date": "2026-12-29",
    "date_human": "29 dic",
-   "age": "hace 1 h",
+   "age": "hace 8 h",
    "ts": 1798554980.0,
    "teams": []
-  },
-  {
-   "title": "El top 10 de la F1 2026 según los jefes de equipo: Alonso, 7º",
-   "url": "https://es.motorsport.com/f1/news/top10-pilotos-jefes-equipo-2026/10885443/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Aunque se le escapó por poco el título, no así el aprecio del paddock. Max Verstappen ha sido elegido piloto del año 2026 por los jefes de equipo, tras la encuesta anual organizada en exclusiva por la página web oficial de la Fórm",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjE8BY/s6/fernando-alonso-aston-martin-l-2.jpg",
-   "date": "2026-12-29",
-   "date_human": "29 dic",
-   "age": "hace 2 h",
-   "ts": 1798550432.0,
-   "teams": [
-    "red_bull",
-    "aston_martin"
-   ]
-  },
-  {
-   "title": "Repaso de la F1 2026: Alpine supera la agitación para ver la luz al final del túnel",
-   "url": "https://es.motorsport.com/f1/news/repaso-2026-alpine-supera-agitacion/10885431/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "\"La respuesta es 'ni'. Eso significa que no, que sí y que está en medio\". Quizá fue Flavio Briatore quien mejor resumió la temporada de Alpine con sus palabras durante el fin de semana del Gran Premio de Las Vegas. La escudería fr",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
-   "date": "2026-12-29",
-   "date_human": "29 dic",
-   "age": "hace 2 h",
-   "ts": 1798548984.0,
-   "teams": [
-    "ferrari",
-    "alpine"
-   ]
-  },
-  {
-   "title": "Por qué la celebración del 50º aniversario de Williams será una mezcla de orgullo y culpa",
-   "url": "https://es.motorsport.com/f1/news/por-que-williams-celebracion-50-orgullo-culpa/10885392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "La temporada 2027 marca el 50º aniversario de una de las escuderías más antiguas de la Fórmula 1. Williams cumple 50 años el 8 de febrero, un momento que conmemorará con un evento para aficionados en Londres denominado \"W50 Live\".",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-   "date": "2026-12-29",
-   "date_human": "29 dic",
-   "age": "hace 3 h",
-   "ts": 1798546785.0,
-   "teams": [
-    "ferrari",
-    "williams"
-   ]
-  },
-  {
-   "title": "¿Christian Horner a Ferrari? Por qué lo dudan algunos exjefes de equipo de F1",
-   "url": "https://es.motorsport.com/f1/news/horner-ferrari-por-que-dudan-algunos-exjefes-equipo-formula1/10885282/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "En enero se decidirá quién será el nuevo director del equipo Ferrari en la Fórmula 1. Otmar Szafnauer y Günther Steiner, que han sido team principals en la categoría reina durante varios años, no se imaginan que la elección de la ",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/725jKDlY/s6/christian-horner-zu-ferrari-darum-zweifeln-ex-formel-1-teamchefs-26122804.jpg",
-   "date": "2026-12-29",
-   "date_human": "29 dic",
-   "age": "hace 4 h",
-   "ts": 1798542281.0,
-   "teams": [
-    "ferrari"
-   ]
   },
   {
    "title": "Ben Sulayem abre la puerta de la F1 a las marcas chinas",
@@ -23337,7 +23346,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/27/6b31756f53faf.jpeg",
    "date": "2026-12-27",
    "date_human": "27 dic",
-   "age": "hace 1 d",
+   "age": "hace 2 d",
    "ts": 1798407165.0,
    "teams": []
   },
@@ -23357,48 +23366,50 @@
    ]
   },
   {
-   "title": "El troleo de Fernando Alonso a Lando Norris: la broma más curiosa del amigo invisible de F1",
-   "url": "https://www.mundodeportivo.com/motor/f1/20261223/1004266457/troleo-fernando-alonso-lando-norris-broma-curiosa-amigo-invisible-f1.html",
-   "desc": "Hay tradiciones que no deben perderse y una de ellas es la de los pilotos de F1 marcándose un amigo invisible a las puertas de la Navidad. Antes de despedirse durante el último Gran Premio dejan su regalo y protagonizan el consigu",
-   "source": "Mundo Deportivo",
-   "lang": "es",
-   "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2023/11/16/6555caedeaaed.r_d.3009-2299-0.jpeg",
-   "date": "2026-12-23",
-   "date_human": "23 dic",
-   "age": "hace 5 d",
-   "ts": 1798056767.0,
+   "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
+   "url": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "One of the keys to Mercedes's success in the 2026 world championship was its ability to arrive at the start of the season with a car that was already very competitive. With a regulatory change of such magnitude, starting on the ri",
+   "source": "Motorsport.com",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/6x7L4wjY/s6/simone-resta-mercedes.jpg",
+   "date": "2026-12-29",
+   "date_human": "29 dic",
+   "age": "hace 5 h",
+   "ts": 1798565503.0,
    "teams": [
-    "mclaren",
-    "aston_martin"
+    "mercedes"
    ]
   },
   {
-   "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
-   "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular again. Speaking at the World Sports Summit in Dubai on Mon",
-   "source": "Motorsport.com",
+   "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+   "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the night race on ",
+   "source": "Autosport",
    "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s6/mohammed-bin-sulayem-president-a10885454-b708-2.jpg",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
    "date": "2026-12-29",
    "date_human": "29 dic",
-   "age": "hace 1 h",
-   "ts": 1798553506.0,
-   "teams": []
+   "age": "hace 7 h",
+   "ts": 1798558460.0,
+   "teams": [
+    "red_bull",
+    "alpine"
+   ]
   },
   {
-   "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque. The photos, taken by Ferrari USA and shared by Hypebeast in a ",
+   "title": "\"Then I'm like the Pogacar of F1\" – Max Verstappen jokes about yo-yo racing in 2026",
+   "url": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the night race on ",
    "source": "Motorsport.com",
    "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
    "date": "2026-12-29",
    "date_human": "29 dic",
-   "age": "hace 2 h",
-   "ts": 1798551303.0,
+   "age": "hace 7 h",
+   "ts": 1798558361.0,
    "teams": [
-    "ferrari",
-    "mercedes"
+    "red_bull",
+    "alpine"
    ]
   },
   {
@@ -23410,7 +23421,7 @@
    "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
    "date": "2026-12-29",
    "date_human": "29 dic",
-   "age": "hace 3 h",
+   "age": "hace 11 h",
    "ts": 1798545355.0,
    "teams": [
     "williams"
@@ -23425,7 +23436,7 @@
    "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460226_hires.jpg?width=1200",
    "date": "2026-12-29",
    "date_human": "29 dic",
-   "age": "hace 4 h",
+   "age": "hace 11 h",
    "ts": 1798543848.0,
    "teams": []
   },
@@ -23438,28 +23449,12 @@
    "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1415413_hires.jpg?width=1200",
    "date": "2026-12-29",
    "date_human": "29 dic",
-   "age": "hace 5 h",
+   "age": "hace 12 h",
    "ts": 1798538400.0,
    "teams": []
-  },
-  {
-   "title": "Ferrari ‘approached Horner over team principal role’ – report | Formula 1",
-   "url": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
-   "desc": "Ferrari is reportedly considering former Red Bull team principal Christian Horner as a replacement for Frederic Vasseur.",
-   "source": "RaceFans",
-   "lang": "en",
-   "image": null,
-   "date": "2026-12-29",
-   "date_human": "29 dic",
-   "age": "hace 5 h",
-   "ts": 1798538155.0,
-   "teams": [
-    "ferrari",
-    "red_bull"
-   ]
   }
  ],
- "news_pool": 271,
+ "news_pool": 272,
  "history": [
   {
    "year": 2025,
