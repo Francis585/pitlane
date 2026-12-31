@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2026-12-30T23:54:04+00:00",
+ "generated": "2026-12-31T13:03:14+00:00",
  "round": 23,
  "total_races": 23,
  "rounds_done": 23,
@@ -21036,6 +21036,40 @@
    ],
    "news": [
     {
+     "title": "Así logró Red Bull grandes avances con su motor de F1 2026 sin la ayuda del ADUO",
+     "url": "https://es.motorsport.com/f1/news/31-12-how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885693/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "La sorpresa fue muy grande cuando se filtró en el paddock de la Fórmula 1 en Mónaco el resultado del primer periodo de ADUO (Sistema de Oportunidades Adicionales de Desarrollo y Mejora). Era el de Red Bull, y no el de Mercedes, el",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/27NoV9x0/s6/isack-hadjar-red-bull-racing-2.jpg",
+     "date": "2026-12-31",
+     "date_human": "31 dic",
+     "age": "hace 1 h",
+     "ts": 1798718532.0,
+     "teams": [
+      "mercedes",
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
+     "title": "Ferrari da un golpe maestro en la F1: ficha a un ingeniero de motores de Mercedes",
+     "url": "https://es.motorsport.com/f1/news/ferrari-golpe-maestro-ingeniero-mercedes-motores/10885682/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Ferrari, antes del cierre del Departamento de Competición por las vacaciones —impuesto por la FIA con motivo de las fiestas—, ha cerrado un importante fichaje: tras un largo \"periodo de jardinería o gardening leave\", el ingeniero ",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YWKAk3yY/s6/charles-leclerc-ferrari.jpg",
+     "date": "2026-12-31",
+     "date_human": "31 dic",
+     "age": "hace 3 h",
+     "ts": 1798707678.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
      "title": "Steiner pone en duda la mejora de Hamilton con Ferrari F1 en 2026",
      "url": "https://es.motorsport.com/f1/news/steiner-hamilton-duda-mejora-ferrari/10885543/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "¿Fue un error por parte de Lewis Hamilton dejar Mercedes para fichar por Ferrari de cara a la temporada 2025? \"Yo diría que está bastante claro\", dice Guenther Steiner cuando se le plantea precisamente esta hipótesis en el podcast",
@@ -21044,7 +21078,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/25dLj9k0/s6/lewis-hamilton-ferrari.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 7 h",
+     "age": "hace 20 h",
      "ts": 1798648189.0,
      "teams": [
       "ferrari",
@@ -21061,7 +21095,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/03/6b118d9e9b096.jpeg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 11 h",
+     "age": "hace 1 d",
      "ts": 1798634780.0,
      "teams": [
       "mercedes",
@@ -21078,7 +21112,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6x7L4wjY/s6/simone-resta-mercedes.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 11 h",
+     "age": "hace 1 d",
      "ts": 1798632328.0,
      "teams": [
       "mercedes"
@@ -21094,43 +21128,10 @@
      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1l92/s6/andrea-kimi-antonelli-mercedes-3.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 15 h",
+     "age": "hace 1 d",
      "ts": 1798620006.0,
      "teams": [
       "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Los directores de F1 eligen al mejor piloto de 2026 y no es Antonelli: subidón para Alonso",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261229/1004268045/directores-f1-eligen-mejor-piloto-2026-no-campeon-antonelli-subidon-alonso.html",
-     "desc": "Con sólo 20 años, 2 meses y 7 días, Kimi Antonelli (Mercedes) pulverizó este año el récord de campeón mundial más joven de la historia de la F1 al batir por más de tres años la anterior plusmarca que poseía el alemán Sebastian Vet",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/02/6ae7d7a41081d.r_d.849-1200-0.jpeg",
-     "date": "2026-12-29",
-     "date_human": "29 dic",
-     "age": "hace 1 d",
-     "ts": 1798576327.0,
-     "teams": [
-      "mercedes",
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "El día que Antonelli convirtió un reto de iRacing en una victoria en la Fórmula 1",
-     "url": "https://es.motorsport.com/f1/news/dia-antonelli-convirtio-reto-iracing-victoria-formula-1/10885189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Lo que para muchos habría sido un domingo de daños limitados, para Andrea Kimi Antonelli acabó siendo algo parecido a una de sus tardes jugando a iRacing. Con la pequeña diferencia de que esta vez estaba en Monza, ante miles de co",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Lde4XP0/s6/andrea-kimi-antonelli-mercedes.jpg",
-     "date": "2026-12-28",
-     "date_human": "28 dic",
-     "age": "hace 2 d",
-     "ts": 1798467745.0,
-     "teams": [
       "mercedes"
      ],
      "own": true
@@ -21183,6 +21184,23 @@
    ],
    "news": [
     {
+     "title": "Ferrari da un golpe maestro en la F1: ficha a un ingeniero de motores de Mercedes",
+     "url": "https://es.motorsport.com/f1/news/ferrari-golpe-maestro-ingeniero-mercedes-motores/10885682/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Ferrari, antes del cierre del Departamento de Competición por las vacaciones —impuesto por la FIA con motivo de las fiestas—, ha cerrado un importante fichaje: tras un largo \"periodo de jardinería o gardening leave\", el ingeniero ",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YWKAk3yY/s6/charles-leclerc-ferrari.jpg",
+     "date": "2026-12-31",
+     "date_human": "31 dic",
+     "age": "hace 3 h",
+     "ts": 1798707678.0,
+     "teams": [
+      "ferrari",
+      "mercedes"
+     ],
+     "own": true
+    },
+    {
      "title": "Steiner pone en duda la mejora de Hamilton con Ferrari F1 en 2026",
      "url": "https://es.motorsport.com/f1/news/steiner-hamilton-duda-mejora-ferrari/10885543/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "¿Fue un error por parte de Lewis Hamilton dejar Mercedes para fichar por Ferrari de cara a la temporada 2025? \"Yo diría que está bastante claro\", dice Guenther Steiner cuando se le plantea precisamente esta hipótesis en el podcast",
@@ -21191,7 +21209,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/25dLj9k0/s6/lewis-hamilton-ferrari.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 7 h",
+     "age": "hace 20 h",
      "ts": 1798648189.0,
      "teams": [
       "ferrari",
@@ -21208,7 +21226,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6b7zrQr0/s6/felipe-massa-ferrari-f2008-3.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 9 h",
+     "age": "hace 22 h",
      "ts": 1798642026.0,
      "teams": [
       "ferrari"
@@ -21224,7 +21242,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/08/05/6a72f9b5e7242.r_d.555-651-0.jpeg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 10 h",
+     "age": "hace 23 h",
      "ts": 1798635403.0,
      "teams": [
       "ferrari",
@@ -21241,7 +21259,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/68Vw1l92/s6/andrea-kimi-antonelli-mercedes-3.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 15 h",
+     "age": "hace 1 d",
      "ts": 1798620006.0,
      "teams": [
       "ferrari",
@@ -21263,23 +21281,6 @@
      "teams": [
       "ferrari",
       "alpine"
-     ],
-     "own": true
-    },
-    {
-     "title": "Por qué la celebración del 50º aniversario de Williams será una mezcla de orgullo y culpa",
-     "url": "https://es.motorsport.com/f1/news/por-que-williams-celebracion-50-orgullo-culpa/10885392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "La temporada 2027 marca el 50º aniversario de una de las escuderías más antiguas de la Fórmula 1. Williams cumple 50 años el 8 de febrero, un momento que conmemorará con un evento para aficionados en Londres denominado \"W50 Live\".",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-     "date": "2026-12-29",
-     "date_human": "29 dic",
-     "age": "hace 1 d",
-     "ts": 1798546785.0,
-     "teams": [
-      "ferrari",
-      "williams"
      ],
      "own": true
     }
@@ -21331,6 +21332,40 @@
    ],
    "news": [
     {
+     "title": "Así logró Red Bull grandes avances con su motor de F1 2026 sin la ayuda del ADUO",
+     "url": "https://es.motorsport.com/f1/news/31-12-how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885693/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "La sorpresa fue muy grande cuando se filtró en el paddock de la Fórmula 1 en Mónaco el resultado del primer periodo de ADUO (Sistema de Oportunidades Adicionales de Desarrollo y Mejora). Era el de Red Bull, y no el de Mercedes, el",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/27NoV9x0/s6/isack-hadjar-red-bull-racing-2.jpg",
+     "date": "2026-12-31",
+     "date_human": "31 dic",
+     "age": "hace 1 h",
+     "ts": 1798718532.0,
+     "teams": [
+      "mercedes",
+      "red_bull"
+     ],
+     "own": true
+    },
+    {
+     "title": "Horner desvela que sospechaba que Webber prefería que Alonso ganase en 2012 antes que Vettel",
+     "url": "https://es.motorsport.com/f1/news/horner-desvela-sospechaba-webber-preferia-alonso-ganase-2012-antes-que-vettel/10885510/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "El 25 de noviembre de 2012, Red Bull tenía sus dos monoplazas en la segunda fila de la parrilla de Interlagos, pero Christian Horner no estaba del todo convencido de que los dos hombres que los pilotaban quisieran que el título mu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6n9OkLOY/s6/sebastian-vettel-mark-webber-c.jpg",
+     "date": "2026-12-31",
+     "date_human": "31 dic",
+     "age": "hace 3 h",
+     "ts": 1798709408.0,
+     "teams": [
+      "red_bull",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "El efecto Verstappen en Daytona: un 'sold out' sin precedentes en la historia de las 24 Horas",
      "url": "https://es.motorsport.com/imsa/news/efecto-verstappen-daytona-sold-out-sin-precedentes-historia-24-horas/10885655/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Todavía falta un mes para que Max Verstappen dispute sus primeras 24 Horas de Daytona, pero su presencia en una de las carreras más prestigiosas del automovilismo mundial ya se está dejando notar. Y no precisamente en la pista. El",
@@ -21339,7 +21374,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9w5JpY/s6/grid-walk.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 4 h",
+     "age": "hace 17 h",
      "ts": 1798659179.0,
      "teams": [
       "red_bull"
@@ -21355,7 +21390,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6n7bpXO0/s6/laurent-mekies-red-bull-racing.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 5 h",
+     "age": "hace 18 h",
      "ts": 1798656004.0,
      "teams": [
       "red_bull"
@@ -21371,7 +21406,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/06/6b1571c167c96.jpeg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 10 h",
+     "age": "hace 23 h",
      "ts": 1798637338.0,
      "teams": [
       "red_bull"
@@ -21387,42 +21422,10 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/03/6b118d9e9b096.jpeg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 11 h",
+     "age": "hace 1 d",
      "ts": 1798634780.0,
      "teams": [
       "mercedes",
-      "red_bull"
-     ],
-     "own": true
-    },
-    {
-     "title": "Red Bull explica qué hubo detrás del misterioso problema de Verstappen en 2026",
-     "url": "https://es.motorsport.com/f1/news/red-bull-explica-detras-misterioso-problema-verstappen/10885538/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Aparte de las dificultades relacionadas con el polémico reglamento de la Fórmula 1, hubo un tema que surgió repetidamente en Red Bull en 2026: el desgaste del monoplaza. Max Verstappen habló de ello abiertamente tras la clasificac",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/2y7Qzyg6/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-30",
-     "date_human": "30 dic",
-     "age": "hace 14 h",
-     "ts": 1798623718.0,
-     "teams": [
-      "red_bull"
-     ],
-     "own": true
-    },
-    {
-     "title": "Verstappen: \"Lo que más me hubiera gustado es correr en la F1 hace 40 años\"",
-     "url": "https://es.motorsport.com/f1/news/verstappen-correr-formula1-hace-40anos/10885387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "No es ningún secreto que a Max Verstappen no le entusiasman las reglas actuales de la Fórmula 1. El piloto neerlandés calificó la categoría reina del automovilismo a principios de 2026 como \"una Fórmula E con esteroides\" y, hasta ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6Alva7vY/s6/max-verstappen-red-bull-racing.jpg",
-     "date": "2026-12-30",
-     "date_human": "30 dic",
-     "age": "hace 16 h",
-     "ts": 1798616745.0,
-     "teams": [
       "red_bull"
      ],
      "own": true
@@ -21475,7 +21478,39 @@
    ],
    "news": [
     {
-     "title": "Bosco Arias, piloto de 15 años de McLaren: \"La presión se convierte en motivación\"",
+     "title": "Lando Norris, galardonado con un \"un logro casi más importante\" que el título de la F1",
+     "url": "https://es.motorsport.com/f1/news/lando-norris-awarded-bigger-achievement-than-f1-title-in-new-years-honour-list/10885715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Lando Norris ya cuenta con un título del Campeonato del Mundo de Fórmula 1, pero para él, su último galardón tiene un significado mucho más profundo que un simple trofeo. El piloto de McLaren ha sido nombrado 'Miembro de la Orden ",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YXyKWxQ6/s6/lando-norris-mclaren-4.jpg",
+     "date": "2026-12-31",
+     "date_human": "31 dic",
+     "age": "hace 1 h",
+     "ts": 1798716578.0,
+     "teams": [
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
+     "title": "Repaso de la F1 2026: McLaren no puede defender el título en una temporada de altibajos",
+     "url": "https://es.motorsport.com/f1/news/repaso-formula1-2026-mclaren-altibajos/10885701/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Para un equipo que, en la práctica, solo logró disputar una carrera contando a sus dos monoplazas en los dos primeros grandes premios, el hecho de terminar el año con tres victorias los domingos, un triunfo al sprint y otros nueve",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
+     "date": "2026-12-31",
+     "date_human": "31 dic",
+     "age": "hace 2 h",
+     "ts": 1798714026.0,
+     "teams": [
+      "mclaren"
+     ],
+     "own": true
+    },
+    {
+     "title": "Bosco Arias \"Boscohete\", piloto de 15 años de McLaren: \"La presión se convierte en motivación. Es una gran oportunidad estar en una academia de Fórmula 1\"",
      "url": "https://www.mundodeportivo.com/motor/f1/20261230/1004266027/bosco-arias-boscohete-piloto-15-anos-mclaren-presion-convierte-motivacion-gran-oportunidad-academia-formula-1.html",
      "desc": "Con tan solo 15 años, Bosco Arias Chavarri es (junto a Christian Costoya ) uno de los dos españoles en la Academia de McLaren F1 para el año que viene.&nbsp;Nacido en Madrid el 7 de enero de 2011, esta joven promesa ya ha conquist",
      "source": "Mundo Deportivo",
@@ -21483,7 +21518,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/29/6b339486a8533.jpeg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 14 h",
+     "age": "hace 1 d",
      "ts": 1798621200.0,
      "teams": [
       "mclaren"
@@ -21515,7 +21550,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YvKB4yZ6/s6/max-verstappen-de-red-bull-rac.jpg",
      "date": "2026-12-27",
      "date_human": "27 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1798372007.0,
      "teams": [
       "red_bull",
@@ -21537,39 +21572,6 @@
      "teams": [
       "mclaren",
       "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "Oficial: McLaren incorporará al ingeniero de confianza de Verstappen, Gianpiero Lambiase, el próximo uno de julio de 2027",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261215/1004263502/oficial-mclaren-incorporara-ingeniero-confianza-verstappen-gianpiero-lambiase-proximo-julio-2027.html",
-     "desc": "En abril, McLaren anunció el fichaje estrella de Gianpiero Lambiase , conocido como 'GP', procedente de Red Bull , el que hasta ahora había sido alguien absolutamente clave en los éxitos de Max Verstappen, acompañándolo desde su v",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/04/09/69d75e319a768.jpeg",
-     "date": "2026-12-15",
-     "date_human": "15 dic",
-     "age": "hace 15 d",
-     "ts": 1797357535.0,
-     "teams": [
-      "red_bull",
-      "mclaren"
-     ],
-     "own": true
-    },
-    {
-     "title": "Los comisarios FIA rechazan la apelación de McLaren y no se modifica la clasificación F1",
-     "url": "https://www.mundodeportivo.com/motor/f1/20261212/1004262234/comisarios-fia-rechazan-apelacion-mclaren-no-modifica-clasificacion-f1.html",
-     "desc": "Los comisarios de la Fórmula 1 han rechazado la solicitud de McLaren de anular una sanción impuesta tras la carrera final de la temporada, el Gran Premio de Abu Dabi, una penalización que provocó que los 'papaya' cayeran del terce",
-     "source": "Mundo Deportivo",
-     "lang": "es",
-     "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/06/6b156cec6f57a.jpeg",
-     "date": "2026-12-12",
-     "date_human": "12 dic",
-     "age": "hace 18 d",
-     "ts": 1797095248.0,
-     "teams": [
-      "mclaren"
      ],
      "own": true
     }
@@ -21629,7 +21631,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 4 h",
+     "age": "hace 17 h",
      "ts": 1798658243.0,
      "teams": [
       "rb"
@@ -21645,7 +21647,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 6 h",
+     "age": "hace 19 h",
      "ts": 1798650005.0,
      "teams": [
       "rb"
@@ -21678,7 +21680,7 @@
      "image": null,
      "date": "2026-12-19",
      "date_human": "19 dic",
-     "age": "hace 11 d",
+     "age": "hace 12 d",
      "ts": 1797668122.0,
      "teams": [
       "rb"
@@ -21694,7 +21696,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 13 d",
+     "age": "hace 14 d",
      "ts": 1797495488.0,
      "teams": [
       "red_bull",
@@ -21711,7 +21713,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YMXbkj12/s6/top-50-2026-dotcom11.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 13 d",
+     "age": "hace 14 d",
      "ts": 1797495352.0,
      "teams": [
       "red_bull",
@@ -21775,7 +21777,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 9 h",
+     "age": "hace 22 h",
      "ts": 1798639758.0,
      "teams": [
       "alpine"
@@ -21808,7 +21810,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2wlEneWY/s6/pierre-gasly-alpine-a526-2.jpg",
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1798457046.0,
      "teams": [
       "alpine"
@@ -21824,7 +21826,7 @@
      "image": null,
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 9 h",
+     "age": "hace 22 h",
      "ts": 1798641102.0,
      "teams": [
       "alpine"
@@ -21840,7 +21842,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 10 h",
+     "age": "hace 23 h",
      "ts": 1798635603.0,
      "teams": [
       "alpine"
@@ -21920,7 +21922,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/08/05/6a72f9b5e7242.r_d.555-651-0.jpeg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 10 h",
+     "age": "hace 23 h",
      "ts": 1798635403.0,
      "teams": [
       "ferrari",
@@ -21954,28 +21956,10 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0R7B5PZ2/s6/dettaglio-tecnico-haas-vf-26-f.jpg",
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1798453201.0,
      "teams": [
       "ferrari",
-      "haas"
-     ],
-     "own": true
-    },
-    {
-     "title": "Por qué Günther Steiner apuesta por Verstappen para 2027",
-     "url": "https://es.motorsport.com/f1/news/por-que-steiner-apuesta-verstappen-2027/10884990/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Günther Steiner apuesta por Max Verstappen y Red Bull para la temporada 2027 de la Fórmula 1. El exdirector del equipo Haas cree que la escudería de Milton Keynes ha vuelto a encarrilarse tras la reorganización de su dirección. \"E",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/G0o4q8j2/s6/max-und-red-bull-warum-guenther-steiner-auf-verstappen-fuer-2027-setzt-26122602.jpg",
-     "date": "2026-12-26",
-     "date_human": "26 dic",
-     "age": "hace 4 d",
-     "ts": 1798312063.0,
-     "teams": [
-      "ferrari",
-      "red_bull",
       "haas"
      ],
      "own": true
@@ -22007,6 +21991,22 @@
      "date_human": "28 dic",
      "age": "hace 2 d",
      "ts": 1798464603.0,
+     "teams": [
+      "haas"
+     ],
+     "own": true
+    },
+    {
+     "title": "Stats: How Ocon measured up against his six Formula 1 team mates, 2016-26 | Formula 1",
+     "url": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/",
+     "desc": "Esteban Ocon's Formula 1 career appears to be over after almost 200 races. Here's how he stacked up against his six different team mates.",
+     "source": "RaceFans",
+     "lang": "en",
+     "image": null,
+     "date": "2026-12-28",
+     "date_human": "28 dic",
+     "age": "hace 3 d",
+     "ts": 1798442125.0,
      "teams": [
       "haas"
      ],
@@ -22073,7 +22073,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/19/6b26ec04a7aca.jpeg",
      "date": "2026-12-21",
      "date_human": "21 dic",
-     "age": "hace 9 d",
+     "age": "hace 10 d",
      "ts": 1797854293.0,
      "teams": [
       "audi"
@@ -22105,7 +22105,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b097d57cf4c5.r_d.1175-1315-0.jpeg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 10 d",
+     "age": "hace 11 d",
      "ts": 1797749400.0,
      "teams": [
       "audi"
@@ -22121,7 +22121,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/16/6b225291a2c81.jpeg",
      "date": "2026-12-16",
      "date_human": "16 dic",
-     "age": "hace 14 d",
+     "age": "hace 15 d",
      "ts": 1797416621.0,
      "teams": [
       "audi"
@@ -22200,7 +22200,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798546785.0,
      "teams": [
       "ferrari",
@@ -22217,7 +22217,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/26/6b302557c7ed8.webp",
      "date": "2026-12-27",
      "date_human": "27 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1798354200.0,
      "teams": [
       "williams"
@@ -22265,7 +22265,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798545355.0,
      "teams": [
       "williams"
@@ -22281,7 +22281,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798545279.0,
      "teams": [
       "williams"
@@ -22336,6 +22336,23 @@
    ],
    "news": [
     {
+     "title": "Horner desvela que sospechaba que Webber prefería que Alonso ganase en 2012 antes que Vettel",
+     "url": "https://es.motorsport.com/f1/news/horner-desvela-sospechaba-webber-preferia-alonso-ganase-2012-antes-que-vettel/10885510/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "El 25 de noviembre de 2012, Red Bull tenía sus dos monoplazas en la segunda fila de la parrilla de Interlagos, pero Christian Horner no estaba del todo convencido de que los dos hombres que los pilotaban quisieran que el título mu",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6n9OkLOY/s6/sebastian-vettel-mark-webber-c.jpg",
+     "date": "2026-12-31",
+     "date_human": "31 dic",
+     "age": "hace 3 h",
+     "ts": 1798709408.0,
+     "teams": [
+      "red_bull",
+      "aston_martin"
+     ],
+     "own": true
+    },
+    {
      "title": "Las multas de la F1 2026, al descubierto: cuánto dinero debe pagar cada equipo a la FIA",
      "url": "https://es.motorsport.com/f1/news/las-multas-de-la-f1-2026-al-descubierto-cuanto-dinero-debe-pagar-cada-equipo-a-la-fia/10885626/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "En un deporte en el que los pilotos superan habitualmente los 300 km/h, circular a 80,1 km/h también puede salir caro. Que se lo pregunten a Fernando Alonso, que durante el pasado Gran Premio de México vio cómo Aston Martin era mu",
@@ -22344,7 +22361,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0mXydyG6/s6/charles-leclerc-ferrari-lewis--2.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 5 h",
+     "age": "hace 18 h",
      "ts": 1798653662.0,
      "teams": [
       "aston_martin"
@@ -22360,7 +22377,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2wB44Ve0/s6/310-toyota-gazoo-racing-fernan.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 6 h",
+     "age": "hace 19 h",
      "ts": 1798651050.0,
      "teams": [
       "aston_martin"
@@ -22376,7 +22393,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YE9E8WwY/s6/fernando-alonso-aston-martin-r.jpg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 11 h",
+     "age": "hace 1 d",
      "ts": 1798633983.0,
      "teams": [
       "aston_martin"
@@ -22384,7 +22401,7 @@
      "own": true
     },
     {
-     "title": "Los directores de F1 eligen al mejor piloto de 2026 y no es Antonelli: subidón para Alonso",
+     "title": "Bofetada de los directores de F1 a Antonelli (20 años), el campeón más joven de la historia: no le eligen como el mejor piloto de 2026 y subidón para Alonso",
      "url": "https://www.mundodeportivo.com/motor/f1/20261229/1004268045/directores-f1-eligen-mejor-piloto-2026-no-campeon-antonelli-subidon-alonso.html",
      "desc": "Con sólo 20 años, 2 meses y 7 días, Kimi Antonelli (Mercedes) pulverizó este año el récord de campeón mundial más joven de la historia de la F1 al batir por más de tres años la anterior plusmarca que poseía el alemán Sebastian Vet",
      "source": "Mundo Deportivo",
@@ -22412,23 +22429,6 @@
      "age": "hace 1 d",
      "ts": 1798564006.0,
      "teams": [
-      "aston_martin"
-     ],
-     "own": true
-    },
-    {
-     "title": "El top 10 de la F1 2026 según los jefes de equipo: Alonso, 7º",
-     "url": "https://es.motorsport.com/f1/news/top10-pilotos-jefes-equipo-2026/10885443/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Aunque se le escapó por poco el título, no así el aprecio del paddock. Max Verstappen ha sido elegido piloto del año 2026 por los jefes de equipo, tras la encuesta anual organizada en exclusiva por la página web oficial de la Fórm",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YBVjE8BY/s6/fernando-alonso-aston-martin-l-2.jpg",
-     "date": "2026-12-29",
-     "date_human": "29 dic",
-     "age": "hace 1 d",
-     "ts": 1798550432.0,
-     "teams": [
-      "red_bull",
       "aston_martin"
      ],
      "own": true
@@ -22478,7 +22478,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0ZR7WMR0/s6/zak-brown-ceo-mclaren-racing-w.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798540430.0,
      "teams": [
       "cadillac"
@@ -22502,22 +22502,6 @@
      "own": true
     },
     {
-     "title": "Pérez revela la magnitud del retraso de Cadillac F1 en cuanto a infraestructuras",
-     "url": "https://es.motorsport.com/f1/news/pere-retraso-cadillac-infraestructuras/10885065/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Para Sergio Pérez, los continuos problemas de frenos de Cadillac a lo largo de 2026 eran un buen resumen de los principales retos a los que se enfrentaba el equipo. Algo que, para quienes no son ingenieros o entendidos, podría par",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg",
-     "date": "2026-12-27",
-     "date_human": "27 dic",
-     "age": "hace 3 d",
-     "ts": 1798368294.0,
-     "teams": [
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
      "title": "Alonso races on and no points for Cadillac: Our readers’ right and wrong 2026 predictions | Formula 1",
      "url": "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
      "desc": "How accurately did our readers predict the 2026 season before it started? Here's what you got right and wrong about this year.",
@@ -22526,7 +22510,7 @@
      "image": null,
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 16 h",
+     "age": "hace 1 d",
      "ts": 1798614907.0,
      "teams": [
       "aston_martin",
@@ -22561,6 +22545,22 @@
      "date_human": "28 dic",
      "age": "hace 2 d",
      "ts": 1798470003.0,
+     "teams": [
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
+     "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "desc": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix",
+     "source": "Motorsport.com",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg",
+     "date": "2026-12-26",
+     "date_human": "26 dic",
+     "age": "hace 4 d",
+     "ts": 1798297202.0,
      "teams": [
       "cadillac"
      ],
@@ -22675,7 +22675,7 @@
    "last_team": null,
    "bio": "Lando Norris (británico, 27 años) pilota para McLaren en la temporada 2026. Es cuarto del mundial con 284 puntos y suma 3 victorias.",
    "photo": "assets/drivers/norris.jpg",
-   "press_photo": null
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/YXyKWxQ6/s6/lando-norris-mclaren-4.jpg"
   },
   {
    "id": "hamilton",
@@ -23223,77 +23223,77 @@
  ],
  "news": [
   {
-   "title": "El efecto Verstappen en Daytona: un 'sold out' sin precedentes en la historia de las 24 Horas",
-   "url": "https://es.motorsport.com/imsa/news/efecto-verstappen-daytona-sold-out-sin-precedentes-historia-24-horas/10885655/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Todavía falta un mes para que Max Verstappen dispute sus primeras 24 Horas de Daytona, pero su presencia en una de las carreras más prestigiosas del automovilismo mundial ya se está dejando notar. Y no precisamente en la pista. El",
+   "title": "Así logró Red Bull grandes avances con su motor de F1 2026 sin la ayuda del ADUO",
+   "url": "https://es.motorsport.com/f1/news/31-12-how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885693/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "La sorpresa fue muy grande cuando se filtró en el paddock de la Fórmula 1 en Mónaco el resultado del primer periodo de ADUO (Sistema de Oportunidades Adicionales de Desarrollo y Mejora). Era el de Red Bull, y no el de Mercedes, el",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YE9w5JpY/s6/grid-walk.jpg",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 4 h",
-   "ts": 1798659179.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/27NoV9x0/s6/isack-hadjar-red-bull-racing-2.jpg",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 1 h",
+   "ts": 1798718532.0,
    "teams": [
+    "mercedes",
     "red_bull"
    ]
   },
   {
-   "title": "Repaso a la F1 2026: Racing Bulls lidera la zona media tras la mejor temporada de su historia",
-   "url": "https://es.motorsport.com/f1/news/repaso-2026-racing-bulls-lidera-zona-media/10885616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Tras haber terminado en cuatro ocasiones en la sexta posición a lo largo de su historia, Racing Bulls dio un paso más allá y lideró la zona media de la Fórmula 1 por primera vez. Puede que el equipo angloitaliano no alcanzase cota",
+   "title": "Lando Norris, galardonado con un \"un logro casi más importante\" que el título de la F1",
+   "url": "https://es.motorsport.com/f1/news/lando-norris-awarded-bigger-achievement-than-f1-title-in-new-years-honour-list/10885715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Lando Norris ya cuenta con un título del Campeonato del Mundo de Fórmula 1, pero para él, su último galardón tiene un significado mucho más profundo que un simple trofeo. El piloto de McLaren ha sido nombrado 'Miembro de la Orden ",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 4 h",
-   "ts": 1798658243.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/YXyKWxQ6/s6/lando-norris-mclaren-4.jpg",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 1 h",
+   "ts": 1798716578.0,
    "teams": [
-    "rb"
+    "mclaren"
    ]
   },
   {
-   "title": "Entrevista | Mekies, sobre la remontada de Red Bull: \"La renovación de Verstappen fue el punto de inflexión\"",
-   "url": "https://es.motorsport.com/f1/news/entrevista-exclusiva-laurent-mekies-red-bull-2026/10885641/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Después de que Oliver Mintzlaff, de Red Bull, le entregara las riendas del equipo tras la marcha de Christian Horner en el verano de 2025, no habría sido descabellado pensar que suceder al hombre que había liderado dos etapas glor",
+   "title": "Repaso de la F1 2026: McLaren no puede defender el título en una temporada de altibajos",
+   "url": "https://es.motorsport.com/f1/news/repaso-formula1-2026-mclaren-altibajos/10885701/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Para un equipo que, en la práctica, solo logró disputar una carrera contando a sus dos monoplazas en los dos primeros grandes premios, el hecho de terminar el año con tres victorias los domingos, un triunfo al sprint y otros nueve",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/6n7bpXO0/s6/laurent-mekies-red-bull-racing.jpg",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 5 h",
-   "ts": 1798656004.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 2 h",
+   "ts": 1798714026.0,
    "teams": [
-    "red_bull"
+    "mclaren"
    ]
   },
   {
-   "title": "Las multas de la F1 2026, al descubierto: cuánto dinero debe pagar cada equipo a la FIA",
-   "url": "https://es.motorsport.com/f1/news/las-multas-de-la-f1-2026-al-descubierto-cuanto-dinero-debe-pagar-cada-equipo-a-la-fia/10885626/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "En un deporte en el que los pilotos superan habitualmente los 300 km/h, circular a 80,1 km/h también puede salir caro. Que se lo pregunten a Fernando Alonso, que durante el pasado Gran Premio de México vio cómo Aston Martin era mu",
+   "title": "El ingenioso truco de Schumacher para competir bajo otra bandera antes de llegar a la F1",
+   "url": "https://es.motorsport.com/f1/news/ingenioso-truco-schumacer-competir-otras-banderas-antes-formula1/10885652/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "En la lista de inscritos del Campeonato del Mundo Júnior de Karting de 1983 aparece el nombre de un tal Michael Schumacher. Eso, en sí mismo, no tiene nada de sorprendente. Sin embargo, lo que llama la atención es que, según dicha",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/0mXydyG6/s6/charles-leclerc-ferrari-lewis--2.jpg",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 5 h",
-   "ts": 1798653662.0,
-   "teams": [
-    "aston_martin"
-   ]
+   "image": "https://cdn-1.motorsport.com/images/amp/80Zk5lR2/s6/cleverer-trick-warum-michael-schumacher-einst-fuer-luxemburg-startete-26123011.jpg",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 2 h",
+   "ts": 1798712753.0,
+   "teams": []
   },
   {
-   "title": "De la Fórmula 1 al desierto: todos los pilotos de F1 que se han atrevido con el Dakar",
-   "url": "https://es.motorsport.com/dakar/news/formula1-desierto-todos-pilotos-atrevido-dakar/10885603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "En la Fórmula 1, Fernando Alonso conoce prácticamente de memoria cada centímetro de asfalto sobre el que compite. Sabe dónde frenar, dónde hay un pequeño bache que puede comprometer su trazada y hasta qué piano le permite arañar u",
+   "title": "Horner desvela que sospechaba que Webber prefería que Alonso ganase en 2012 antes que Vettel",
+   "url": "https://es.motorsport.com/f1/news/horner-desvela-sospechaba-webber-preferia-alonso-ganase-2012-antes-que-vettel/10885510/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "El 25 de noviembre de 2012, Red Bull tenía sus dos monoplazas en la segunda fila de la parrilla de Interlagos, pero Christian Horner no estaba del todo convencido de que los dos hombres que los pilotaban quisieran que el título mu",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/2wB44Ve0/s6/310-toyota-gazoo-racing-fernan.jpg",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 6 h",
-   "ts": 1798651050.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/6n9OkLOY/s6/sebastian-vettel-mark-webber-c.jpg",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 3 h",
+   "ts": 1798709408.0,
    "teams": [
+    "red_bull",
     "aston_martin"
    ]
   },
@@ -23306,7 +23306,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/06/6b1571c167c96.jpeg",
    "date": "2026-12-30",
    "date_human": "30 dic",
-   "age": "hace 10 h",
+   "age": "hace 23 h",
    "ts": 1798637338.0,
    "teams": [
     "red_bull"
@@ -23321,7 +23321,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/08/05/6a72f9b5e7242.r_d.555-651-0.jpeg",
    "date": "2026-12-30",
    "date_human": "30 dic",
-   "age": "hace 10 h",
+   "age": "hace 23 h",
    "ts": 1798635403.0,
    "teams": [
     "ferrari",
@@ -23337,7 +23337,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/03/6b118d9e9b096.jpeg",
    "date": "2026-12-30",
    "date_human": "30 dic",
-   "age": "hace 11 h",
+   "age": "hace 1 d",
    "ts": 1798634780.0,
    "teams": [
     "mercedes",
@@ -23345,7 +23345,7 @@
    ]
   },
   {
-   "title": "Bosco Arias, piloto de 15 años de McLaren: \"La presión se convierte en motivación\"",
+   "title": "Bosco Arias \"Boscohete\", piloto de 15 años de McLaren: \"La presión se convierte en motivación. Es una gran oportunidad estar en una academia de Fórmula 1\"",
    "url": "https://www.mundodeportivo.com/motor/f1/20261230/1004266027/bosco-arias-boscohete-piloto-15-anos-mclaren-presion-convierte-motivacion-gran-oportunidad-academia-formula-1.html",
    "desc": "Con tan solo 15 años, Bosco Arias Chavarri es (junto a Christian Costoya ) uno de los dos españoles en la Academia de McLaren F1 para el año que viene.&nbsp;Nacido en Madrid el 7 de enero de 2011, esta joven promesa ya ha conquist",
    "source": "Mundo Deportivo",
@@ -23353,14 +23353,14 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/29/6b339486a8533.jpeg",
    "date": "2026-12-30",
    "date_human": "30 dic",
-   "age": "hace 14 h",
+   "age": "hace 1 d",
    "ts": 1798621200.0,
    "teams": [
     "mclaren"
    ]
   },
   {
-   "title": "Los directores de F1 eligen al mejor piloto de 2026 y no es Antonelli: subidón para Alonso",
+   "title": "Bofetada de los directores de F1 a Antonelli (20 años), el campeón más joven de la historia: no le eligen como el mejor piloto de 2026 y subidón para Alonso",
    "url": "https://www.mundodeportivo.com/motor/f1/20261229/1004268045/directores-f1-eligen-mejor-piloto-2026-no-campeon-antonelli-subidon-alonso.html",
    "desc": "Con sólo 20 años, 2 meses y 7 días, Kimi Antonelli (Mercedes) pulverizó este año el récord de campeón mundial más joven de la historia de la F1 al batir por más de tres años la anterior plusmarca que poseía el alemán Sebastian Vet",
    "source": "Mundo Deportivo",
@@ -23376,92 +23376,95 @@
    ]
   },
   {
-   "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
-   "url": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Former Formula 1 driver Eddie Irvine believes Ferrari allowed the tension between Charles Leclerc and Lewis Hamilton to play out far too publicly this year. The Ferrari team-mates had several on-track flashpoints during 2026, the ",
+   "title": "LEGO’s new F1 collector’s pack puts the whole 2026 grid in one box",
+   "url": "https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "LEGO has announced a new Speed Champions F1 Collector’s Pack, which features every car and every driver from the 2026 Formula 1 grid. The LEGO Speed Champions F1 Collector’s Pack has appeared on Amazon’s US store, which lists it a",
    "source": "Motorsport.com",
    "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10885624-b704-2.jpg",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 3 h",
-   "ts": 1798660804.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
-   "url": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest qualifying laps in the history of the series. At Monaco i",
-   "source": "Motorsport.com",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/6xEDEKm0/s6/ayrton-senna-mclaren-mp4-4-hon-a10885618-b708-2.jpg",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 5 h",
-   "ts": 1798653602.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/2jEAkX90/s6/lego-speed-champions-a10885734-b708-2.jpg",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 1 h",
+   "ts": 1798719875.0,
    "teams": []
   },
   {
-   "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers | Brief",
-   "url": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
-   "desc": "Alpine's new title sponsor calls customers 'cows' that it 'milks'",
-   "source": "RaceFans",
+   "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
+   "url": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been rank",
+   "source": "Motorsport.com",
    "lang": "en",
-   "image": null,
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 9 h",
-   "ts": 1798641102.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 1 h",
+   "ts": 1798718403.0,
    "teams": [
-    "alpine"
-   ]
-  },
-  {
-   "title": "Arvid Lindblad reveals biggest lessons from rookie F1 season",
-   "url": "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season",
-   "desc": "Arvid Lindblad has reflected on the challenges of his maiden F1 season and identified the areas he needs to improve heading into his second year",
-   "source": "Crash.net",
-   "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460075_hires.jpg?width=1200",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 13 h",
-   "ts": 1798624800.0,
-   "teams": []
-  },
-  {
-   "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
-   "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for exampl",
-   "source": "Autosport",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/2dEoAP3Y/s6/max-verstappen-red-bull-racing-2.jpg",
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 14 h",
-   "ts": 1798622013.0,
-   "teams": [
+    "mercedes",
     "red_bull"
    ]
   },
   {
-   "title": "Ben Sulayem warned drivers they could “lose their position” if they missed Middle East races | Formula 1",
-   "url": "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/",
-   "desc": "FIA president Mohammed Ben Sulayem told F1 drivers they would be risking their seats if they refused to race in the Middle East.",
+   "title": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+   "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been rank",
+   "source": "Autosport",
+   "lang": "en",
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lLDxL2/s6/max-verstappen-red-bull-racing-4.jpg",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 1 h",
+   "ts": 1798718403.0,
+   "teams": [
+    "mercedes",
+    "red_bull"
+   ]
+  },
+  {
+   "title": "Lando Norris recognised in King’s New Year Honours list",
+   "url": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+   "desc": "Lando Norris has been recognised by the crown in the King's New Year Honours.",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-08/xpb_1431076_hires.jpg?width=1200",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 3 h",
+   "ts": 1798709146.0,
+   "teams": [
+    "mclaren"
+   ]
+  },
+  {
+   "title": "Lewis Hamilton reveals lifestyle fix made him “two and a half years younger”",
+   "url": "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
+   "desc": "Lewis Hamilton shares his secret to dealing with increasingly-long F1 seasons as he gets older.",
+   "source": "Crash.net",
+   "lang": "en",
+   "image": "https://www.crash.net/sites/default/files/2026-11/xpb_1451025_hires.jpg?width=1200",
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 3 h",
+   "ts": 1798707600.0,
+   "teams": [
+    "mercedes"
+   ]
+  },
+  {
+   "title": "RaceFans’ end-of-year Formula 1 Awards 2026 | Formula 1",
+   "url": "https://www.racefans.net/2026/12/31/racefans-end-of-year-formula-1-awards-2026/",
+   "desc": "As we bid farewell to 2026, RaceFans names its award winners for Best Actor, Luckiest Marshal, Best Excuse for a Slow Lap and more.",
    "source": "RaceFans",
    "lang": "en",
    "image": null,
-   "date": "2026-12-30",
-   "date_human": "30 dic",
-   "age": "hace 14 h",
-   "ts": 1798621715.0,
+   "date": "2026-12-31",
+   "date_human": "31 dic",
+   "age": "hace 5 h",
+   "ts": 1798701311.0,
    "teams": []
   }
  ],
- "news_pool": 274,
+ "news_pool": 272,
  "history": [
   {
    "year": 2025,
