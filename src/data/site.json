@@ -2225,7 +2225,7 @@
    "country_es": "Singapur",
    "flag": "🇸🇬",
    "wiki": "Marina_Bay_Street_Circuit",
-   "photo": null,
+   "photo": "assets/circuits/marina_bay.jpg",
    "about": "Marina Bay Street Circuit, en Marina Bay (Singapur). Ha acogido 17 ediciones del mundial desde 2008, con 9 ganadores distintos. El equipo más laureado es Red Bull, con 5 victorias. El piloto con más triunfos es Sebastian Vettel (5). El trazado mide 4.940 km y la carrera se disputa a 62 vueltas.",
    "round": 17,
    "gp": "GP de Singapur",
@@ -2370,7 +2370,7 @@
    "country_es": "Estados Unidos",
    "flag": "🇺🇸",
    "wiki": "Circuit_of_the_Americas",
-   "photo": "assets/circuits/americas.jpg",
+   "photo": null,
    "about": "Circuit of the Americas, en Austin (Estados Unidos). Ha acogido 14 ediciones del mundial desde 2012, con 7 ganadores distintos. El equipo más laureado es Mercedes, con 6 victorias. El piloto con más triunfos es Lewis Hamilton (5). El trazado mide 5.513 km y la carrera se disputa a 56 vueltas.",
    "round": 18,
    "gp": "GP de Estados Unidos",
@@ -3124,7 +3124,7 @@
    }
   }
  ],
- "generated": "2027-01-01T23:07:27+00:00",
+ "generated": "2027-01-02T12:10:11+00:00",
  "round": 23,
  "total_races": 23,
  "rounds_done": 23,
@@ -21036,6 +21036,23 @@
    ],
    "news": [
     {
+     "title": "Binotto explica por qué un Mundial de Bortoleto tendría más mérito que el de Antonelli",
+     "url": "https://es.motorsport.com/f1/news/binotto-explica-titulo-bortoleto-valdria-mas/10885845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Cuando Gabriel Bortoleto cruzó la línea de meta en segunda posición por detrás de Joshua Dürksen el 8 de diciembre de 2024 en Abu Dhabi y se proclamó campeón de Fórmula 2, contaba con una ventaja de 22,5 puntos en el campeonato so",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6AlvaENY/s6/gabriel-bortoleto-audi-f1-team-2.jpg",
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 1 h",
+     "ts": 1798885344.0,
+     "teams": [
+      "mercedes",
+      "audi"
+     ],
+     "own": true
+    },
+    {
      "title": "Leclerc lanza un mensaje a los fans de Ferrari tras sus roces con Hamilton",
      "url": "https://es.motorsport.com/f1/news/leclerc-mensaje-fans-ferrari-tras-ano-tensiones-hamilton/10885880/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Compartir garaje en Ferrari con un siete veces campeón del mundo siempre iba a poner a prueba incluso a la pareja de pilotos más tranquila. Tras una complicada segunda temporada junto a Lewis Hamilton, Charles Leclerc establece un",
@@ -21044,7 +21061,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2GdKknEY/s6/charles-leclerc-ferrari-3.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 3 h",
+     "age": "hace 16 h",
      "ts": 1798829953.0,
      "teams": [
       "ferrari",
@@ -21061,7 +21078,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2wlK4DpY/s6/andrea-kimi-antonelli-mercedes-3.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 11 h",
+     "age": "hace 1 d",
      "ts": 1798801277.0,
      "teams": [
       "mercedes"
@@ -21077,7 +21094,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2jX3XxM6/s6/colin-chapman-jack-brabham-and.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 13 h",
+     "age": "hace 1 d",
      "ts": 1798794709.0,
      "teams": [
       "mercedes",
@@ -21113,23 +21130,6 @@
      "age": "hace 1 d",
      "ts": 1798734935.0,
      "teams": [
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "El error que Ferrari cometió con Hamilton y Leclerc y que Jean Todt nunca habría permitido",
-     "url": "https://es.motorsport.com/f1/news/todt-no-hubiera-permitido-leclerc-hamilton/10885633/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "El expiloto de Fórmula 1 Eddie Irvine considera que Ferrari permitió que las tensiones entre Charles Leclerc y Lewis Hamilton se aireasen demasiado públicamente este año. Los dos compañeros de equipo en Ferrari protagonizaron vari",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0kZXGEv6/s6/charles-leclerc-ferrari-lewis--3.jpg",
-     "date": "2026-12-31",
-     "date_human": "31 dic",
-     "age": "hace 1 d",
-     "ts": 1798724347.0,
-     "teams": [
-      "ferrari",
       "mercedes"
      ],
      "own": true
@@ -21182,6 +21182,22 @@
    ],
    "news": [
     {
+     "title": "Repaso a la F1 2026 - Una mejor Ferrari acaba en el clásico torbellino de Maranello",
+     "url": "https://es.motorsport.com/f1/news/repaso-ferrari-2026/10885960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Innovadora, pero con defectos. Así se puede resumir la temporada 2026 de Ferrari. La pasada campaña era clave para que la Scuderia demostrara avances tangibles con Frederic Vasseur y con su fichaje como director técnico, Loic Serr",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/YBVjNwzY/s6/lewis-hamilton-ferrari.jpg",
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 1 h",
+     "ts": 1798883973.0,
+     "teams": [
+      "ferrari"
+     ],
+     "own": true
+    },
+    {
      "title": "Leclerc lanza un mensaje a los fans de Ferrari tras sus roces con Hamilton",
      "url": "https://es.motorsport.com/f1/news/leclerc-mensaje-fans-ferrari-tras-ano-tensiones-hamilton/10885880/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Compartir garaje en Ferrari con un siete veces campeón del mundo siempre iba a poner a prueba incluso a la pareja de pilotos más tranquila. Tras una complicada segunda temporada junto a Lewis Hamilton, Charles Leclerc establece un",
@@ -21190,7 +21206,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2GdKknEY/s6/charles-leclerc-ferrari-3.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 3 h",
+     "age": "hace 16 h",
      "ts": 1798829953.0,
      "teams": [
       "ferrari",
@@ -21207,7 +21223,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YBVjW3lY/s6/dani-miron.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 4 h",
+     "age": "hace 17 h",
      "ts": 1798826590.0,
      "teams": [
       "ferrari"
@@ -21223,7 +21239,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 12 h",
+     "age": "hace 1 d",
      "ts": 1798797799.0,
      "teams": [
       "ferrari",
@@ -21258,23 +21274,6 @@
      "date_human": "31 dic",
      "age": "hace 1 d",
      "ts": 1798724347.0,
-     "teams": [
-      "ferrari",
-      "mercedes"
-     ],
-     "own": true
-    },
-    {
-     "title": "Ferrari da un golpe maestro en la F1: ficha a un ingeniero de motores de Mercedes",
-     "url": "https://es.motorsport.com/f1/news/ferrari-golpe-maestro-ingeniero-mercedes-motores/10885682/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Ferrari, antes del cierre del Departamento de Competición por las vacaciones —impuesto por la FIA con motivo de las fiestas—, ha cerrado un importante fichaje: tras un largo \"periodo de jardinería o gardening leave\", el ingeniero ",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/YWKAk3yY/s6/charles-leclerc-ferrari.jpg",
-     "date": "2026-12-31",
-     "date_human": "31 dic",
-     "age": "hace 1 d",
-     "ts": 1798707678.0,
      "teams": [
       "ferrari",
       "mercedes"
@@ -21337,7 +21336,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0arEJA42/s6/isack-hadjar-red-bull-racing-m-3.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 6 h",
+     "age": "hace 19 h",
      "ts": 1798819611.0,
      "teams": [
       "red_bull",
@@ -21354,7 +21353,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2dEo4aDY/s6/verstappen-at-abu-dhabi-3.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 10 h",
+     "age": "hace 23 h",
      "ts": 1798807479.0,
      "teams": [
       "red_bull"
@@ -21370,7 +21369,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YMXbk5n2/s6/isack-hadjar-red-bull-racing-2.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 12 h",
+     "age": "hace 1 d",
      "ts": 1798799280.0,
      "teams": [
       "red_bull"
@@ -21386,7 +21385,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 12 h",
+     "age": "hace 1 d",
      "ts": 1798797799.0,
      "teams": [
       "ferrari",
@@ -21403,7 +21402,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2jX3XxM6/s6/colin-chapman-jack-brabham-and.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 13 h",
+     "age": "hace 1 d",
      "ts": 1798794709.0,
      "teams": [
       "mercedes",
@@ -21483,7 +21482,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YXyKWxQ6/s6/lando-norris-mclaren-4.jpg",
      "date": "2026-12-31",
      "date_human": "31 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798716578.0,
      "teams": [
       "mclaren"
@@ -21499,7 +21498,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
      "date": "2026-12-31",
      "date_human": "31 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798714026.0,
      "teams": [
       "mclaren"
@@ -21515,7 +21514,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/29/6b339486a8533.jpeg",
      "date": "2026-12-30",
      "date_human": "30 dic",
-     "age": "hace 2 d",
+     "age": "hace 3 d",
      "ts": 1798621200.0,
      "teams": [
       "mclaren"
@@ -21557,17 +21556,19 @@
      "own": true
     },
     {
-     "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
-     "url": "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "desc": "2025 Formula 1 champion Lando Norris has appeared on the New Year Honours list as a Member of the Order of the British Empire “for services to Motorsport and to Charity”. While he is the only motorsport name on this year's list, w",
-     "source": "Motorsport.com",
+     "title": "Building own power unit for 2030 is not an option for McLaren – Brown | Formula 1",
+     "url": "https://www.racefans.net/2027/01/02/building-own-power-unit-for-2030-is-not-an-option-for-mclaren-brown/",
+     "desc": "McLaren won't emulate Red Bull by building its own power unit for the next set of regulations despite doubt over the future of its Mercedes supply.",
+     "source": "RaceFans",
      "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/0Zq85G46/s6/lewis-hamilton-ferrari-a10885722-b708-2.jpg",
-     "date": "2026-12-31",
-     "date_human": "31 dic",
-     "age": "hace 1 d",
-     "ts": 1798717840.0,
+     "image": null,
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 3 h",
+     "ts": 1798876827.0,
      "teams": [
+      "mercedes",
+      "red_bull",
       "mclaren"
      ],
      "own": true
@@ -21628,7 +21629,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0arEJA42/s6/isack-hadjar-red-bull-racing-m-3.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 6 h",
+     "age": "hace 19 h",
      "ts": 1798819611.0,
      "teams": [
       "red_bull",
@@ -21670,7 +21671,7 @@
      "own": true
     },
     {
-     "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+     "title": "F1 2026 recap: Racing Bulls leads the midfield after best-ever season",
      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
      "desc": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time. The Anglo-Italian team may not have scaled the dizzy heights of Isack Hadjar's sho",
      "source": "Motorsport.com",
@@ -21711,7 +21712,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 15 d",
+     "age": "hace 16 d",
      "ts": 1797495488.0,
      "teams": [
       "red_bull",
@@ -21767,6 +21768,22 @@
    ],
    "news": [
     {
+     "title": "Gasly reivindica su 2026 en la F1: \"Siempre que hubo una oportunidad, estuve ahí\"",
+     "url": "https://es.motorsport.com/f1/news/gasly-reivindica-su-temporada-2026/10885841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Si le preguntas a Pierre Gasly de qué actuaciones se siente especialmente orgulloso en la temporada 2026 de Fórmula 1, el francés enumera cuatro grandes premios en los que terminó dos veces séptimo, una vez quinto y en otra ocasió",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0R7Bkav2/s6/pierre-gasly-alpine.jpg",
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 2 h",
+     "ts": 1798882772.0,
+     "teams": [
+      "alpine"
+     ],
+     "own": true
+    },
+    {
      "title": "Colapinto hace balance de 2026: \"Estábamos por los suelos, pero nos volvimos a levantar\"",
      "url": "https://es.motorsport.com/f1/news/colapinto-balance-2026-volvimos-levantar/10885537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Aunque la temporada de 2026 ha sido una montaña rusa para muchos tras la introducción de un nuevo reglamento, eso sin duda se aplica a Franco Colapinto. El argentino terminó finalmente en 12ª posición en el campeonato y sumó punto",
@@ -21778,23 +21795,6 @@
      "age": "hace 2 d",
      "ts": 1798639758.0,
      "teams": [
-      "alpine"
-     ],
-     "own": true
-    },
-    {
-     "title": "Repaso de la F1 2026: Alpine supera la agitación para ver la luz al final del túnel",
-     "url": "https://es.motorsport.com/f1/news/repaso-2026-alpine-supera-agitacion/10885431/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "\"La respuesta es 'ni'. Eso significa que no, que sí y que está en medio\". Quizá fue Flavio Briatore quien mejor resumió la temporada de Alpine con sus palabras durante el fin de semana del Gran Premio de Las Vegas. La escudería fr",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
-     "date": "2026-12-29",
-     "date_human": "29 dic",
-     "age": "hace 3 d",
-     "ts": 1798548984.0,
-     "teams": [
-      "ferrari",
       "alpine"
      ],
      "own": true
@@ -21946,22 +21946,6 @@
      "own": true
     },
     {
-     "title": "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026",
-     "url": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "desc": "In the first part of our exclusive interview with Haas technical director Andrea De Zordo, we looked back on the American team's 2026 season and discussed why seventh place in the constructors' championship meant far more than the",
-     "source": "Motorsport.com",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/0R7wWvB2/s6/oliver-bearman-haas-f1-team-2.jpg",
-     "date": "2026-12-28",
-     "date_human": "28 dic",
-     "age": "hace 4 d",
-     "ts": 1798464603.0,
-     "teams": [
-      "haas"
-     ],
-     "own": true
-    },
-    {
      "title": "Stats: How Ocon measured up against his six Formula 1 team mates, 2016-26 | Formula 1",
      "url": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/",
      "desc": "Esteban Ocon's Formula 1 career appears to be over after almost 200 races. Here's how he stacked up against his six different team mates.",
@@ -21970,7 +21954,7 @@
      "image": null,
      "date": "2026-12-28",
      "date_human": "28 dic",
-     "age": "hace 4 d",
+     "age": "hace 5 d",
      "ts": 1798442125.0,
      "teams": [
       "haas"
@@ -21986,7 +21970,7 @@
      "image": null,
      "date": "2026-12-21",
      "date_human": "21 dic",
-     "age": "hace 11 d",
+     "age": "hace 12 d",
      "ts": 1797837393.0,
      "teams": [
       "haas"
@@ -22002,8 +21986,24 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
      "date": "2026-12-17",
      "date_human": "17 dic",
-     "age": "hace 15 d",
+     "age": "hace 16 d",
      "ts": 1797495612.0,
+     "teams": [
+      "haas"
+     ],
+     "own": true
+    },
+    {
+     "title": "What's really behind Haas's multi-million dollar F1 problem",
+     "url": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/",
+     "desc": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
+     "source": "The Race",
+     "lang": "en",
+     "image": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/Spacesuit-CE-F1-MXGP-01-11-26-6664.jpg",
+     "date": "",
+     "date_human": "",
+     "age": "",
+     "ts": 0,
      "teams": [
       "haas"
      ],
@@ -22046,6 +22046,23 @@
    "prev": [],
    "news": [
     {
+     "title": "Binotto explica por qué un Mundial de Bortoleto tendría más mérito que el de Antonelli",
+     "url": "https://es.motorsport.com/f1/news/binotto-explica-titulo-bortoleto-valdria-mas/10885845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "Cuando Gabriel Bortoleto cruzó la línea de meta en segunda posición por detrás de Joshua Dürksen el 8 de diciembre de 2024 en Abu Dhabi y se proclamó campeón de Fórmula 2, contaba con una ventaja de 22,5 puntos en el campeonato so",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/6AlvaENY/s6/gabriel-bortoleto-audi-f1-team-2.jpg",
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 1 h",
+     "ts": 1798885344.0,
+     "teams": [
+      "mercedes",
+      "audi"
+     ],
+     "own": true
+    },
+    {
      "title": "La Fórmula 1 cierra una temporada 2026 histórica con récords de asistencia, audiencia digital y expansión comercial",
      "url": "https://www.mundodeportivo.com/motor/f1/20261221/1004265558/formula-1-cierra-temporada-2026-historica-records-asistencia-audiencia-digital-expansion-comercial.html",
      "desc": "La Fórmula 1 ha publicado el balance oficial de la temporada 2026, confirmando otro año de cifras récord tanto dentro como fuera de la pista.",
@@ -22054,7 +22071,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/19/6b26ec04a7aca.jpeg",
      "date": "2026-12-21",
      "date_human": "21 dic",
-     "age": "hace 11 d",
+     "age": "hace 12 d",
      "ts": 1797854293.0,
      "teams": [
       "audi"
@@ -22086,7 +22103,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b097d57cf4c5.r_d.1175-1315-0.jpeg",
      "date": "2026-12-20",
      "date_human": "20 dic",
-     "age": "hace 12 d",
+     "age": "hace 13 d",
      "ts": 1797749400.0,
      "teams": [
       "audi"
@@ -22102,7 +22119,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/16/6b225291a2c81.jpeg",
      "date": "2026-12-16",
      "date_human": "16 dic",
-     "age": "hace 16 d",
+     "age": "hace 17 d",
      "ts": 1797416621.0,
      "teams": [
       "audi"
@@ -22110,34 +22127,16 @@
      "own": true
     },
     {
-     "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
-     "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "desc": "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself struggling at the back of the grid alongside Aston Martin and Cadillac",
-     "source": "Motorsport.com",
+     "title": "Spotlight: Fresh strikes on Bahrain and Saudi Arabia as Iran war escalates | Formula 1",
+     "url": "https://www.racefans.net/2027/01/02/spotlight-fresh-strikes-on-bahrain-and-saudi-arabia-as-iran-war-escalates/",
+     "desc": "Bahrain and Saudi Arabia hit in major Iran war escalation",
+     "source": "RaceFans",
      "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg",
-     "date": "2027-01-01",
-     "date_human": "1 ene",
-     "age": "hace 4 h",
-     "ts": 1798828629.0,
-     "teams": [
-      "aston_martin",
-      "audi",
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
-     "url": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-     "desc": "LEGO may be about to add a wind tunnel to its growing Formula 1 range. LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set called F1 Wind Tunnel with Audi F1 Race Car, although this is yet ",
-     "source": "Motorsport.com",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/6DGqAyOY/s6/nico-hulkenberg-audi-f1-team-a10885752-b708-2.jpg",
-     "date": "2026-12-31",
-     "date_human": "31 dic",
-     "age": "hace 1 d",
-     "ts": 1798732803.0,
+     "image": null,
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 3 h",
+     "ts": 1798878833.0,
      "teams": [
       "audi"
      ],
@@ -22191,23 +22190,6 @@
    ],
    "news": [
     {
-     "title": "Por qué la celebración del 50º aniversario de Williams será una mezcla de orgullo y culpa",
-     "url": "https://es.motorsport.com/f1/news/por-que-williams-celebracion-50-orgullo-culpa/10885392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "La temporada 2027 marca el 50º aniversario de una de las escuderías más antiguas de la Fórmula 1. Williams cumple 50 años el 8 de febrero, un momento que conmemorará con un evento para aficionados en Londres denominado \"W50 Live\".",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-     "date": "2026-12-29",
-     "date_human": "29 dic",
-     "age": "hace 3 d",
-     "ts": 1798546785.0,
-     "teams": [
-      "ferrari",
-      "williams"
-     ],
-     "own": true
-    },
-    {
      "title": "Carlos Sainz padre: \"Hay que luchar por los sueños que tienes, pero esto no es como la lotería. Hay que ponerle esfuerzo, dedicación, disciplina, cariño y trabajo para que se cumplan\"",
      "url": "https://www.mundodeportivo.com/motor/rally-dakar/20261227/1004264744/carlos-sainz-padre-hay-luchar-suenos-tienes-esto-no-loteria-hay-ponerle-esfuerzo-dedicacion-disciplina-carino-trabajo-cumplan.html",
      "desc": "Carlos Sainz (12 de abril de 1962, Madrid) buscará este enero su 5º ‘touareg’, con el que quiere ampliar récords que ya posee, como el de campeón más veterano del Dakar (en 2024 ganó con 61) y convertirse en el único piloto en gan",
@@ -22216,7 +22198,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/26/6b302557c7ed8.webp",
      "date": "2026-12-27",
      "date_human": "27 dic",
-     "age": "hace 5 d",
+     "age": "hace 6 d",
      "ts": 1798354200.0,
      "teams": [
       "williams"
@@ -22232,7 +22214,7 @@
      "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/21/6b29a1e935e64.jpeg",
      "date": "2026-12-21",
      "date_human": "21 dic",
-     "age": "hace 10 d",
+     "age": "hace 11 d",
      "ts": 1797894404.0,
      "teams": [
       "williams"
@@ -22264,7 +22246,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1798545355.0,
      "teams": [
       "williams"
@@ -22280,8 +22262,24 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
      "date": "2026-12-29",
      "date_human": "29 dic",
-     "age": "hace 3 d",
+     "age": "hace 4 d",
      "ts": 1798545279.0,
+     "teams": [
+      "williams"
+     ],
+     "own": true
+    },
+    {
+     "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
+     "url": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
+     "desc": "Alex Albon has highlighted the need for improvements beyond car performance as Williams look to address shortcomings ahead of the 2027 F1 season",
+     "source": "Crash.net",
+     "lang": "en",
+     "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1458891_hires.jpg?width=1200",
+     "date": "2026-12-23",
+     "date_human": "23 dic",
+     "age": "hace 10 d",
+     "ts": 1798023600.0,
      "teams": [
       "williams"
      ],
@@ -22343,7 +22341,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0rVPz1G0/s6/el-circuito-de-silverstone-nev-6.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 7 h",
+     "age": "hace 20 h",
      "ts": 1798817436.0,
      "teams": [
       "aston_martin"
@@ -22359,7 +22357,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/2Qedk5m2/s6/fernando-alonso-aston-martin-r.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 9 h",
+     "age": "hace 22 h",
      "ts": 1798809740.0,
      "teams": [
       "aston_martin"
@@ -22375,7 +22373,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/6n9OkLOY/s6/sebastian-vettel-mark-webber-c.jpg",
      "date": "2026-12-31",
      "date_human": "31 dic",
-     "age": "hace 1 d",
+     "age": "hace 2 d",
      "ts": 1798709408.0,
      "teams": [
       "red_bull",
@@ -22468,6 +22466,22 @@
    "prev": [],
    "news": [
     {
+     "title": "La primera victoria de México en F1, la de Pedro Rodríguez en Sudáfrica",
+     "url": "https://es.motorsport.com/f1/news/primera-victoria-mexico-formula1-pedro-rodriguez-sudafrica/10559596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+     "desc": "México es uno de los 23 países que han logrado victorias en Fórmula 1, y las seis que ha conseguido desde 2020 Sergio Pérez colocaron ya a su nación con ocho triunfos. Y ahora que el de Guadalajara seguirá en la parrilla en 2027, ",
+     "source": "Motorsport.com ES",
+     "lang": "es",
+     "image": "https://cdn-1.motorsport.com/images/amp/0rG3VAP2/s6/ganador-de-la-carrera-pedro-ro-2.jpg",
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 3 h",
+     "ts": 1798878010.0,
+     "teams": [
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
      "title": "Por qué Cadillac F1 tuvo que dejar de pensar a largo plazo: \"Vamos contrarreloj\"",
      "url": "https://es.motorsport.com/f1/news/cadillac-tuvo-dejar-pensar-largo-plazo-vamos-contrarreloj/10885771/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
      "desc": "Sergio Pérez ha advertido sobre que Cadillac no puede sacrificar el progreso inmediato en pos de sus ambiciones a largo plazo en la Fórmula 1. El equipo de propiedad estadounidense, una asociación entre TWG Motorsports y General M",
@@ -22476,7 +22490,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/0rVxgN50/s6/sergio-perez-cadillac-racing.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 13 h",
+     "age": "hace 1 d",
      "ts": 1798796343.0,
      "teams": [
       "cadillac"
@@ -22484,16 +22498,32 @@
      "own": true
     },
     {
-     "title": "Ben Sulayem quiere cambiar la F1: menos carreras y más equipos",
-     "url": "https://es.motorsport.com/f1/news/ben-sulayem-formula1-menos-carreras-mas-equipos/10885380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-     "desc": "Tras la llegada de Cadillac a la parrilla como undécimo equipo, el presidente de la FIA apuesta por sumar más equipos a la Fórmula 1, además, considera que el actual calendario de 24 grandes premios supone una carga excesiva. El p",
-     "source": "Motorsport.com ES",
-     "lang": "es",
-     "image": "https://cdn-1.motorsport.com/images/amp/0ZR7WMR0/s6/zak-brown-ceo-mclaren-racing-w.jpg",
-     "date": "2026-12-29",
-     "date_human": "29 dic",
-     "age": "hace 3 d",
-     "ts": 1798540430.0,
+     "title": "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season",
+     "url": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+     "desc": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American squad produced",
+     "source": "Motorsport.com",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/0Zq8kaM6/s6/valtteri-bottas-cadillac-racin.jpg",
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 1 h",
+     "ts": 1798887616.0,
+     "teams": [
+      "cadillac"
+     ],
+     "own": true
+    },
+    {
+     "title": "Bottas: Cadillac reliability woes cost me 50% of 2026 F1 season",
+     "url": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+     "desc": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American squad produced",
+     "source": "Autosport",
+     "lang": "en",
+     "image": "https://cdn-1.motorsport.com/images/amp/YP74kwX2/s6/valtteri-bottas-cadillac-racin-2.jpg",
+     "date": "2027-01-02",
+     "date_human": "2 ene",
+     "age": "hace 1 h",
+     "ts": 1798887611.0,
      "teams": [
       "cadillac"
      ],
@@ -22508,7 +22538,7 @@
      "image": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg",
      "date": "2027-01-01",
      "date_human": "1 ene",
-     "age": "hace 4 h",
+     "age": "hace 17 h",
      "ts": 1798828629.0,
      "teams": [
       "aston_martin",
@@ -22529,39 +22559,6 @@
      "age": "hace 1 d",
      "ts": 1798734604.0,
      "teams": [
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
-     "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-     "desc": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is in the process of buil",
-     "source": "Autosport",
-     "lang": "en",
-     "image": "https://cdn-1.motorsport.com/images/amp/YXyp3RR6/s6/sergio-perez-cadillac-racing-2.jpg",
-     "date": "2026-12-31",
-     "date_human": "31 dic",
-     "age": "hace 1 d",
-     "ts": 1798734604.0,
-     "teams": [
-      "cadillac"
-     ],
-     "own": true
-    },
-    {
-     "title": "Alonso races on and no points for Cadillac: Our readers’ right and wrong 2026 predictions | Formula 1",
-     "url": "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
-     "desc": "How accurately did our readers predict the 2026 season before it started? Here's what you got right and wrong about this year.",
-     "source": "RaceFans",
-     "lang": "en",
-     "image": null,
-     "date": "2026-12-30",
-     "date_human": "30 dic",
-     "age": "hace 2 d",
-     "ts": 1798614907.0,
-     "teams": [
-      "aston_martin",
       "cadillac"
      ],
      "own": true
@@ -22831,7 +22828,7 @@
    "last_team": null,
    "bio": "Pierre Gasly (francés, 30 años) pilota para Alpine F1 Team en la temporada 2026. Es 10º del mundial con 54 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/gasly.jpg",
-   "press_photo": null
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/0R7Bkav2/s6/pierre-gasly-alpine.jpg"
   },
   {
    "id": "arvid_lindblad",
@@ -22935,7 +22932,7 @@
    "last_team": null,
    "bio": "Gabriel Bortoleto (brasileño, 22 años) pilota para Audi en la temporada 2026. Es 14º del mundial con 15 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/bortoleto.jpg",
-   "press_photo": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg"
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/6AlvaENY/s6/gabriel-bortoleto-audi-f1-team-2.jpg"
   },
   {
    "id": "hulkenberg",
@@ -23166,7 +23163,7 @@
    "last_team": null,
    "bio": "Valtteri Bottas (finlandés, 37 años) pilota para Cadillac F1 Team en la temporada 2026. Es 23º del mundial con 0 puntos y todavía no ha ganado una carrera este año.",
    "photo": "assets/drivers/bottas.jpg",
-   "press_photo": null
+   "press_photo": "https://cdn-1.motorsport.com/images/amp/0Zq8kaM6/s6/valtteri-bottas-cadillac-racin.jpg"
   },
   {
    "id": "perez",
@@ -23223,76 +23220,77 @@
  ],
  "news": [
   {
-   "title": "Leclerc lanza un mensaje a los fans de Ferrari tras sus roces con Hamilton",
-   "url": "https://es.motorsport.com/f1/news/leclerc-mensaje-fans-ferrari-tras-ano-tensiones-hamilton/10885880/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Compartir garaje en Ferrari con un siete veces campeón del mundo siempre iba a poner a prueba incluso a la pareja de pilotos más tranquila. Tras una complicada segunda temporada junto a Lewis Hamilton, Charles Leclerc establece un",
+   "title": "Cuándo empiezan y acaban los campeonatos en 2027: las fechas más importantes de carreras",
+   "url": "https://es.motorsport.com/f1/news/cuando-empiezan-fechas-2027-carreras/10885991/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Desde Motorsport.com España deseamos a todos un magnífico 2027, tanto en lo personal como en lo profesional. Y para ayudar a que lo personal sea mejor, recopilamos las fechas más importantes de las carreras de las categorías más d",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/2GdKknEY/s6/charles-leclerc-ferrari-3.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 3 h",
-   "ts": 1798829953.0,
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ]
-  },
-  {
-   "title": "Reglamento de la F1 2027: un repaso de todos los cambios de la normativa",
-   "url": "https://es.motorsport.com/f1/news/reglamento-2027-repaso-todos-cambios/10885824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Tras la introducción de una nueva generación de monoplazas en la temporada 2026, la Federación Internacional del Automóvil (FIA) ha revisado numerosos aspectos del reglamento de la Fórmula 1 de cara a 2027. Los principales cambios",
-   "source": "Motorsport.com ES",
-   "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/0kZXMQD6/s6/imagen-hecha-con-ia-para-el-re-2.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 4 h",
-   "ts": 1798828050.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/27NQLRE0/s6/oliver-solberg-elliott-edmonds.jpg",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 1 h",
+   "ts": 1798889523.0,
    "teams": []
   },
   {
-   "title": "Dani Mirón, la joya española de Ferrari, acaba 2026 como el número uno mundial del karting",
-   "url": "https://es.motorsport.com/karting/news/dani-miron-joya-espanola-ferrari-acaba-2026-como-numero-uno-mundial-karting/10885890/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Quizás convendría empezar a acostumbrarse al nombre de Daniel Mirón. Y no porque haya que poner sobre los hombros de un niño de 13 años la responsabilidad de convertirse en el próximo gran piloto español de Fórmula 1, sino porque ",
+   "title": "Binotto explica por qué un Mundial de Bortoleto tendría más mérito que el de Antonelli",
+   "url": "https://es.motorsport.com/f1/news/binotto-explica-titulo-bortoleto-valdria-mas/10885845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Cuando Gabriel Bortoleto cruzó la línea de meta en segunda posición por detrás de Joshua Dürksen el 8 de diciembre de 2024 en Abu Dhabi y se proclamó campeón de Fórmula 2, contaba con una ventaja de 22,5 puntos en el campeonato so",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YBVjW3lY/s6/dani-miron.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 4 h",
-   "ts": 1798826590.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/6AlvaENY/s6/gabriel-bortoleto-audi-f1-team-2.jpg",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 1 h",
+   "ts": 1798885344.0,
+   "teams": [
+    "mercedes",
+    "audi"
+   ]
+  },
+  {
+   "title": "Repaso a la F1 2026 - Una mejor Ferrari acaba en el clásico torbellino de Maranello",
+   "url": "https://es.motorsport.com/f1/news/repaso-ferrari-2026/10885960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Innovadora, pero con defectos. Así se puede resumir la temporada 2026 de Ferrari. La pasada campaña era clave para que la Scuderia demostrara avances tangibles con Frederic Vasseur y con su fichaje como director técnico, Loic Serr",
+   "source": "Motorsport.com ES",
+   "lang": "es",
+   "image": "https://cdn-1.motorsport.com/images/amp/YBVjNwzY/s6/lewis-hamilton-ferrari.jpg",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 1 h",
+   "ts": 1798883973.0,
    "teams": [
     "ferrari"
    ]
   },
   {
-   "title": "Los pilotos ya han probado la F1 de 2027 y la FIA desvela sus impresiones: \"El cambio es notable\"",
-   "url": "https://es.motorsport.com/f1/news/pilotos-cambios-notables-motores-2027-fia-exclusiva/10885901/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "Los cambios en las unidades de potencia de la Fórmula 1 para 2027 marcarán una \"diferencia notable\", según las primeras impresiones de los pilotos, asegura el director de monoplazas de la FIA, Nikolas Tombazis, quien espera que lo",
+   "title": "Gasly reivindica su 2026 en la F1: \"Siempre que hubo una oportunidad, estuve ahí\"",
+   "url": "https://es.motorsport.com/f1/news/gasly-reivindica-su-temporada-2026/10885841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "Si le preguntas a Pierre Gasly de qué actuaciones se siente especialmente orgulloso en la temporada 2026 de Fórmula 1, el francés enumera cuatro grandes premios en los que terminó dos veces séptimo, una vez quinto y en otra ocasió",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 5 h",
-   "ts": 1798825379.0,
-   "teams": []
+   "image": "https://cdn-1.motorsport.com/images/amp/0R7Bkav2/s6/pierre-gasly-alpine.jpg",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 2 h",
+   "ts": 1798882772.0,
+   "teams": [
+    "alpine"
+   ]
   },
   {
-   "title": "Verstappen deja impresionado a Hadjar con su memoria sobre la F1 2026",
-   "url": "https://es.motorsport.com/f1/news/hadjar-sorprendido-verstappen-memoria-2026/10885500/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
-   "desc": "El piloto de Red Bull en la Fórmula 1, Isack Hadjar, se mostró encantado después de que su compañero de equipo y cuatro veces campeón del mundo, Max Verstappen, recordase el tiempo de vuelta con el que consiguió su primera pole po",
+   "title": "La primera victoria de México en F1, la de Pedro Rodríguez en Sudáfrica",
+   "url": "https://es.motorsport.com/f1/news/primera-victoria-mexico-formula1-pedro-rodriguez-sudafrica/10559596/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=es",
+   "desc": "México es uno de los 23 países que han logrado victorias en Fórmula 1, y las seis que ha conseguido desde 2020 Sergio Pérez colocaron ya a su nación con ocho triunfos. Y ahora que el de Guadalajara seguirá en la parrilla en 2027, ",
    "source": "Motorsport.com ES",
    "lang": "es",
-   "image": "https://cdn-1.motorsport.com/images/amp/0arEJA42/s6/isack-hadjar-red-bull-racing-m-3.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 6 h",
-   "ts": 1798819611.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/0rG3VAP2/s6/ganador-de-la-carrera-pedro-ro-2.jpg",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 3 h",
+   "ts": 1798878010.0,
    "teams": [
-    "red_bull",
-    "rb"
+    "cadillac"
    ]
   },
   {
@@ -23351,7 +23349,7 @@
    "image": "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/29/6b339486a8533.jpeg",
    "date": "2026-12-30",
    "date_human": "30 dic",
-   "age": "hace 2 d",
+   "age": "hace 3 d",
    "ts": 1798621200.0,
    "teams": [
     "mclaren"
@@ -23374,94 +23372,95 @@
    ]
   },
   {
-   "title": "How winning the F1 title early affected Kimi Antonelli's focus",
-   "url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the campaign. The Mercedes driver won five consecutive races in the",
+   "title": "TAG Heuer celebrates 56 of F1’s 77 world titles with Heroes of Speed theme",
+   "url": "https://www.motorsport.com/f1/news/tag-heuer-celebrates-56-of-f1s-77-world-titles-with-heroes-of-speed-theme/10885974/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "TAG Heuer has opened 2027 with a new theme, Heroes of Speed while also making a rather large claim about its place in Formula 1 history. Of the 77 F1 world championships awarded so far, the watchmaker says 56 were won by drivers w",
    "source": "Motorsport.com",
    "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/0o5A4GoY/s6/andrea-kimi-antonelli-mercedes.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 2 h",
-   "ts": 1798835851.0,
-   "teams": [
-    "mercedes"
-   ]
+   "image": "https://cdn-1.motorsport.com/images/amp/Y9lN1pP2/s6/max-verstappen-red-bull-racing-a10885974-b708-2.jpg",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 1 h",
+   "ts": 1798888120.0,
+   "teams": []
   },
   {
-   "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
-   "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "desc": "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself struggling at the back of the grid alongside Aston Martin and Cadillac",
+   "title": "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season",
+   "url": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "desc": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American squad produced",
    "source": "Motorsport.com",
    "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 4 h",
-   "ts": 1798828629.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/0Zq8kaM6/s6/valtteri-bottas-cadillac-racin.jpg",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 1 h",
+   "ts": 1798887616.0,
    "teams": [
-    "aston_martin",
-    "audi",
     "cadillac"
    ]
   },
   {
-   "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
-   "url": "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter with the updat",
+   "title": "Bottas: Cadillac reliability woes cost me 50% of 2026 F1 season",
+   "url": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "desc": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American squad produced",
    "source": "Autosport",
    "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 5 h",
-   "ts": 1798822762.0,
-   "teams": []
-  },
-  {
-   "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
-   "url": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "desc": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive interview with Autosport – the eventual outcome proved ",
-   "source": "Autosport",
-   "lang": "en",
-   "image": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 13 h",
-   "ts": 1798794733.0,
+   "image": "https://cdn-1.motorsport.com/images/amp/YP74kwX2/s6/valtteri-bottas-cadillac-racin-2.jpg",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 1 h",
+   "ts": 1798887611.0,
    "teams": [
-    "ferrari",
-    "red_bull"
+    "cadillac"
    ]
   },
   {
-   "title": "What’s new in F1 2027? Every rule change explained",
-   "url": "https://www.crash.net/f1/news/1112347/1/whats-new-f1-2027-every-rule-change-explained",
-   "desc": "Everything you need to know about the changes for the upcoming 2027 Formula 1 season.",
+   "title": "The F1 drivers under the most pressure heading into crucial 2027 season",
+   "url": "https://www.crash.net/f1/feature/1112403/1/f1-drivers-under-most-pressure-heading-crucial-2027-season",
+   "desc": "Which drivers need to up their game in F1 2027?",
    "source": "Crash.net",
    "lang": "en",
-   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1460349_hires.jpg?width=1200",
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 13 h",
-   "ts": 1798794000.0,
+   "image": "https://www.crash.net/sites/default/files/2026-12/xpb_1451217_hires.jpg?width=1200",
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 2 h",
+   "ts": 1798880400.0,
    "teams": []
   },
   {
-   "title": "What’s new in Formula 1 for the 2027 season | Formula 1",
-   "url": "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/",
-   "desc": "The tracks are empty. The engines are silent. But the new season is not far away. Here's what to expect in the 2027 F1 season.",
+   "title": "Spotlight: Fresh strikes on Bahrain and Saudi Arabia as Iran war escalates | Formula 1",
+   "url": "https://www.racefans.net/2027/01/02/spotlight-fresh-strikes-on-bahrain-and-saudi-arabia-as-iran-war-escalates/",
+   "desc": "Bahrain and Saudi Arabia hit in major Iran war escalation",
    "source": "RaceFans",
    "lang": "en",
    "image": null,
-   "date": "2027-01-01",
-   "date_human": "1 ene",
-   "age": "hace 14 h",
-   "ts": 1798792226.0,
-   "teams": []
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 3 h",
+   "ts": 1798878833.0,
+   "teams": [
+    "audi"
+   ]
+  },
+  {
+   "title": "Building own power unit for 2030 is not an option for McLaren – Brown | Formula 1",
+   "url": "https://www.racefans.net/2027/01/02/building-own-power-unit-for-2030-is-not-an-option-for-mclaren-brown/",
+   "desc": "McLaren won't emulate Red Bull by building its own power unit for the next set of regulations despite doubt over the future of its Mercedes supply.",
+   "source": "RaceFans",
+   "lang": "en",
+   "image": null,
+   "date": "2027-01-02",
+   "date_human": "2 ene",
+   "age": "hace 3 h",
+   "ts": 1798876827.0,
+   "teams": [
+    "mercedes",
+    "red_bull",
+    "mclaren"
+   ]
   }
  ],
- "news_pool": 316,
+ "news_pool": 269,
  "history": [
   {
    "year": 2025,
